@@ -1,12 +1,12 @@
-// U08 · 5500 词｜原创示范单元（M-A-06：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由母表直出（5500_D档真题层全量名单_V0.1.csv Unit=8 行；提取件 _check\U08_25词语料统计提取.csv）。
+// U08 · 5500 词｜原创示范单元（M-A-06：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=8 行；提取件 _check\U08_25词语料统计提取.csv）。
 // 正文定稿：_draft\U08_body_V1.0.md。字段骨架沿用已验收的 u07.js（22 顶层键）。
 window.UnitRegistry.register({
   "id": "U08",
   "status": "official",
   "sequence": 8,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Library That Lends the Signal",
   "subtitle": "高频实词 · 原创示范单元 U08",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -68,16 +68,16 @@ window.UnitRegistry.register({
   ],
   "vocabulary": [
     { "word": "pass", "pos": "v./n.", "contextMeaning": "传递；通过", "englishDefinition": "to move past something, to hand something to another person, or to approve a law", "collocation": "pass a connection on to whoever is near　/　the bill passed", "contextualExample": "…small devices that pass a connection on to whoever is near…", "readingNote": "语料 passed(5)/passing(4) 的屈折形式为主、pass(3) 本形较少——「传递（及物）」与「（法案）获得通过（不及物）」两义并存，靠宾语与主语判断。", "examEvidence": "总频次 12 次　·　出现 12 篇 / 11 年　·　近10年 6 次　·　首次 2007 / 最近 2024　｜　语料词形：passed(5)　passing(4)　pass(3)", "examTips": "pass a bill/law＝通过法案；pass sth on to sb＝把…传给某人；pass away＝去世（委婉）；pass 作名词指「通行证/及格」。", "forms": ["passed", "passing", "passes"] },
-    { "word": "surprise", "pos": "n./v.", "contextMeaning": "意外；使惊讶", "englishDefinition": "an unexpected event or feeling, or to make someone feel surprise", "collocation": "to the library's surprise　/　were not surprised", "contextualExample": "…and, to the library's surprise, allowed the devices to be lent to homes…", "readingNote": "surprised(6) 与 surprising(2) 合计 8 次，说明真题更常用分词形容词；本形 surprise(4) 反而少数——-ed 修饰人、-ing 修饰事。", "examEvidence": "总频次 12 次　·　出现 10 篇 / 9 年　·　近10年 6 次　·　首次 2006 / 最近 2025　｜　语料词形：surprised(6)　surprise(4)　surprising(2)", "examTips": "to one's surprise＝令某人意外的是；be surprised at/by＝对…感到意外；surprisingly＝出乎意料地（副词）。", "forms": ["surprised", "surprising", "surprisingly"] },
+    { "word": "surprise", "pos": "n./v.", "contextMeaning": "意外；使惊讶", "englishDefinition": "an unexpected event or feeling, or to make someone feel surprise", "collocation": "to the library's surprise　/　were not surprised", "contextualExample": "…and, to the library's surprise, allowed the devices to be lent to homes…", "readingNote": "surprised(6) 与 surprising(2) 合计 8 次，说明考研阅读更常用分词形容词；本形 surprise(4) 反而少数——-ed 修饰人、-ing 修饰事。", "examEvidence": "总频次 12 次　·　出现 10 篇 / 9 年　·　近10年 6 次　·　首次 2006 / 最近 2025　｜　语料词形：surprised(6)　surprise(4)　surprising(2)", "examTips": "to one's surprise＝令某人意外的是；be surprised at/by＝对…感到意外；surprisingly＝出乎意料地（副词）。", "forms": ["surprised", "surprising", "surprisingly"] },
     { "word": "congress", "pos": "n.", "contextMeaning": "国会；（代表）大会", "englishDefinition": "the elected legislature of a country, especially the United States, or a formal meeting of representatives", "collocation": "That argument eventually reached Congress", "contextualExample": "That argument eventually reached Congress.", "readingNote": "语料 Congress(11)/Congress's(1) 全部是专名「（美国）国会」，大写是硬性标志；没有单独作普通名词「代表大会」的例证，属专名型证据，不能据此声称普通词义已被语料证明。", "examEvidence": "总频次 12 次　·　出现 8 篇 / 8 年　·　近10年 5 次　·　首次 2005 / 最近 2025　｜　语料词形：Congress(11)　Congress's(1)", "examTips": "Congress＝美国国会（参众两院）；the National People's Congress＝全国人民代表大会；congressional＝国会的（形容词）；作普通名词时指专业代表会议。", "forms": ["Congress", "Congress's", "congressional"] },
     { "word": "later", "pos": "adv./adj.", "contextMeaning": "后来；较晚的", "englishDefinition": "at a time in the future or after the time mentioned; comparative of late", "collocation": "Later, the federal authority issued rules　/　later on Thursdays", "contextualExample": "Later, the federal authority that oversees communication issued rules on how the funds could be used…", "readingNote": "later(9)/Later(3)——later 是 late 的比较级，既可作副词「后来」也可作形容词「较晚的」；句首大写多为时间推进标记。", "examEvidence": "总频次 12 次　·　出现 11 篇 / 9 年　·　近10年 5 次　·　首次 2007 / 最近 2025　｜　语料词形：later(9)　Later(3)", "examTips": "later on＝后来；sooner or later＝迟早；no later than＝不迟于；latter 是「后者」，拼写陷阱。", "forms": ["Later", "latest", "latter"] },
-    { "word": "able", "pos": "adj.", "contextMeaning": "能够的", "englishDefinition": "having the skill, power or opportunity to do something", "collocation": "making people able to do what everyone else can do", "contextualExample": "We are in the business of making people able to do what everyone else can do.", "readingNote": "able(11) 全部本形——be able to do 是真题最稳定的能力表达，注意与 can 的时态替换关系。", "examEvidence": "总频次 11 次　·　出现 10 篇 / 9 年　·　近10年 10 次　·　首次 2009 / 最近 2024　｜　语料词形：able(11)", "examTips": "be able to do＝能够做（可替换 can，且能用于完成时/将来时）；enable sb to do＝使某人能做；ability＝能力（名词）；反义 unable。", "forms": ["ability", "enable", "unable"] },
+    { "word": "able", "pos": "adj.", "contextMeaning": "能够的", "englishDefinition": "having the skill, power or opportunity to do something", "collocation": "making people able to do what everyone else can do", "contextualExample": "We are in the business of making people able to do what everyone else can do.", "readingNote": "able(11) 全部本形——be able to do 是考研阅读最稳定的能力表达，注意与 can 的时态替换关系。", "examEvidence": "总频次 11 次　·　出现 10 篇 / 9 年　·　近10年 10 次　·　首次 2009 / 最近 2024　｜　语料词形：able(11)", "examTips": "be able to do＝能够做（可替换 can，且能用于完成时/将来时）；enable sb to do＝使某人能做；ability＝能力（名词）；反义 unable。", "forms": ["ability", "enable", "unable"] },
     { "word": "avoid", "pos": "v.", "contextMeaning": "避免；避开", "englishDefinition": "to stay away from someone or something, or to prevent something from happening", "collocation": "have long avoided its empty roads and scattered farms", "contextualExample": "Private companies have long avoided its empty roads and scattered farms…", "readingNote": "avoid(8) 本形为主、avoided(1)/Avoiding(1)/avoiding(1) 少量——avoid doing（不接 to do）是固定用法；母表标注该词已收录于 500 词表。", "examEvidence": "总频次 11 次　·　出现 11 篇 / 7 年　·　近10年 9 次　·　首次 2008 / 最近 2021　｜　语料词形：avoid(8)　avoided(1)　Avoiding(1)　avoiding(1)", "examTips": "avoid doing sth＝避免做某事（❌ avoid to do）；avoidable＝可避免的；avoid 与 evade 的区别：avoid 中性，evade 含逃避责任之意。", "forms": ["avoided", "avoiding", "Avoiding"] },
     { "word": "authority", "pos": "n.", "contextMeaning": "当局；权限；权威", "englishDefinition": "the power to give orders or make decisions, an official organization, or an expert", "collocation": "the federal authority that oversees communication　/　asked the authority to hold a hearing", "contextualExample": "…the federal authority that oversees communication issued rules on how the funds could be used…", "readingNote": "authority(6)/authorities(5) 接近对半——单数多指「权限/权威」，复数 the authorities 指「当局」，是阅读高频转义。", "examEvidence": "总频次 11 次　·　出现 8 篇 / 8 年　·　近10年 7 次　·　首次 2005 / 最近 2025　｜　语料词形：authority(6)　authorities(5)", "examTips": "the authorities＝当局；have the authority to do＝有权做；an authority on sth＝…方面的权威；authoritative＝权威的。", "forms": ["authorities", "authoritative"] },
     { "word": "body", "pos": "n.", "contextMeaning": "机构；团体；身体", "englishDefinition": "an organized group of people, the main part of something, or a person's physical frame", "collocation": "public bodies should not hold equipment", "contextualExample": "…and that public bodies should not hold equipment that private firms sell.", "readingNote": "body(6)/bodies(5) 两态——除「身体」外，a public body＝公共机构、a governing body＝管理机构，属阅读常考抽象义。", "examEvidence": "总频次 11 次　·　出现 8 篇 / 8 年　·　近10年 7 次　·　首次 2008 / 最近 2025　｜　语料词形：body(6)　bodies(5)", "examTips": "a public/governing body＝公共机构/管理机构；the body of the text＝正文主体；bodily＝身体的（形容词）；body 与 organization 语义重叠但更正式。", "forms": ["bodies", "bodily"] },
     { "word": "focus", "pos": "n./v.", "contextMeaning": "聚焦；焦点", "englishDefinition": "the centre of interest or attention, or to give attention to something", "collocation": "everyone else has to focus on　/　the focus of attention", "contextualExample": "…the customers that everyone else has to focus on.", "readingNote": "focus(8) 本形为主、focusing(2)/focused(1)——focus on sth 是高频搭配；名词「焦点」与动词「聚焦」并存。", "examEvidence": "总频次 11 次　·　出现 11 篇 / 9 年　·　近10年 7 次　·　首次 2006 / 最近 2023　｜　语料词形：focus(8)　focusing(2)　focused(1)", "examTips": "focus on sth＝专注于；be focused on＝聚焦于；the focus of attention＝关注焦点；复数 foci（学术语境）。", "forms": ["focusing", "focused", "foci"] },
     { "word": "hold", "pos": "v.", "contextMeaning": "举行；持有；容纳", "englishDefinition": "to organize an event, to have something in your hands, or to contain", "collocation": "asked the authority to hold a hearing　/　should not hold equipment", "contextualExample": "When the county asked the authority to hold a hearing, a farmer stood up…", "readingNote": "holding(5) 略多于 hold(4)/holds(2)——hold a hearing/meeting＝举行；另有「持有」「容纳」「认为」义，靠宾语判断。", "examEvidence": "总频次 11 次　·　出现 8 篇 / 7 年　·　近10年 7 次　·　首次 2011 / 最近 2025　｜　语料词形：holding(5)　hold(4)　holds(2)", "examTips": "hold a meeting/hearing＝举行会议/听证；hold that…＝认为（法律/正式）；hold back＝阻止/抑制；take hold＝扎根、开始起作用。", "forms": ["holding", "holds", "held"] },
-    { "word": "network", "pos": "n.", "contextMeaning": "网络", "englishDefinition": "a group of connected people, organizations or computers", "collocation": "became the network instead　/　the library's network", "contextualExample": "The library, a public institution with a modest budget, became the network instead.", "readingNote": "network(6)/networks(4)/Network(1)——既可指技术网络，也可指人际/机构网络；真题中技术义占比最高。", "examEvidence": "总频次 11 次　·　出现 8 篇 / 7 年　·　近10年 7 次　·　首次 2010 / 最近 2024　｜　语料词形：network(6)　networks(4)　Network(1)", "examTips": "social network＝社交网络；network of contacts＝人脉网络；networking＝建立人脉（不可数）；network 作动词指「建立关系网」。", "forms": ["networks", "Network", "networking"] },
+    { "word": "network", "pos": "n.", "contextMeaning": "网络", "englishDefinition": "a group of connected people, organizations or computers", "collocation": "became the network instead　/　the library's network", "contextualExample": "The library, a public institution with a modest budget, became the network instead.", "readingNote": "network(6)/networks(4)/Network(1)——既可指技术网络，也可指人际/机构网络；考研阅读中技术义占比最高。", "examEvidence": "总频次 11 次　·　出现 8 篇 / 7 年　·　近10年 7 次　·　首次 2010 / 最近 2024　｜　语料词形：network(6)　networks(4)　Network(1)", "examTips": "social network＝社交网络；network of contacts＝人脉网络；networking＝建立人脉（不可数）；network 作动词指「建立关系网」。", "forms": ["networks", "Network", "networking"] },
     { "word": "produce", "pos": "v./n.", "contextMeaning": "产生；生产", "englishDefinition": "to make or grow something, or to bring about a result", "collocation": "which produced a conclusion　/　produce results", "contextualExample": "Their trade association paid for a study, which produced a conclusion the director still quotes from memory…", "readingNote": "produce(4)/produced(4)/producing(2)/produces(1) 四态较均匀——及物动词「产生」为主；produce 作名词指「农产品」（重音前移），属熟词僻义。", "examEvidence": "总频次 11 次　·　出现 11 篇 / 10 年　·　近10年 7 次　·　首次 2008 / 最近 2025　｜　语料词形：produce(4)　produced(4)　producing(2)　produces(1)", "examTips": "produce results/evidence＝产生结果/证据；product＝产品；production＝生产（不可数）；producer＝生产者；名词 produce 指农产品，重音在首音节。", "forms": ["produced", "producing", "produces", "product"] },
     { "word": "used", "pos": "adj./v.", "contextMeaning": "使用；过去常常", "englishDefinition": "put into service; also used in 'used to do' for a past habit", "collocation": "used to close at six　/　not merely used inside the building", "contextualExample": "The Bethel County library used to close at six.", "readingNote": "语料只有 used(11)，没有 use/uses/using 的独立记录——母表以 used 为词条统计，属词形口径问题；used to do（过去常常）、be used to doing（习惯于）、be used to do（被用来做）三组必须分清。", "examEvidence": "总频次 11 次　·　出现 9 篇 / 8 年　·　近10年 7 次　·　首次 2007 / 最近 2025　｜　语料词形：used(11)", "examTips": "used to do＝过去常常（现在不再）；be used to doing＝习惯于；be used to do＝被用来做（被动）；三种结构靠 to 后接形式区分。", "forms": ["use", "using", "uses"] },
     { "word": "class", "pos": "n.", "contextMeaning": "阶层；类别；课", "englishDefinition": "a social group, a group of things of the same type, or a lesson", "collocation": "a student taking a class that meets only online", "contextualExample": "…a student taking a class that meets only online.", "readingNote": "class(9) 本形为主、classes(1)/classed(1)——「阶层」「类别」「课程」三义并存；the working class 是阅读高频。", "examEvidence": "总频次 11 次　·　出现 9 篇 / 9 年　·　近10年 6 次　·　首次 2006 / 最近 2025　｜　语料词形：class(9)　classed(1)　classes(1)", "examTips": "the working/middle class＝工人/中产阶级；classify＝分类（动词）；class 作「课」在美式英语中常指一门课程；first-class＝头等的。", "forms": ["classes", "classed", "classify"] },
@@ -241,7 +241,7 @@ window.UnitRegistry.register({
       "retryHint": "看两处 pass 后面有没有宾语：a connection 是谁的宾语？The bill 是动作的发出者还是承受者？",
       "analysis": {
         "answer": "C",
-        "answerDetail": "p1 pass a connection on to whoever is near 中 pass 带宾语 a connection（并接 on to），是及物动词「传递」；p3 The bill passed in 2021 中主语 the bill 是受动者、pass 无宾语，是不及物动词「获得通过」。同一词在两个句法位上切换词义，正是真题考查方式。",
+        "answerDetail": "p1 pass a connection on to whoever is near 中 pass 带宾语 a connection（并接 on to），是及物动词「传递」；p3 The bill passed in 2021 中主语 the bill 是受动者、pass 无宾语，是不及物动词「获得通过」。同一词在两个句法位上切换词义，正是考研阅读考查方式。",
         "location": "正文第 1 段 第 4 句 / 第 3 段 第 3 句",
         "navigation": "text",
         "sections": [
@@ -337,7 +337,7 @@ window.UnitRegistry.register({
       "retryHint": "p4 的 content 前有 the、后有 of 短语；p6 的 content 前是系动词 am。",
       "analysis": {
         "answer": "C",
-        "answerDetail": "p4 the content of the study 中 content 受 the 限定、被 of 短语修饰，是名词「内容」；p6 I am content 中 content 作表语（系动词后），是形容词「满足的」。语料 contented(1) 是这一形容词义的变体，说明该义项在真题中确实出现过，但次数极少。",
+        "answerDetail": "p4 the content of the study 中 content 受 the 限定、被 of 短语修饰，是名词「内容」；p6 I am content 中 content 作表语（系动词后），是形容词「满足的」。语料 contented(1) 是这一形容词义的变体，说明该义项在考研阅读中确实出现过，但次数极少。",
         "location": "正文第 4 段 第 4 句 / 第 6 段 末句",
         "navigation": "text",
         "sections": [
@@ -424,7 +424,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U08 · pass",
-      "context": "pass 在真题语料里累计 12 次。",
+      "context": "pass 在考研阅读语料里累计 12 次。",
       "prompt": "The bill passed in 2021 中的 passed 意为「______」。（填两个字）",
       "answer": "通过",
       "hint": "法案在国会里发生了什么——是「传递」还是「被批准」？",
@@ -438,7 +438,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U08 · body",
-      "context": "body 在真题里出现 8 篇，累计 11 次。",
+      "context": "body 在考研阅读里出现 8 篇，累计 11 次。",
       "prompt": "public bodies should not hold equipment 中的 bodies 意为：",
       "options": {
         "A": "身体",
@@ -458,7 +458,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "搭配回忆",
       "stem": "U08 · focus",
-      "context": "focus 在真题语料里累计 11 次。",
+      "context": "focus 在考研阅读语料里累计 11 次。",
       "prompt": "the customers that everyone else has to focus on 中的 focus on 意为「______」。（填两个字）",
       "answer": "关注",
       "hint": "focus on 的宾语是 the customers——注意力落在谁身上。",
@@ -472,7 +472,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U08 · alone",
-      "context": "alone 在真题里出现 11 篇，累计 11 次。",
+      "context": "alone 在考研阅读里出现 11 篇，累计 11 次。",
       "prompt": "a woman who had lived alone on her farm 中的 alone 意为：",
       "options": {
         "A": "孤独地",
@@ -492,7 +492,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U08 · reform",
-      "context": "reform 在真题语料里累计 11 次。",
+      "context": "reform 在考研阅读语料里累计 11 次。",
       "prompt": "a quiet reform began 中的 reform 意为「______」。（填两个字）",
       "answer": "改革",
       "hint": "规则保留之后，制度发生了什么变化？",
@@ -506,7 +506,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词性辨析",
       "stem": "U08 · success",
-      "context": "success 在真题里出现 9 篇，累计 10 次。",
+      "context": "success 在考研阅读里出现 9 篇，累计 10 次。",
       "prompt": "the program's success had been exaggerated 中的 success 意为：",
       "options": {
         "A": "成功",

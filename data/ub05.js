@@ -3,14 +3,14 @@
 // 已正式登记：status=official；unit-manifest 补编条目已增补 UB05（validateOfficialUnit 生效）。
 // 词表：UB05_最终词表候选_V1.0.csv 冻结 7 词方案 A（500 词故事词卡 EP09 实读接触级，定稿顺序 fare→catastrophe）。
 // sequence=22 为运行期显示序号，不代表 U22 词汇归属；UB05 不计入主表 112 Unit / 2799 词位。
-// 来源：全部 7 词为 500 词故事词卡 EP09 实读接触记录，P4 真题未命中，严禁虚标频次。
+// 来源：全部 7 词为 500 词故事词卡 EP09 实读接触记录，P4 考研阅读未命中，严禁虚标频次。
 window.UnitRegistry.register(
 {
   "id": "UB05",
   "status": "official",
   "sequence": 22,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "Night Shift to Lisbon",
   "subtitle": "补编小单元 · 原创短篇 UB05",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -33,7 +33,7 @@ window.UnitRegistry.register(
     "title": "材料应用",
     "summary": "4 题 · 用本篇原创材料反推词义",
     "intro": "用本篇材料里的出现证据，<br>反推这个词该怎么用。",
-    "note": "本篇正文为原创示范材料，非真题原文。全部 7 词为 500 词故事词卡 EP09 实读接触记录（1 集级），母库 V1.0 序号已核验，P4 真题未命中，严禁虚标真题频次与篇目。",
+    "note": "本篇正文为原创示范材料，非真题原文。全部 7 词为 500 词故事词卡 EP09 实读接触记录（1 集级），母库 V1.0 序号已核验，P4 考研阅读未命中，严禁虚标词频与篇目。",
     "verifiedAt": "2026-10-29",
     "reviewStatus": "draft_pending_human_review"
   },
@@ -90,7 +90,7 @@ window.UnitRegistry.register(
       "forms": [
         "fares"
       ],
-      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 1860（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 1860（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "aboard",
@@ -105,7 +105,7 @@ window.UnitRegistry.register(
       "readingNote": "p2 两现：Welcome aboard（地勤欢迎语，固定搭配）与 went aboard（她提箱登机），一个服务用语、一个动作叙述，介词/副词两用各一次。",
       "examTips": "aboard 既可作副词（go aboard 登上）也可作介词（aboard the plane 在飞机上）；与 abroad（在国外）拼写近、义全不同——「登机」用 aboard，「出国」用 abroad；「登上」的动词原形是 board（U04），但本篇搭配固定用 aboard。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 8（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 8（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "embark",
@@ -122,7 +122,7 @@ window.UnitRegistry.register(
       "forms": [
         "embarked"
       ],
-      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 1614（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 1614（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "freight",
@@ -137,7 +137,7 @@ window.UnitRegistry.register(
       "readingNote": "p3 现身即点题（「麻烦有个名字，那名字叫货运」）；p4 复现于 forwarder 的上下文。运费义本篇未用。段首短句是全篇的枢纽句。",
       "examTips": "freight 不可数（不说 a freight）；freight forwarder＝货运代理（报关税、订舱的公司），物流阅读高频；拼写注意 freight 中 ei——「八」eight 同拼法，记住 /freɪt/ 的发音就不会误写。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 2042（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 2042（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "cancel",
@@ -154,7 +154,7 @@ window.UnitRegistry.register(
       "forms": [
         "cancelled"
       ],
-      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 666（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 666（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "aggravate",
@@ -171,7 +171,7 @@ window.UnitRegistry.register(
       "forms": [
         "aggravated"
       ],
-      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 118（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 118（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "catastrophe",
@@ -186,7 +186,7 @@ window.UnitRegistry.register(
       "readingNote": "p5 标题与末段各一次：标题用「missed」（躲过）预告结局，正文以「等了七天、没能迎来清晨」的拟人收束全篇——本篇只取名词核心义，且以「被避免」的方式出场。",
       "examTips": "catastrophe 可数（a catastrophe / catastrophes）；avoid / prevent a catastrophe＝避免灾难；形容词 catastrophic（灾难性的）常考搭配 catastrophic consequences；与 disaster 辨析：程度更重，语气更书面。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 712（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP09 实读接触记录　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 712（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     }
   ],
   "questions": [

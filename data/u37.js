@@ -1,4 +1,4 @@
-// U37 · 5500 词｜原创示范单元（M-A-37：正文为原创撰写，非真题原文，不与任何真题篇目对应）
+// U37 · 5500 词｜原创示范单元（M-A-37：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
 // 由阶段 2 内容资产转换（U37_内容数据_V1.0.json）；字段骨架沿用 u17.js–u26.js（22 顶层键）。
 // 阶段 3 补齐件（待人工终审）：段落对照译文 / 学习目标 / 搭配片段 / 阅读题重试引导。
 // 扩展义为空字符串表示「本层无内容」，渲染层不输出占位文字。
@@ -8,7 +8,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 37,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Water Ledger",
   "subtitle": "高频实词 · 原创示范单元 U37",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -145,7 +145,7 @@ window.UnitRegistry.register({
       "collocation": "to switch to it meant flushing the lines",
       "contextualExample": "There was a second well on the hill, but to switch to it meant flushing the lines first, and flushing meant losing a day and drawing the attention of the regulator.",
       "readingNote": "switch to sth = 转向；switch off/on 关／开",
-      "examTips": "switch 作名词指「开关」，真题常考 switch to 的引申义",
+      "examTips": "switch 作名词指「开关」，考研阅读常考 switch to 的引申义",
       "forms": [],
       "examEvidence": "总频次 4 次　·　出现 4 篇 / 4 年　·　近10年 1 次　·　首次 2005 / 最近 2022　｜　语料词形：switch(2)；switched(2)　｜　编入优先级 P1"
     },

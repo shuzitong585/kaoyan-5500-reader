@@ -3,14 +3,14 @@
 // 已正式登记：status=official；unit-manifest 补编条目已增补 UB08（validateOfficialUnit 生效）。
 // 词表：UB08_最终词表候选_V1.0.csv 冻结 6 词方案（500 词故事词卡 EP10 实读接触级，定稿顺序 fancy→scent→appliance→cafeteria→imperative→dwell）。
 // sequence=25 为运行期显示序号，不代表 U25 词汇归属；UB08 不计入主表 112 Unit / 2799 词位。
-// 来源：全部 6 词为 500 词故事词卡 EP10 实读接触记录，P4 真题未命中，严禁虚标频次。
+// 来源：全部 6 词为 500 词故事词卡 EP10 实读接触记录，P4 考研阅读未命中，严禁虚标频次。
 window.UnitRegistry.register(
 {
   "id": "UB08",
   "status": "official",
   "sequence": 25,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Last Room at the Harrow",
   "subtitle": "补编小单元 · 原创短篇 UB08",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -33,7 +33,7 @@ window.UnitRegistry.register(
     "title": "材料应用",
     "summary": "4 题 · 用本篇原创材料反推词义",
     "intro": "用本篇材料里的出现证据，<br>反推这个词该怎么用。",
-    "note": "本篇正文为原创示范材料，非真题原文。全部 6 词为 500 词故事词卡 EP10 实读接触记录（1 集级），母库 V1.0 序号已核验，P4 真题未命中，严禁虚标真题频次与篇目。",
+    "note": "本篇正文为原创示范材料，非真题原文。全部 6 词为 500 词故事词卡 EP10 实读接触记录（1 集级），母库 V1.0 序号已核验，P4 考研阅读未命中，严禁虚标词频与篇目。",
     "verifiedAt": "2026-10-29",
     "reviewStatus": "draft_pending_human_review"
   },
@@ -88,7 +88,7 @@ window.UnitRegistry.register(
       "readingNote": "p1 一现：与 compact（紧凑）形成反差——面积小、陈设讲究；黄铜/拼被/木头三笔细节是 fancy 的具体化。",
       "examTips": "fancy 形容词＝华丽的、高级的（fancy restaurant）；fancy doing（英口语）＝想要做；名词 take a fancy to＝喜欢上。fantasy（U76）＝幻想，勿混。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 1856（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 1856（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "scent",
@@ -103,7 +103,7 @@ window.UnitRegistry.register(
       "readingNote": "p2 一现：一整段的感官锚点——气味先于情节到场，把「老房子被人认真照料过」写进鼻子里。",
       "examTips": "a faint/pleasant scent；动物文里 scent＝嗅迹（追踪线索）；scent vs perfume：一个是天然的/泛指的气味，一个是人工香水。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 4284（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 4284（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "appliance",
@@ -118,7 +118,7 @@ window.UnitRegistry.register(
       "readingNote": "p3 一现：以「一趟一趟搬上来」的器具清单写照顾——临时厨房的规格，就是山姆心里那顿晚饭的规格。",
       "examTips": "household/electrical appliances 家电；可数，注意单复数。构词 apply+-ance 与 application（U 系已覆盖词）区分。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 239（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 239（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "cafeteria",
@@ -133,7 +133,7 @@ window.UnitRegistry.register(
       "readingNote": "p4 一现：cafeteria 被淹是情节齿轮——它一关门，「we cook」才成立，器具（p3）随即派上用场。",
       "examTips": "school/staff cafeteria；campus 话题高频词。与 canteen（机构食堂）、café（咖啡馆）辨析：看取餐方式与场所。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 650（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 650（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "imperative",
@@ -148,7 +148,7 @@ window.UnitRegistry.register(
       "readingNote": "p5 一现：由关怀升级为守则——imperative 的「命令」词源与情节里「不容商量」的语气互为注脚。",
       "examTips": "It is imperative that he (should) be told 虚拟语气高频；同族：essential / vital。名词 imperative（当务之急）与祈使语气（the imperative）也考。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 2465（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 2465（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "dwell",
@@ -163,7 +163,7 @@ window.UnitRegistry.register(
       "readingNote": "p5 一现：dwell on 的否定式是全篇的落点——该想的明天再想，今晚属于不会发洪水的闲谈。",
       "examTips": "dwell on＝反复想/详述（Don't dwell on the past）；阅读中 dwell in＝居住（本义）。dwelling 是名词「住所」，独立词条，勿与动词 dwell 的用法混。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 1538（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP10 实读接触记录　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 1538（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     }
   ],
   "questions": [

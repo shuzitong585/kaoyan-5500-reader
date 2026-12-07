@@ -1,5 +1,5 @@
-// U13 · 5500 词｜原创示范单元（M-A-11：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由母表直出（5500_D档真题层全量名单_V0.1.csv Unit=13 行；提取件 _check\U13_25词语料统计提取.csv）。
+// U13 · 5500 词｜原创示范单元（M-A-11：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=13 行；提取件 _check\U13_25词语料统计提取.csv）。
 // 正文定稿：_draft\U13_body_V1.0.md。字段骨架沿用已验收的 u12.js（22 顶层键）。
 // 本单元母表「官方词形」与「规范词形」25/25 严格相等，manifest 零修正。
 window.UnitRegistry.register({
@@ -7,7 +7,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 13,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Room Above the Co-operative",
   "subtitle": "高频实词 · 原创示范单元 U13",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -636,7 +636,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=13 第 1 行：总频次 10；出现篇数 3；出现年份数 3；近10年频次 9；首次年份 2013；最近年份 2023；真题实际词形 climate(8)、Climate(2)；机器候选等级 B；锚点 2008-T1；锚点覆盖本 Unit 词数 6。"
+            "content": "母表 Unit=13 第 1 行：总频次 10；出现篇数 3；出现年份数 3；近10年频次 9；首次年份 2013；最近年份 2023；考研阅读实际词形 climate(8)、Climate(2)；机器候选等级 B；锚点 2008-T1；锚点覆盖本 Unit 词数 6。"
           }
         ]
       }
@@ -668,7 +668,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=13 第 9 行：总频次 10；出现篇数 8；出现年份数 6；近10年频次 4；首次年份 2008；最近年份 2025；真题实际词形 Association(7)、association(2)、associations(1)；机器候选等级 A；500复现 否。"
+            "content": "母表 Unit=13 第 9 行：总频次 10；出现篇数 8；出现年份数 6；近10年频次 4；首次年份 2008；最近年份 2025；考研阅读实际词形 Association(7)、association(2)、associations(1)；机器候选等级 A；500复现 否。"
           }
         ]
       }
@@ -722,7 +722,7 @@ window.UnitRegistry.register({
       "retryHint": "「重复归属」是词表口径问题，不是频次问题。",
       "analysis": {
         "answer": "C",
-        "answerDetail": "母表「500复现」列只是标记该词同时出现在 500 词库中，属于词表归属口径问题；它与本单元的真题频次统计（各自 10 次）是两件不同的事，也不构成删词依据。按本轮纪律，归属属待人工裁定事项，生产过程中不得擅自改词表，C 正确。A 越权裁定并擅自删词；B 把归属问题误当统计失效——频次统计仍按 5500 语料独立计数；D 虚构了「合并计算」的规则，母表并无此口径。",
+        "answerDetail": "母表「500复现」列只是标记该词同时出现在 500 词库中，属于词表归属口径问题；它与本单元的词频统计（各自 10 次）是两件不同的事，也不构成删词依据。按本轮纪律，归属属待人工裁定事项，生产过程中不得擅自改词表，C 正确。A 越权裁定并擅自删词；B 把归属问题误当统计失效——频次统计仍按 5500 语料独立计数；D 虚构了「合并计算」的规则，母表并无此口径。",
         "location": "第 6 段 第 5 句（教学用法）",
         "navigation": "text",
         "sections": [
@@ -809,7 +809,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U13 · crisis",
-      "context": "crisis 在真题语料里累计 10 次，全部为本形，分布在 10 篇 / 7 年，复数 crises 出现 0 次。",
+      "context": "crisis 在考研阅读语料里累计 10 次，全部为本形，分布在 10 篇 / 7 年，复数 crises 出现 0 次。",
       "prompt": "The crisis, when it came, was a letter with three weeks' notice in it 中的 crisis 意为「______」。（填两个字）",
       "answer": "危机",
       "hint": "那封信里写的是三周后腾房——乐队遇到的是哪一类事？",
@@ -823,7 +823,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U13 · decide",
-      "context": "decide 在真题语料里累计 10 次，其中 Decider(1) 首字母大写，无法判定是标题、绰号还是句首。",
+      "context": "decide 在考研阅读语料里累计 10 次，其中 Decider(1) 首字母大写，无法判定是标题、绰号还是句首。",
       "prompt": "forty-one people who had never had to decide anything together 中的 decide 意为：",
       "options": {
         "A": "决定；作出选择",
@@ -843,7 +843,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U13 · presence",
-      "context": "presence 在真题语料里累计 10 次，全部为本形，无复数、无大写。",
+      "context": "presence 在考研阅读语料里累计 10 次，全部为本形，无复数、无大写。",
       "prompt": "Her presence at rehearsal was, at first, a puzzle to players twice her age 中的 presence 意为「______」。（填两个字）",
       "answer": "在场",
       "hint": "她坐在排练厅里这件事本身，对年长的乐手来说就是个谜。",
@@ -857,7 +857,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词性辨析",
       "stem": "U13 · kind",
-      "context": "kind 在真题语料里累计 10 次，名词「种类」与形容词「友善的」同形，统计无法区分。",
+      "context": "kind 在考研阅读语料里累计 10 次，名词「种类」与形容词「友善的」同形，统计无法区分。",
       "prompt": "the band was the only kind of institution left in Wrenfield 中的 kind 意为：",
       "options": {
         "A": "友善的（形容词）",
@@ -877,7 +877,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U13 · goal",
-      "context": "goal 在真题语料里累计 10 次，goal(5) 与 goals(5) 各半，无大写。",
+      "context": "goal 在考研阅读语料里累计 10 次，goal(5) 与 goals(5) 各半，无大写。",
       "prompt": "Her goal was modest 中的 goal 意为「______」。（填两个字）",
       "answer": "目标",
       "hint": "后面破折号列出的三样东西，正是她想达到的东西。",
@@ -891,7 +891,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "一词多义",
       "stem": "U13 · living",
-      "context": "living 在真题语料里累计 10 次，全部为本形；作分词、形容词、名词三种身份无法从词形区分。",
+      "context": "living 在考研阅读语料里累计 10 次，全部为本形；作分词、形容词、名词三种身份无法从词形区分。",
       "prompt": "it had been living on a kindness rather than a lease 中的 living on 意为：",
       "options": {
         "A": "居住在某地",

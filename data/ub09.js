@@ -3,14 +3,14 @@
 // 已正式登记：status=official；unit-manifest 补编条目已增补 UB09（validateOfficialUnit 生效）。
 // 词表：UB09_最终词表候选_V1.0.csv 冻结 6 词方案（500 词故事词卡 EP16 实读接触级，定稿顺序 thesis→discount→exotic→twist→ample→deplete）。
 // sequence=26 为运行期显示序号，不代表 U26 词汇归属；UB09 不计入主表 112 Unit / 2799 词位。
-// 来源：全部 6 词为 500 词故事词卡 EP16 实读接触记录，P4 真题未命中，严禁虚标频次。
+// 来源：全部 6 词为 500 词故事词卡 EP16 实读接触记录，P4 考研阅读未命中，严禁虚标频次。
 window.UnitRegistry.register(
 {
   "id": "UB09",
   "status": "official",
   "sequence": 26,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Attachment",
   "subtitle": "补编小单元 · 原创短篇 UB09",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -33,7 +33,7 @@ window.UnitRegistry.register(
     "title": "材料应用",
     "summary": "4 题 · 用本篇原创材料反推词义",
     "intro": "用本篇材料里的出现证据，<br>反推这个词该怎么用。",
-    "note": "本篇正文为原创示范材料，非真题原文。全部 6 词为 500 词故事词卡 EP16 实读接触记录（1 集级），母库 V1.0 序号已核验，P4 真题未命中，严禁虚标真题频次与篇目。",
+    "note": "本篇正文为原创示范材料，非真题原文。全部 6 词为 500 词故事词卡 EP16 实读接触记录（1 集级），母库 V1.0 序号已核验，P4 考研阅读未命中，严禁虚标词频与篇目。",
     "verifiedAt": "2026-10-29",
     "reviewStatus": "draft_pending_human_review"
   },
@@ -88,7 +88,7 @@ window.UnitRegistry.register(
       "readingNote": "p1 一现：附件的第一页就是她的过去——thesis 在此既是物证，也是「被阅读的人生」的意象起点。",
       "examTips": "write/submit a thesis；doctoral thesis（博士论文）；thesis statement（主旨句）写作高频。theory（U21）＝理论，勿混。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 4983（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 4983（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "discount",
@@ -103,7 +103,7 @@ window.UnitRegistry.register(
       "readingNote": "p2 一现：discount 在此是账目戏法的关键道具——「折让」把偷走的钱写成省下的钱。",
       "examTips": "at a discount（打折；受冷遇）、discount rate（贴现率，财经阅读高频）；引申 discount a possibility（排除可能性）。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 1410（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 1410（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "exotic",
@@ -118,7 +118,7 @@ window.UnitRegistry.register(
       "readingNote": "p3 一现：监控截图里的「显眼标记」——exotic 的「异域醒目」义让一件外套成为全篇唯一可追的人形线索。",
       "examTips": "exotic species（外来物种，生态话题高频）；exotic culture / dishes（异域文化/风味）。拼写辨析：erotic 与 exotic 仅形近，且 erotic 不在母库 V1.0 词条内，见形勿混。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 1780（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 1780（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "twist",
@@ -133,7 +133,7 @@ window.UnitRegistry.register(
       "readingNote": "p4 一现：全篇情绪转折点——twist 的主语不是情节而是记忆本身；温柔经此获得「第二读法」。",
       "examTips": "twist the truth / sb's words（歪曲）阅读高频；plot twist（情节反转）。判断本义还是引申义看宾语：瓶盖是本义，真话与记忆是引申。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 5174（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 5174（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "ample",
@@ -148,7 +148,7 @@ window.UnitRegistry.register(
       "readingNote": "p5 一现：两连用（ample…ample…）是导师的话术——先承认证据充足，再抽掉指向自己的那一环。",
       "examTips": "ample evidence / opportunity / space；与 enough 辨析：ample 更书面、含「绰绰有余」。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 184（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 184（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "deplete",
@@ -163,7 +163,7 @@ window.UnitRegistry.register(
       "readingNote": "p5 一现：终章收束——「是」这个字先耗尽侥幸，再翻转批注的含义；deplete 的宾语从资源滑向人心。",
       "examTips": "deplete resources / ozone layer（生态、能源话题高频）；名词 depletion 独立派生不收。与 exhaust 辨析：deplete 强调「存量被一点点用空」。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 1306（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP16 实读接触记录　·　定位 EP16（词卡词性/核心义/语境已实读）　·　母库序号 1306（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     }
   ],
   "questions": [

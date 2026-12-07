@@ -1,4 +1,4 @@
-// U23 · 5500 词｜原创示范单元（M-A-23：正文为原创撰写，非真题原文，不与任何真题篇目对应）
+// U23 · 5500 词｜原创示范单元（M-A-23：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
 // 由阶段 2 内容资产转换（U23_内容数据_V1.0.json）；字段骨架沿用 u17.js / u18.js / u19.js / u20.js / u21.js / u22.js（22 顶层键）。
 // 阶段 3 补齐件（待人工终审）：段落对照译文 / 学习目标 / 搭配片段 / 阅读题重试引导。
 // 扩展义为空字符串表示「本层无内容」，渲染层不输出占位文字。
@@ -8,7 +8,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 23,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Mark Book",
   "subtitle": "高频实词 · 原创示范单元 U23",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -147,7 +147,7 @@ window.UnitRegistry.register({
       "collocation": "a pilot term",
       "contextualExample": "Whatever the Board decided about the test, the autumn would be treated as a pilot term, and the results would be published to the whole town.",
       "readingNote": "「学期」：a pilot term 的 pilot 是名词作定语（试点）；results would be published 表对全镇的承诺。",
-      "examTips": "锚点 2007-T2 的 the defining term＝「定义性术语」；long-term＝长期的；in the medium term＝中期内；「学期」义为本篇正文用法，真题语料未直接命中，基础义不取学期",
+      "examTips": "锚点 2007-T2 的 the defining term＝「定义性术语」；long-term＝长期的；in the medium term＝中期内；「学期」义为本篇正文用法，考研阅读语料未直接命中，基础义不取学期",
       "forms": [
         "term"
       ],

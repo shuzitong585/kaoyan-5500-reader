@@ -3,14 +3,14 @@
 // 已正式登记：status=official；unit-manifest 补编条目已增补 UB06（validateOfficialUnit 生效）。
 // 词表：UB06_最终词表候选_V1.0.csv 冻结 7 词方案 A（500 词故事词卡 EP06 实读接触级，定稿顺序 energetic→orbit）。
 // sequence=23 为运行期显示序号，不代表 U23 词汇归属；UB06 不计入主表 112 Unit / 2799 词位。
-// 来源：全部 7 词为 500 词故事词卡 EP06 实读接触记录，P4 真题未命中，严禁虚标频次。
+// 来源：全部 7 词为 500 词故事词卡 EP06 实读接触记录，P4 考研阅读未命中，严禁虚标频次。
 window.UnitRegistry.register(
 {
   "id": "UB06",
   "status": "official",
   "sequence": 23,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Shortest Praise",
   "subtitle": "补编小单元 · 原创短篇 UB06",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -33,7 +33,7 @@ window.UnitRegistry.register(
     "title": "材料应用",
     "summary": "4 题 · 用本篇原创材料反推词义",
     "intro": "用本篇材料里的出现证据，<br>反推这个词该怎么用。",
-    "note": "本篇正文为原创示范材料，非真题原文。全部 7 词为 500 词故事词卡 EP06 实读接触记录（1 集级），母库 V1.0 序号已核验，P4 真题未命中，严禁虚标真题频次与篇目。",
+    "note": "本篇正文为原创示范材料，非真题原文。全部 7 词为 500 词故事词卡 EP06 实读接触记录（1 集级），母库 V1.0 序号已核验，P4 考研阅读未命中，严禁虚标词频与篇目。",
     "verifiedAt": "2026-10-29",
     "reviewStatus": "draft_pending_human_review"
   },
@@ -88,7 +88,7 @@ window.UnitRegistry.register(
       "readingNote": "p1 一现：午夜点题（办公室本该瘫倒，团队却 stayed energetic），与 p2 的 vigorous 形成「人有劲 → 做事有力」的递进。",
       "examTips": "energetic 形容词＝精力充沛的（an energetic team / an energetic approach）；名词 energy（精力；能源）已在 U11 覆盖；energetically 为副词、非母库词形，不进 forms。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 1652（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 1652（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "vigorous",
@@ -103,7 +103,7 @@ window.UnitRegistry.register(
       "readingNote": "p2 一现：修饰实干方式（with vigorous, unglamorous work），力度落在「一次一个故障、每项签两遍」的执行强度上；与 p1 的 energetic 一人一事对照。",
       "examTips": "vigorous 强调力度与强度，主语可以是行动、生长或运动（vigorous exercise 剧烈运动）；energetic 强调人本身的劲头。试比较：an energetic reply（回得来劲）vs a vigorous reply（回得有力）。vigorously 为副词、非母库词形，不进 forms。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 5308（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 5308（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "flourish",
@@ -118,7 +118,7 @@ window.UnitRegistry.register(
       "readingNote": "p3 一现：以「人人判死的枝条照样开花」的比喻承载项目复苏——从断供到订单回流，是本段的叙事转折。",
       "examTips": "flourish 作动词＝繁荣、蓬勃发展（arts flourish / the economy flourishes）；作名词多用于 with a flourish（华丽地一挥）。本义「茂盛生长」与比喻义「兴旺」在考试里都出现，注意语境。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 1965（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 1965（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "attain",
@@ -135,7 +135,7 @@ window.UnitRegistry.register(
       "forms": [
         "attained"
       ],
-      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 325（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 325（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "outstanding",
@@ -150,7 +150,7 @@ window.UnitRegistry.register(
       "readingNote": "p4 一现：评审主任只说一个词——呼应篇名「他只夸了三个字」；全篇主用「杰出」义，另两义见 extendedMeaning 与 pr3。",
       "examTips": "outstanding 三义高频：①杰出的（an outstanding scientist）；②未解决的（outstanding issues 待办事项）；③未偿付的（outstanding debts 未清账款，财务阅读常见）。与 stand out（v. 突出）同族：She stands out in a crowd。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 3410（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 3410（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "incredible",
@@ -165,7 +165,7 @@ window.UnitRegistry.register(
       "readingNote": "p4 一现：借旁观者视角收束九天翻盘的速度——incredible 标记的是「听者觉得难以置信」，而艾丽丝只当它是开着灯做完的算术。",
       "examTips": "incredible 修饰事物＝难以置信的/惊人的（an incredible story / incredible results）；incredulous 修饰人＝不肯轻信的（an incredulous look），阅读高频混淆对。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 2496（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 2496（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "orbit",
@@ -180,7 +180,7 @@ window.UnitRegistry.register(
       "readingNote": "p5 一现：尾声悬念——陌生资本绕着账户「转而不落」，与 p1 的召回函同入一个抽屉；比喻义由情节（不投资、不出售、不承诺）支撑，非生硬插词。",
       "examTips": "本义：orbit the Earth（绕地球运行）/ put a satellite into orbit；比喻义：in sb's orbit（在某人的活动范围内）。判断比喻还是本义，看主语是航天器还是人、资金、话题。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 3367（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP06 实读接触记录　·　定位 EP06（词卡词性/核心义/语境已实读）　·　母库序号 3367（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     }
   ],
   "questions": [

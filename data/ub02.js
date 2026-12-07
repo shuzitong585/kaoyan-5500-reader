@@ -3,14 +3,14 @@
 // 已正式登记：status=official；unit-manifest 补编条目已增补 UB02（validateOfficialUnit 生效）。
 // 词表：UB02_最终词表_V1.0.csv 冻结 25 词（future/past + 23 个 A1 已锁词，ASCII 字母序）。
 // sequence=19 为运行期显示序号，不代表 U19 词汇归属；UB02 不计入主表 112 Unit / 2799 词位。
-// 来源：future/past 取 D4 续审 D 档频次；其余 23 词为 500 A1 已锁词（外部证据源），P4 真题未命中，严禁虚标频次。
+// 来源：future/past 取 D4 续审 D 档频次；其余 23 词为 500 A1 已锁词（外部证据源），P4 考研阅读未命中，严禁虚标频次。
 window.UnitRegistry.register(
 {
   "id": "UB02",
   "status": "official",
   "sequence": 19,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Salt Ledger",
   "subtitle": "高频实词 · 原创补编单元 UB02",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -33,7 +33,7 @@ window.UnitRegistry.register(
     "title": "材料应用",
     "summary": "4 题 · 用本篇原创材料反推词义",
     "intro": "用本篇材料里的出现证据，<br>反推这个词该怎么用。",
-    "note": "本篇正文为原创示范材料，非真题原文。future / past 的来源为 D4 续审的 D 档统计；其余 23 词为 500 A1 已锁词（外部证据源），P4 真题未命中，严禁虚标真题频次与篇目。",
+    "note": "本篇正文为原创示范材料，非真题原文。future / past 的来源为 D4 续审的 D 档统计；其余 23 词为 500 A1 已锁词（外部证据源），P4 考研阅读未命中，严禁虚标词频与篇目。",
     "verifiedAt": "2026-10-28",
     "reviewStatus": "draft_pending_human_review"
   },
@@ -124,7 +124,7 @@ window.UnitRegistry.register(
       "readingNote": "p4 只出现一次，作表语 + enough that 结果从句，是本篇唯一一个「曾经充裕」的正面形容词，与后半篇的短缺形成对照。",
       "examTips": "abundant 接 in（a region abundant in fish），不接 with；abundant 修饰物不修饰人；与 enough 连用时用 abundant enough to do / that 从句。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP19 已锁词　·　母库序号 21（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP19 已锁词　·　母库序号 21（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "abuse",
@@ -139,7 +139,7 @@ window.UnitRegistry.register(
       "readingNote": "p2 取「滥用公款」义，冒号后是它的具体所指（十一笔虚假付款）。全篇不含「虐待」义，两义留给扩展义与复盘对比。",
       "examTips": "abuse of + 被滥用之物（abuse of power / of funds）；名词与动词同形，重音都在第二音节；「虐待」义多与 child / drug / alcohol 搭配，本篇不用。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP16 已锁词　·　母库序号 22（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP16 已锁词　·　母库序号 22（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "accomplish",
@@ -156,7 +156,7 @@ window.UnitRegistry.register(
       "forms": [
         "accomplished"
       ],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP06 已锁词　·　母库序号 36（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP06 已锁词　·　母库序号 36（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "administer",
@@ -173,7 +173,7 @@ window.UnitRegistry.register(
       "forms": [
         "administered"
       ],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP21 已锁词　·　母库序号 77（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP21 已锁词　·　母库序号 77（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "autonomy",
@@ -188,7 +188,7 @@ window.UnitRegistry.register(
       "readingNote": "p5 只出现一次，指协议里写明的「合作社自主」，是全篇的转折点：自治权同时成了债务不能一笔勾销的原因。",
       "examTips": "autonomy 是不可数名词，通常不加 -s；搭配 grant / give / enjoy autonomy，介词常用 from（autonomy from the state）；形容词 autonomous，副词 autonomously。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP17 已锁词　·　母库序号 350（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP17 已锁词　·　母库序号 350（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "bankrupt",
@@ -203,7 +203,7 @@ window.UnitRegistry.register(
       "readingNote": "p1 只出现一次，用 go bankrupt 这一固定动词短语（gone 是 go 的过去分词）。与本篇的 failure 同指一事，相互印证。",
       "examTips": "破产是 go bankrupt（形容词表语），不说 go to bankrupt；bankrupt 与 bank（银行 / 河岸）只是形近，语义无关；动词用法 bankrupt sb 是「使破产」。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP02 已锁词　·　母库序号 398（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP02 已锁词　·　母库序号 398（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "coordinate",
@@ -218,7 +218,7 @@ window.UnitRegistry.register(
       "readingNote": "p2 末句作动词，宾语是三个部门（人 / 机构），不是「坐标」。全篇不含名词「坐标」义。",
       "examTips": "coordinate 作动词时宾语多为活动或人；与某人配合用 coordinate with sb；名词「坐标」恒用复数 coordinates；拼写别丢第二个 o（co-ordinate 是英式旧拼法）。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP19 已锁词　·　母库序号 1086（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP19 已锁词　·　母库序号 1086（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "defy",
@@ -233,7 +233,7 @@ window.UnitRegistry.register(
       "readingNote": "p3 用不定式作主语（To defy him in public），与 to agree 并列对照，构成本段的取舍。全篇不含 defy description 这类引申用法。",
       "examTips": "defy 的宾语是人、命令、规则；「难以形容」用 defy description / belief，此时主语多为事物；名词 defiance，形容词 defiant。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP17 已锁词　·　母库序号 1275（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP17 已锁词　·　母库序号 1275（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "drawback",
@@ -248,7 +248,7 @@ window.UnitRegistry.register(
       "readingNote": "p2 独立成句，后接冒号式的解释（其实是下一句详述）：抵押权让追款与复工相互冲突。注意它不是 draw 的派生用法。",
       "examTips": "drawback 后可接 of / to（the drawback of the plan / a drawback to living here）；不要写成 draw back（那是动词短语「后退 / 退缩」）；与 disadvantage 近义，但 drawback 更常用于「方案 / 条件」的弊处。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP05 已锁词　·　母库序号 1503（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP05 已锁词　·　母库序号 1503（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "exaggerate",
@@ -263,7 +263,7 @@ window.UnitRegistry.register(
       "readingNote": "p3 末句用否定不定式 not to exaggerate，是全篇的写作立场：只数，不夸大。这也是本单元不虚标频次的内容层对应。",
       "examTips": "exaggerate 是及物动词，直接接宾语（exaggerate the risks），不加 about；名词 exaggeration，固定说法 It is no exaggeration to say that...；别与 extra（额外的）牵强联系，只是形近。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP16 已锁词　·　母库序号 1745（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP16 已锁词　·　母库序号 1745（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "fraud",
@@ -278,7 +278,7 @@ window.UnitRegistry.register(
       "readingNote": "p2 先以「the word fraud」出现（她在斟酌用词），再以定义句出现；p6 再提一次（报道回避了它）。三处都在强调「认定」与「证据」的距离。",
       "examTips": "fraud 作「欺诈行为」不可数（commit fraud），作「骗子」可数（He is a fraud）；介词搭配 fraud on sb；与 deception 近义，但 fraud 更偏法律与金钱。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP07 已锁词　·　母库序号 2037（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP07 已锁词　·　母库序号 2037（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "household",
@@ -295,7 +295,7 @@ window.UnitRegistry.register(
       "forms": [
         "households"
       ],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP10 已锁词　·　母库序号 2386（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP10 已锁词　·　母库序号 2386（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "ignorance",
@@ -310,7 +310,7 @@ window.UnitRegistry.register(
       "readingNote": "p3 取「不了解事实」义，且带评价（useful）：无知成了免责的挡箭牌。介词固定用 of。",
       "examTips": "ignorance of + 对象（ignorance of the law）；in ignorance of 表「不知道」；别与 innocent（无辜的）混；动词 ignore 是「忽视」，与「不知道」不同。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP04 已锁词　·　母库序号 2437（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP04 已锁词　·　母库序号 2437（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "indifferent",
@@ -327,7 +327,7 @@ window.UnitRegistry.register(
       "forms": [
         "indifference"
       ],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP01 已锁词　·　母库序号 2505（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP01 已锁词　·　母库序号 2505（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "interpret",
@@ -342,7 +342,7 @@ window.UnitRegistry.register(
       "readingNote": "p5 取「解释条款」义，逐条（clause by clause）解释，宾语是文本；全篇不含「口译」义。",
       "examTips": "interpret 作「理解为」时用 interpret sth as sth；作「口译」时不及物（interpret for the delegation）；名词 interpretation 兼指「解释」与「演绎」。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP01 已锁词　·　母库序号 2609（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP01 已锁词　·　母库序号 2609（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "investigate",
@@ -359,7 +359,7 @@ window.UnitRegistry.register(
       "forms": [
         "investigated"
       ],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP07 已锁词　·　母库序号 2635（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP07 已锁词　·　母库序号 2635（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "manufacture",
@@ -374,7 +374,7 @@ window.UnitRegistry.register(
       "readingNote": "p4 用不定式 to manufacture 作 nothing 的后置修饰，字面是「没有东西可造」，暗指生产线已卖。全篇不含「捏造」义。",
       "examTips": "manufacture 指工业化大批量生产，手工小量制作用 make；名词 manufacturer 是「制造商」；「捏造证据」是固定搭配 manufacture evidence。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP18 已锁词　·　母库序号 2951（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP18 已锁词　·　母库序号 2951（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "nutrition",
@@ -389,7 +389,7 @@ window.UnitRegistry.register(
       "readingNote": "p4 只出现一次，作定语修饰 survey。nutrition 是不可数名词，指「营养（这件事 / 这门学问）」，不指某一种营养素。",
       "examTips": "nutrition 不可数，不说 a nutrition / nutritions；营养素是 nutrient；形容词 nutritional（nutritional value）；nutritionist 是「营养师」。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP12 已锁词　·　母库序号 3286（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP12 已锁词　·　母库序号 3286（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "offend",
@@ -404,7 +404,7 @@ window.UnitRegistry.register(
       "readingNote": "p3 用否定句起段（had not come to offend anyone），紧接着用 the offence 一词反转：数数本身就是冒犯。动词与派生名词同段并置。",
       "examTips": "offend sb 直接接人，不加 to；被动 be offended by / at；名词英式 offence、美式 offense；offend against 后接法律或原则。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP04 已锁词　·　母库序号 3324（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP04 已锁词　·　母库序号 3324（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "overcome",
@@ -419,7 +419,7 @@ window.UnitRegistry.register(
       "readingNote": "p6 用不定式作目的状语（To overcome...），宾语是抽象的「说法 / 版本」，不是具体困难。全篇不含 be overcome by 这一被动义。",
       "examTips": "过去式是 overcame，过去分词是 overcome（不是 overcomed）；overcome 的宾语多为困难、障碍、恐惧；be overcome by 表「被（情绪）压倒」，主语是人。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP20 已锁词　·　母库序号 3417（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP20 已锁词　·　母库序号 3417（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "participate",
@@ -434,7 +434,7 @@ window.UnitRegistry.register(
       "readingNote": "p5 用 participate as（以…身份参加），不是 participate in；两者都对，但 as 后接身份、in 后接活动。本卡 forms 不含 part。",
       "examTips": "participate 是不及物动词，必须带 in（participate in the hearing），不能说 participate the hearing；身份用 as；别把 part 当成它的词形变化。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP18 已锁词　·　母库序号 3486（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP18 已锁词　·　母库序号 3486（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "persist",
@@ -449,7 +449,7 @@ window.UnitRegistry.register(
       "readingNote": "p6 用不定式 to persist，前有 no way 否定：距离使「坚持」不成立。全篇不含 persist in doing（执意）这一贬义倾向的用法。",
       "examTips": "persist 后接 in doing（执意做，常含贬义）或 with sth（坚持做下去）；「持续存在」义主语多为事物（The problem persists）；形容词 persistent 两义并存。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP06 已锁词　·　母库序号 3566（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP06 已锁词　·　母库序号 3566（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "schedule",
@@ -466,7 +466,7 @@ window.UnitRegistry.register(
       "forms": [
         "scheduled"
       ],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP19 已锁词　·　母库序号 4286（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP19 已锁词　·　母库序号 4286（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     }
   ],
   "questions": [

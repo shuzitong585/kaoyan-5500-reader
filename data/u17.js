@@ -1,5 +1,5 @@
-// U17 · 5500 词｜原创示范单元（M-A-15：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由母表直出（5500_D档真题层全量名单_V0.1.csv Unit=17 行；提取件 _check\U17_25词语料统计提取.csv）。
+// U17 · 5500 词｜原创示范单元（M-A-15：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=17 行；提取件 _check\U17_25词语料统计提取.csv）。
 // 正文定稿：_draft\U17_body_V1.0.md。字段骨架沿用已验收的 u16.js（22 顶层键）。
 // 本单元母表「官方词形」与「规范词形」25/25 严格相等，manifest 零修正。
 window.UnitRegistry.register({
@@ -7,7 +7,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 17,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Meridian Room",
   "subtitle": "高频实词 · 原创示范单元 U17",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -218,7 +218,7 @@ window.UnitRegistry.register({
       "englishDefinition": "to provide money for a project or organization",
       "collocation": "fund two seasons of fieldwork　/　public funding",
       "contextualExample": "they had funded two seasons of fieldwork",
-      "readingNote": "funding(5)/funded(2)/fund(1)/funds(1)——-ing 5 次、-ed 2 次，动词形合计 7 次，名词原形与复数各 1 次；也就是说这个词在真题里主要作动词用（资助），不能只记「基金」。9 次铺 7 篇 / 5 年，近 10 年 4 次。",
+      "readingNote": "funding(5)/funded(2)/fund(1)/funds(1)——-ing 5 次、-ed 2 次，动词形合计 7 次，名词原形与复数各 1 次；也就是说这个词在考研阅读里主要作动词用（资助），不能只记「基金」。9 次铺 7 篇 / 5 年，近 10 年 4 次。",
       "examEvidence": "总频次 9 次　·　出现 7 篇 / 5 年　·　近10年 4 次　·　首次 2008 / 最近 2020　｜　语料词形：funding(5)；funded(2)；fund(1)；funds(1)　｜　母表标记：等级 A · 500复现 否",
       "examTips": "fund 作动词「为…提供资金」（fund a survey）；作名词常用复数 funds（资金）；funding 是不可数的「经费」；注意 fond（喜欢）拼写不同。",
       "forms": [
@@ -418,7 +418,7 @@ window.UnitRegistry.register({
       "englishDefinition": "at or towards the back of something, or remaining after others have gone",
       "collocation": "stay behind　/　behind the desk",
       "contextualExample": "What stayed behind was smaller and older",
-      "readingNote": "behind(7)/Behind(1)——单一词形，无比较级。8 次铺 7 篇 / 7 年，篇内密度约 1.1 次 / 篇，覆盖 2007–2025 全周期。behind 既可作介词（behind the desk），也可作副词（stay behind），两种用法在真题里都常见。",
+      "readingNote": "behind(7)/Behind(1)——单一词形，无比较级。8 次铺 7 篇 / 7 年，篇内密度约 1.1 次 / 篇，覆盖 2007–2025 全周期。behind 既可作介词（behind the desk），也可作副词（stay behind），两种用法在考研阅读里都常见。",
       "examEvidence": "总频次 8 次　·　出现 7 篇 / 7 年　·　近10年 4 次　·　首次 2007 / 最近 2025　｜　语料词形：behind(7)；Behind(1)　｜　母表标记：等级 A · 500复现 否",
       "examTips": "behind 作副词＝在后面 / 落后（fall behind＝落后）；leave sth behind＝留下；behind schedule＝落后于计划；作介词还可表「是…的原因」（the reasons behind the decision）。",
       "forms": []
@@ -564,7 +564,7 @@ window.UnitRegistry.register({
       "options": {
         "A": "8 次说明该词在 2005–2025 全周期内分布广泛，属稳定高频词",
         "B": "等级 C 说明这 8 次不应计入该词的总频次",
-        "C": "8 次全部来自同一篇，篇内密度 8 次 / 篇，不能据此推断该词在真题中普遍高频",
+        "C": "8 次全部来自同一篇，篇内密度 8 次 / 篇，不能据此推断该词在考研阅读中普遍高频",
         "D": "近 10 年 8 次且首次年份是 2022，说明该词自 2022 年才进入英语"
       },
       "correctAnswer": "C",
@@ -582,7 +582,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=17 第 22 行：总频次 8；出现篇数 1；出现年份数 1；近10年频次 8；首次年份 2022；最近年份 2022；真题实际词形 plastic(4)；plastics(4)；机器候选等级 C；500复现 否；锚点 2009-T4；锚点覆盖 4；出现篇目 2022-T1。"
+            "content": "母表 Unit=17 第 22 行：总频次 8；出现篇数 1；出现年份数 1；近10年频次 8；首次年份 2022；最近年份 2022；考研阅读实际词形 plastic(4)；plastics(4)；机器候选等级 C；500复现 否；锚点 2009-T4；锚点覆盖 4；出现篇目 2022-T1。"
           }
         ]
       }
@@ -614,7 +614,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=17 第 11 行：总频次 9；出现篇数 7；出现年份数 5；近10年频次 4；首次年份 2008；最近年份 2020；真题实际词形 funding(5)；funded(2)；fund(1)；funds(1)；机器候选等级 A；500复现 否；锚点 2009-T4；锚点覆盖 4；出现篇目 2008-T2、2012-T1、2014-T3、2014-T4、2019-T2、2020-T1、2020-T2。"
+            "content": "母表 Unit=17 第 11 行：总频次 9；出现篇数 7；出现年份数 5；近10年频次 4；首次年份 2008；最近年份 2020；考研阅读实际词形 funding(5)；funded(2)；fund(1)；funds(1)；机器候选等级 A；500复现 否；锚点 2009-T4；锚点覆盖 4；出现篇目 2008-T2、2012-T1、2014-T3、2014-T4、2019-T2、2020-T1、2020-T2。"
           }
         ]
       }
@@ -755,7 +755,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U17 · single",
-      "context": "single 在真题语料里累计 10 次，词形为 single(9) / singled(1)，后者来自短语 single out。",
+      "context": "single 在考研阅读语料里累计 10 次，词形为 single(9) / singled(1)，后者来自短语 single out。",
       "prompt": "appeared as a single line 中的 single 意为「______」。（填三个字，表示「只有一个」）",
       "answer": "单一的",
       "hint": "它修饰 line，说的是「很多行」还是「只有一行」？",
@@ -769,7 +769,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U17 · species",
-      "context": "species 在真题语料里累计 11 次，词形全部为 species(11)；该词单复数同形。",
+      "context": "species 在考研阅读语料里累计 11 次，词形全部为 species(11)；该词单复数同形。",
       "prompt": "a species of small wading bird 中的 species 意为：",
       "options": {
         "A": "物种；种类",
@@ -789,7 +789,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U17 · drive",
-      "context": "drive 在真题语料里累计 9 次，词形为 drive(5) / driving(3) / Driving(1)，语料中无 drove、无 driven。",
+      "context": "drive 在考研阅读语料里累计 9 次，词形为 drive(5) / driving(3) / Driving(1)，语料中无 drove、无 driven。",
       "prompt": "started a drive to raise money for a proper survey 中的 drive 意为：",
       "options": {
         "A": "驾驶；行车",
@@ -809,7 +809,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U17 · fund",
-      "context": "fund 在真题语料里累计 9 次，词形为 funding(5) / funded(2) / fund(1) / funds(1)，动词形合计 7 次。",
+      "context": "fund 在考研阅读语料里累计 9 次，词形为 funding(5) / funded(2) / fund(1) / funds(1)，动词形合计 7 次。",
       "prompt": "they had funded two seasons of fieldwork 中的 funded 意为「______」。（填两个字，指提供资金）",
       "answer": "资助",
       "hint": "两个季度的野外工作，需要的是人手还是钱？",
@@ -823,7 +823,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U17 · nuclear",
-      "context": "nuclear 在真题语料里累计 10 次，词形为 nuclear(8) / Nuclear(2)，只出现在 3 篇 / 3 年。",
+      "context": "nuclear 在考研阅读语料里累计 10 次，词形为 nuclear(8) / Nuclear(2)，只出现在 3 篇 / 3 年。",
       "prompt": "The households that arrived with it were nuclear in the older sense of the word 中的 nuclear 意为：",
       "options": {
         "A": "核能的；原子能的",
@@ -843,7 +843,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U17 · behind",
-      "context": "behind 在真题语料里累计 8 次，词形为 behind(7) / Behind(1)，只作介词或副词。",
+      "context": "behind 在考研阅读语料里累计 8 次，词形为 behind(7) / Behind(1)，只作介词或副词。",
       "prompt": "What stayed behind was smaller and older 中 stayed behind 意为「______」。（填两个字，指没有离开）",
       "answer": "留下",
       "hint": "电站关闭后，一部分人走了，另一部分人怎么样了？",

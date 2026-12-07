@@ -1,12 +1,12 @@
-// U11 · 5500 词｜原创示范单元（M-A-09：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由母表直出（5500_D档真题层全量名单_V0.1.csv Unit=11 行；提取件 _check\U11_25词语料统计提取.csv）。
+// U11 · 5500 词｜原创示范单元（M-A-09：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=11 行；提取件 _check\U11_25词语料统计提取.csv）。
 // 正文定稿：_draft\U11_body_V1.0.md。字段骨架沿用已验收的 u10.js（22 顶层键）。
 window.UnitRegistry.register({
   "id": "U11",
   "status": "official",
   "sequence": 11,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Figures on the Break-Room Wall",
   "subtitle": "高频实词 · 原创示范单元 U11",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -338,7 +338,7 @@ window.UnitRegistry.register({
       "englishDefinition": "a cause or explanation for something",
       "collocation": "the reason the numbers had climbed　/　for this reason",
       "contextualExample": "What it could not show was the reason the numbers had climbed",
-      "readingNote": "reason(12)——12 次全部是 reason 本形，无屈折、无大写。需说明一项母表缺陷：官方词形列在该词后多带了一个句点（reason.），而同一行的规范词形、真题统计词元、真题实际词形三列均为 reason，可判定句点为转录痕迹；候选 manifest 已按规范词形立目，母表本身未改动，详见报告遗留事项。",
+      "readingNote": "reason(12)——12 次全部是 reason 本形，无屈折、无大写。需说明一项母表缺陷：官方词形列在该词后多带了一个句点（reason.），而同一行的规范词形、考研阅读统计词元、考研阅读实际词形三列均为 reason，可判定句点为转录痕迹；候选 manifest 已按规范词形立目，母表本身未改动，详见报告遗留事项。",
       "examEvidence": "总频次 12 次　·　出现 11 篇 / 8 年　·　近10年 4 次　·　首次 2005 / 最近 2021　｜　语料词形：reason(12)　｜　机器候选等级：疑似超纲/待核（官方词形列带句点）",
       "examTips": "the reason why ... is that ...（❌ is because）；for this reason＝因此；reason with sb＝说服某人；reasonable 是「合理的」，不是「有理由的」。",
       "forms": ["reasons", "reasoned", "reasoning", "reasonable"]
@@ -572,7 +572,7 @@ window.UnitRegistry.register({
       "options": {
         "A": "14 次分布在 14 篇，属均匀分布，可广泛引用",
         "B": "Productivity(2) 大写说明该词在语料中被用作形容词",
-        "C": "该词高度集中在少数篇目，引用时须注明「篇内密度高」，不能表述为「在真题中广泛出现」",
+        "C": "该词高度集中在少数篇目，引用时须注明「篇内密度高」，不能表述为「在考研阅读中广泛出现」",
         "D": "该词在语料中仅出现 3 次，篇数为 14"
       },
       "correctAnswer": "C",
@@ -600,7 +600,7 @@ window.UnitRegistry.register({
       "number": 4,
       "type": "数据缺陷识别",
       "paragraphId": "p2",
-      "prompt": "reason 在母表语料中累计 12 次。母表 Unit=11 第 23 行的「官方词形」列写作 reason.（带句点），而同一行的「规范词形」「真题统计词元」两列写作 reason，「真题实际词形」列为 reason(12)，机器候选等级标为「疑似超纲/待核」。据此，下列判断正确的是：",
+      "prompt": "reason 在母表语料中累计 12 次。母表 Unit=11 第 23 行的「官方词形」列写作 reason.（带句点），而同一行的「规范词形」「考研阅读统计词元」两列写作 reason，「考研阅读实际词形」列为 reason(12)，机器候选等级标为「疑似超纲/待核」。据此，下列判断正确的是：",
       "options": {
         "A": "reason 属超纲词，本轮不应收录，应换词处理",
         "B": "reason. 与 reason 是两个不同词条，必须分别立目",
@@ -612,7 +612,7 @@ window.UnitRegistry.register({
       "retryHint": "同一行四个字段里，只有一个带句点；先看哪个字段是项目的规范口径。",
       "analysis": {
         "answer": "D",
-        "answerDetail": "同一行四个字段中，规范词形、真题统计词元、真题实际词形都写作 reason，实际词频为 12 次；只有「官方词形」列多了一个句点，这是转录痕迹而非语义差异。因此应按规范词形 reason 立目，同时把官方词形列的缺陷作为上游问题上报，而不是改词或换词。",
+        "answerDetail": "同一行四个字段中，规范词形、考研阅读统计词元、考研阅读实际词形都写作 reason，实际词频为 12 次；只有「官方词形」列多了一个句点，这是转录痕迹而非语义差异。因此应按规范词形 reason 立目，同时把官方词形列的缺陷作为上游问题上报，而不是改词或换词。",
         "location": "正文第 2 段 第 4 句",
         "navigation": "text",
         "sections": [
@@ -699,7 +699,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U11 · instead",
-      "context": "instead 在真题语料里累计 14 次，Instead(7) 与 instead(7) 各占一半，大写那 7 次都是句首。",
+      "context": "instead 在考研阅读语料里累计 14 次，Instead(7) 与 instead(7) 各占一半，大写那 7 次都是句首。",
       "prompt": "Instead of building its own plant 中的 instead of 意为「______」。（填两个字）",
       "answer": "代替",
       "hint": "公司本可以自己建电厂，但它选了另一条路——instead of 引出的是「被放弃的那条路」。",
@@ -713,7 +713,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U11 · within",
-      "context": "within 在真题语料里累计 13 次，分布在 13 篇，是覆盖面最广的一词之一。",
+      "context": "within 在考研阅读语料里累计 13 次，分布在 13 篇，是覆盖面最广的一词之一。",
       "prompt": "The building went up within fourteen months 中的 within 意为：",
       "options": {
         "A": "在…之内（不超过）",
@@ -733,7 +733,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U11 · until",
-      "context": "until 在真题语料里累计 13 次，其中 3 次为句首大写 Until。",
+      "context": "until 在考研阅读语料里累计 13 次，其中 3 次为句首大写 Until。",
       "prompt": "until the last week of that year nobody could say what the agreement would look like 中的 until 意为「______」。（填两个字）",
       "answer": "直到",
       "hint": "配合 nobody could say：在某个时间点之前，一直没人说得清。",
@@ -747,7 +747,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U11 · common",
-      "context": "common 在真题语料里累计 12 次，另有 commons(1)，很可能是 the Commons 一类固定名称。",
+      "context": "common 在考研阅读语料里累计 12 次，另有 commons(1)，很可能是 the Commons 一类固定名称。",
       "prompt": "What they had in common was not carelessness but haste 中的 common 意为：",
       "options": {
         "A": "常见的",
@@ -767,7 +767,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U11 · attention",
-      "context": "attention 在真题语料里累计 12 次，全部为 attention 本形，无屈折、无大写。",
+      "context": "attention 在考研阅读语料里累计 12 次，全部为 attention 本形，无屈折、无大写。",
       "prompt": "After that the company gave it attention 中的 attention 意为「______」。（填两个字）",
       "answer": "关注",
       "hint": "董事会一开始把那块板当小麻烦，后来开始认真看它——这个「认真看」叫什么？",
@@ -781,7 +781,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "一词多义",
       "stem": "U11 · security",
-      "context": "security 在真题语料里累计 13 次，其中 Securities(1) 指的是「证券」，与本篇义项不同。",
+      "context": "security 在考研阅读语料里累计 13 次，其中 Securities(1) 指的是「证券」，与本篇义项不同。",
       "prompt": "Nobody in the room called this energy security 中的 security 意为：",
       "options": {
         "A": "保安人员",

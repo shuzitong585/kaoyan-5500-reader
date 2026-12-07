@@ -1,5 +1,5 @@
-// U12 · 5500 词｜原创示范单元（M-A-10：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由母表直出（5500_D档真题层全量名单_V0.1.csv Unit=12 行；提取件 _check\U12_25词语料统计提取.csv）。
+// U12 · 5500 词｜原创示范单元（M-A-10：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=12 行；提取件 _check\U12_25词语料统计提取.csv）。
 // 正文定稿：_draft\U12_body_V1.0.md。字段骨架沿用已验收的 u11.js（22 顶层键）。
 // 本单元母表「官方词形」与「规范词形」25/25 严格相等，manifest 零修正。
 window.UnitRegistry.register({
@@ -7,7 +7,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 12,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Ledger of Lost Light",
   "subtitle": "高频实词 · 原创示范单元 U12",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -695,7 +695,7 @@ window.UnitRegistry.register({
       "prompt": "revenue（累计 11 次，revenue(11)）、trend（累计 11 次，trend(9) / trends(2)）、evidence（累计 11 次，evidence(9) / Evidence(2)）在母表「500复现」列均标为「是」。下列判断正确的是：",
       "options": {
         "A": "三词与 500 词库重复，说明 D 档名单有误，应直接从本单元词表中删除",
-        "B": "「已在500」表示这三个词在近 10 年真题中出现过 500 次",
+        "B": "「已在500」表示这三个词在近 10 年考研阅读中出现过 500 次",
         "C": "evidence(9) 与 Evidence(2) 相加为 11，说明大写那 2 次可以忽略不计",
         "D": "「已在500」是母表的一列标记，与「本单元能否用作证据」是两个维度；重复归属属待人工裁定事项，本轮不改词表也不改母表"
       },
@@ -791,7 +791,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U12 · never",
-      "context": "never 在真题语料里累计 12 次，全部为本形、全部小写，分布在 12 篇 / 9 年。",
+      "context": "never 在考研阅读语料里累计 12 次，全部为本形、全部小写，分布在 12 篇 / 9 年。",
       "prompt": "the exercise had never been designed to prove anything 中的 never 意为「______」。（填两个字）",
       "answer": "从不",
       "hint": "这项测量从设计之初就没有「证明」的打算——never 否定的不是结果，而是从头到尾的可能性。",
@@ -805,7 +805,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U12 · matter",
-      "context": "matter 在真题语料里累计 12 次，其中 Matter(2) 首字母大写，无法判定是句首还是专名。",
+      "context": "matter 在考研阅读语料里累计 12 次，其中 Matter(2) 首字母大写，无法判定是句首还是专名。",
       "prompt": "Nobody believed them, or rather nobody thought it mattered 中的 mattered 意为：",
       "options": {
         "A": "要紧；有重大影响",
@@ -825,7 +825,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U12 · trust",
-      "context": "trust 在真题语料里累计 11 次，其中 Trust(1) 大写，可能是机构名或句首。",
+      "context": "trust 在考研阅读语料里累计 11 次，其中 Trust(1) 大写，可能是机构名或句首。",
       "prompt": "public trust in the exercise thinned 中的 trust 意为「______」。（填两个字）",
       "answer": "信任",
       "hint": "双方为方法吵了十八个月，公众对这一整套做法失去了什么？",
@@ -839,7 +839,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "一词多义",
       "stem": "U12 · left",
-      "context": "left 在真题语料里累计 11 次，词形 left(10) / Left(1)；母表不记义项，无法区分过去式、形容词与方位。",
+      "context": "left 在考研阅读语料里累计 11 次，词形 left(10) / Left(1)；母表不记义项，无法区分过去式、形容词与方位。",
       "prompt": "she has left behind something that costs almost nothing to copy 中的 has left behind 意为：",
       "options": {
         "A": "已经离开了（某地）",
@@ -859,7 +859,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U12 · purpose",
-      "context": "purpose 在真题语料里累计 11 次，单数 purpose(8) 为主，purposes(3) 为复数。",
+      "context": "purpose 在考研阅读语料里累计 11 次，单数 purpose(8) 为主，purposes(3) 为复数。",
       "prompt": "its purpose was to make a claim checkable 中的 purpose 意为「______」。（填两个字）",
       "answer": "目的",
       "hint": "这项测量不是为了给出结论，而是为了让一个说法可以被检验——它想达到的是什么？",
@@ -873,7 +873,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词性辨析",
       "stem": "U12 · potential",
-      "context": "potential 在真题语料里累计 12 次，全部为本形，统计无法区分形容词与名词。",
+      "context": "potential 在考研阅读语料里累计 12 次，全部为本形，统计无法区分形容词与名词。",
       "prompt": "There was potential for savings as well 中的 potential 意为：",
       "options": {
         "A": "潜在的（形容词）",
