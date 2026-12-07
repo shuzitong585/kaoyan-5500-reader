@@ -1,4 +1,4 @@
-// U112 · 5500 词｜原创示范单元（M-A-112：正文为原创撰写，非真题原文，不与任何真题篇目对应）
+// U112 · 5500 词｜原创示范单元（M-A-112：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
 // 由阶段 2 内容资产转换（U112_内容数据_V1.0.json）；字段骨架沿用 u17.js–u26.js（22 顶层键）。
 // 阶段 3 补齐件（待人工终审）：段落对照译文 / 学习目标 / 搭配片段 / 阅读题重试引导。
 // 扩展义为空字符串表示「本层无内容」，渲染层不输出占位文字。
@@ -8,7 +8,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 112,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Projectionist of Castle Street",
   "subtitle": "高频实词 · 原创示范单元 U112",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -36,7 +36,7 @@ window.UnitRegistry.register({
     "reviewStatus": "pending_human_review"
   },
   "goals": [
-    "能辨析 24 个真题高频基础词在「老影院」语境中的核心义与常见搭配（once 曾经、hard 猛烈地、same 同样的、turn 转动、off 关掉、tell 告诉 等）",
+    "能辨析 24 个考研阅读高频基础词在「老影院」语境中的核心义与常见搭配（once 曾经、hard 猛烈地、same 同样的、turn 转动、off 关掉、tell 告诉 等）",
     "掌握 a lot of / had better / ask for / the same as / by the month / during the hard winter / switch off 等高频语言点",
     "能用「开张—机器—片单—手艺—电视—散场」这条线索复述全文并完成开放作答"
   ],

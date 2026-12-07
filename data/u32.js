@@ -1,4 +1,4 @@
-// U32 · 5500 词｜原创示范单元（M-A-32：正文为原创撰写，非真题原文，不与任何真题篇目对应）
+// U32 · 5500 词｜原创示范单元（M-A-32：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
 // 由阶段 2 内容资产转换（U32_内容数据_V1.0.json）；字段骨架沿用 u17.js–u26.js（22 顶层键）。
 // 阶段 3 补齐件（待人工终审）：段落对照译文 / 学习目标 / 搭配片段 / 阅读题重试引导。
 // 扩展义为空字符串表示「本层无内容」，渲染层不输出占位文字。
@@ -8,7 +8,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 32,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Long Exposure",
   "subtitle": "高频实词 · 原创示范单元 U32",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -159,7 +159,7 @@ window.UnitRegistry.register({
       "collocation": "a clean set of readings",
       "contextualExample": "The county's planning office asked for a light survey in March, and Maren answered with a clean set of readings from six fixed sensors.",
       "readingNote": "clean data 干净数据；clean energy 清洁能源",
-      "examTips": "clean 强调「无污」，clear 强调「清晰」，真题常混",
+      "examTips": "clean 强调「无污」，clear 强调「清晰」，考研阅读常混",
       "forms": [],
       "examEvidence": "总频次 4 次　·　出现 4 篇 / 4 年　·　近10年 3 次　·　首次 2010 / 最近 2024　｜　语料词形：clean(1)；Clean(1)；cleaned(1)；cleaning(1)　｜　编入优先级 P1"
     },
@@ -373,7 +373,7 @@ window.UnitRegistry.register({
       "collocation": "does not lie in the price of a shield",
       "contextualExample": "The difficulty, she wrote to the trust, does not lie in the price of a shield but in the assumption that darkness is free.",
       "readingNote": "lie in = 在于；lie with = 取决于（责任）",
-      "examTips": "lie-lay-lain（躺/在于）与 lie-lied-lied（说谎）两套变化，真题高频陷阱",
+      "examTips": "lie-lay-lain（躺/在于）与 lie-lied-lied（说谎）两套变化，考研阅读高频陷阱",
       "forms": [],
       "examEvidence": "总频次 4 次　·　出现 4 篇 / 4 年　·　近10年 3 次　·　首次 2009 / 最近 2024　｜　语料词形：lies(3)；lie(1)　｜　编入优先级 P1"
     },

@@ -1,12 +1,12 @@
-// U06 · 5500 词｜原创示范单元（M-A-04：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由 V1.2 母表直出（5500_D档真题层全量名单_V0.1.csv Unit=6 行；提取件 _check\U06_25词语料统计提取.csv）。
+// U06 · 5500 词｜原创示范单元（M-A-04：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由 V1.2 母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=6 行；提取件 _check\U06_25词语料统计提取.csv）。
 // 正文定稿：_draft\U06_body_V1.0.md。字段骨架沿用已验收的 u05.js（22 顶层键）。
 window.UnitRegistry.register({
   "id": "U06",
   "status": "official",
   "sequence": 6,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Market That Would Not Move",
   "subtitle": "高频实词 · 原创示范单元 U06",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -67,25 +67,25 @@ window.UnitRegistry.register({
     }
   ],
   "vocabulary": [
-    { "word": "lead", "pos": "v.", "contextMeaning": "带领；引导", "englishDefinition": "to guide, conduct or be in charge of a group or activity", "collocation": "agreed to lead a Saturday course　/　lead a campaign", "contextualExample": "Their surveyor agreed to lead a Saturday course in which residents measured the roof, counted the stalls and mapped how people moved through the aisles.", "readingNote": "lead(10) 本形为主，leader(2)/leads(2) 随后——名词「领导者」义由 leader 承担，动词 lead 才是真题主力。", "examEvidence": "总频次 15 次　·　出现 14 篇 / 10 年　·　近10年 10 次　·　首次 2007 / 最近 2024　｜　语料词形：lead(10)　leader(2)　leads(2)　leader's(1)", "examTips": "lead to＝导致（真题高频）；lead a team/campaign＝带领团队/运动；take the lead＝领先。lead–led–led 是不规则变化。", "forms": ["led", "leads", "leader", "leader's"] },
-    { "word": "customer", "pos": "n.", "contextMeaning": "顾客；客户", "englishDefinition": "a person or organization that buys goods or services from a business", "collocation": "Our customers walk here　/　customer service", "contextualExample": "\"Our customers walk here,\" said Maria Ortiz, who has sold bread on the same corner for twenty-seven years.", "readingNote": "customers(9) 复数占多、customer(4) 单数其次——真题谈消费者常整体泛指；customer's(1) 所有格仅 1 次。", "examEvidence": "总频次 15 次　·　出现 10 篇 / 7 年　·　近10年 9 次　·　首次 2007 / 最近 2023　｜　语料词形：customers(9)　customer(4)　customer's(1)　Customers(1)", "examTips": "customer base＝客户群；customer service＝客服；customer loyalty＝客户忠诚度。顾客（customer）与委托人（client）语境不同。", "forms": ["customers", "customer's", "Customers"] },
+    { "word": "lead", "pos": "v.", "contextMeaning": "带领；引导", "englishDefinition": "to guide, conduct or be in charge of a group or activity", "collocation": "agreed to lead a Saturday course　/　lead a campaign", "contextualExample": "Their surveyor agreed to lead a Saturday course in which residents measured the roof, counted the stalls and mapped how people moved through the aisles.", "readingNote": "lead(10) 本形为主，leader(2)/leads(2) 随后——名词「领导者」义由 leader 承担，动词 lead 才是考研阅读主力。", "examEvidence": "总频次 15 次　·　出现 14 篇 / 10 年　·　近10年 10 次　·　首次 2007 / 最近 2024　｜　语料词形：lead(10)　leader(2)　leads(2)　leader's(1)", "examTips": "lead to＝导致（考研阅读高频）；lead a team/campaign＝带领团队/运动；take the lead＝领先。lead–led–led 是不规则变化。", "forms": ["led", "leads", "leader", "leader's"] },
+    { "word": "customer", "pos": "n.", "contextMeaning": "顾客；客户", "englishDefinition": "a person or organization that buys goods or services from a business", "collocation": "Our customers walk here　/　customer service", "contextualExample": "\"Our customers walk here,\" said Maria Ortiz, who has sold bread on the same corner for twenty-seven years.", "readingNote": "customers(9) 复数占多、customer(4) 单数其次——考研阅读谈消费者常整体泛指；customer's(1) 所有格仅 1 次。", "examEvidence": "总频次 15 次　·　出现 10 篇 / 7 年　·　近10年 9 次　·　首次 2007 / 最近 2023　｜　语料词形：customers(9)　customer(4)　customer's(1)　Customers(1)", "examTips": "customer base＝客户群；customer service＝客服；customer loyalty＝客户忠诚度。顾客（customer）与委托人（client）语境不同。", "forms": ["customers", "customer's", "Customers"] },
     { "word": "involve", "pos": "v.", "contextMeaning": "使参与；涉及", "englishDefinition": "to include someone or something as a necessary part of an activity", "collocation": "students became involved　/　be involved in", "contextualExample": "A group of young architects and students became involved; instead of protesting, they produced drawings.", "readingNote": "involved(10) 占绝对多数——过去分词/形容词用法（be involved in）比原形更常见。", "examEvidence": "总频次 15 次　·　出现 14 篇 / 11 年　·　近10年 9 次　·　首次 2005 / 最近 2025　｜　语料词形：involved(10)　involves(2)　involving(2)　involve(1)", "examTips": "be involved in＝参与/涉及；involve doing sth＝需要做某事；the people involved＝涉及的人（后置定语）。", "forms": ["involved", "involves", "involving"] },
     { "word": "plan", "pos": "n.", "contextMeaning": "计划；方案", "englishDefinition": "an intention or arrangement for doing something in the future", "collocation": "announced a plan to sell the site　/　city planning", "contextualExample": "Last spring the city council announced a plan to sell the site to a developer.", "readingNote": "planning(5) 居首，plan(4)/planned(4) 紧随——动名词 planning（规划）在城市与政策语境高频。", "examEvidence": "总频次 15 次　·　出现 11 篇 / 11 年　·　近10年 9 次　·　首次 2005 / 最近 2024　｜　语料词形：planning(5)　plan(4)　planned(4)　plans(2)", "examTips": "plan to do＝计划做；go according to plan＝按计划进行；city/urban planning＝城市规划。", "forms": ["planning", "planned", "plans"] },
-    { "word": "protect", "pos": "v.", "contextMeaning": "保护", "englishDefinition": "to keep someone or something safe from harm or damage", "collocation": "Protecting the hall　/　protect from harm", "contextualExample": "Protecting the hall, they argued, was cheaper than replacing it.", "readingNote": "protect(6)/protecting(5) 接近对半——动名词作主语（Protecting… was cheaper）是真题常见考法。", "examEvidence": "总频次 15 次　·　出现 10 篇 / 8 年　·　近10年 9 次　·　首次 2005 / 最近 2024　｜　语料词形：protect(6)　protecting(5)　protected(3)　Protect(1)", "examTips": "protect sb from/against sth＝保护…免受；protection 名词、protective 形容词、protector 保护者。", "forms": ["protecting", "protected", "Protect"] },
+    { "word": "protect", "pos": "v.", "contextMeaning": "保护", "englishDefinition": "to keep someone or something safe from harm or damage", "collocation": "Protecting the hall　/　protect from harm", "contextualExample": "Protecting the hall, they argued, was cheaper than replacing it.", "readingNote": "protect(6)/protecting(5) 接近对半——动名词作主语（Protecting… was cheaper）是考研阅读常见考法。", "examEvidence": "总频次 15 次　·　出现 10 篇 / 8 年　·　近10年 9 次　·　首次 2005 / 最近 2024　｜　语料词形：protect(6)　protecting(5)　protected(3)　Protect(1)", "examTips": "protect sb from/against sth＝保护…免受；protection 名词、protective 形容词、protector 保护者。", "forms": ["protecting", "protected", "Protect"] },
     { "word": "set", "pos": "v.", "contextMeaning": "设定；放置", "englishDefinition": "to fix or establish something such as a date, level or rule", "collocation": "set a closing date　/　set aside a fund", "contextualExample": "Officials set a closing date for the year's end and promised every stallholder space in the new building.", "readingNote": "set(12) 压倒性——set–set–set 三态同形，时态只能靠句法位置判断。", "examEvidence": "总频次 15 次　·　出现 14 篇 / 10 年　·　近10年 9 次　·　首次 2008 / 最近 2024　｜　语料词形：set(12)　sets(3)", "examTips": "set a date/standard/example＝定日期/定标准/树榜样；set aside＝留出；set up＝建立。三态同形是最大陷阱。", "forms": ["sets"] },
-    { "word": "trade", "pos": "n.", "contextMeaning": "交易；行业", "englishDefinition": "the activity of buying and selling goods, or a particular line of business", "collocation": "the city's trade in food and books　/　the book trade", "contextualExample": "It began as a few tables where farmers sold vegetables, and it grew into a place where the city's trade in food, flowers and second-hand books still takes place six mornings a week.", "readingNote": "trade(10) 本形绝对多数，trading(2)/traded(1) 为动词形——真题以名词「贸易/行业」为主。", "examEvidence": "总频次 15 次　·　出现 11 篇 / 8 年　·　近10年 9 次　·　首次 2007 / 最近 2025　｜　语料词形：trade(10)　Trade(2)　trading(2)　traded(1)", "examTips": "trade in sth＝…方面的贸易；trade with sb＝与…贸易；trade-off＝权衡取舍（高频派生词）。", "forms": ["Trade", "trading", "traded", "traders"] },
+    { "word": "trade", "pos": "n.", "contextMeaning": "交易；行业", "englishDefinition": "the activity of buying and selling goods, or a particular line of business", "collocation": "the city's trade in food and books　/　the book trade", "contextualExample": "It began as a few tables where farmers sold vegetables, and it grew into a place where the city's trade in food, flowers and second-hand books still takes place six mornings a week.", "readingNote": "trade(10) 本形绝对多数，trading(2)/traded(1) 为动词形——考研阅读以名词「贸易/行业」为主。", "examEvidence": "总频次 15 次　·　出现 11 篇 / 8 年　·　近10年 9 次　·　首次 2007 / 最近 2025　｜　语料词形：trade(10)　Trade(2)　trading(2)　traded(1)", "examTips": "trade in sth＝…方面的贸易；trade with sb＝与…贸易；trade-off＝权衡取舍（高频派生词）。", "forms": ["Trade", "trading", "traded", "traders"] },
     { "word": "challenge", "pos": "n.", "contextMeaning": "挑战；难题", "englishDefinition": "a task or situation that tests someone's abilities", "collocation": "The council's real challenge　/　face a challenge", "contextualExample": "The council's real challenge was financial, and the compromise that emerged was a deal rather than a victory.", "readingNote": "challenge(8)/challenges(5)/challenging(2) 三态齐——母表标注该词已收录于 500 词表。", "examEvidence": "总频次 15 次　·　出现 10 篇 / 8 年　·　近10年 8 次　·　首次 2009 / 最近 2025　｜　语料词形：challenge(8)　challenges(5)　challenging(2)", "examTips": "face/meet a challenge＝面对/迎接挑战；challenge sb to do＝向某人挑战做某事；challenging＝有挑战性的。", "forms": ["challenges", "challenging"] },
     { "word": "experience", "pos": "n.", "contextMeaning": "经验；经历", "englishDefinition": "knowledge or skill gained from doing something; an event one has lived through", "collocation": "their experience of earlier redevelopments　/　work experience", "contextualExample": "Several traders formally objected at a public hearing, and their experience of earlier redevelopments made them suspicious of promises about transition support.", "readingNote": "experience(9) 本形为主，experiences(4) 复数、experienced(2) 形容词/动词——「经验」不可数、「一次经历」可数。", "examEvidence": "总频次 15 次　·　出现 10 篇 / 9 年　·　近10年 7 次　·　首次 2008 / 最近 2022　｜　语料词形：experience(9)　experiences(4)　experienced(2)", "examTips": "work experience＝工作经验（不可数）；an unforgettable experience＝一次难忘的经历（可数）；experienced＝有经验的。", "forms": ["experiences", "experienced"] },
-    { "word": "level", "pos": "n.", "contextMeaning": "水平；层级", "englishDefinition": "a position on a scale of amount, quality or rank", "collocation": "three times the current level　/　at the level of", "contextualExample": "Each stall is a separate rental unit, and the rents in the new building were three times the current level.", "readingNote": "level(10)/levels(5) 两态为主——真题「水平/层级」义占绝对主流。", "examEvidence": "总频次 15 次　·　出现 14 篇 / 11 年　·　近10年 7 次　·　首次 2006 / 最近 2023　｜　语料词形：level(10)　levels(5)", "examTips": "at the level of＝在…层面；level off＝趋于平稳；a level playing field＝公平竞争环境。", "forms": ["levels"] },
+    { "word": "level", "pos": "n.", "contextMeaning": "水平；层级", "englishDefinition": "a position on a scale of amount, quality or rank", "collocation": "three times the current level　/　at the level of", "contextualExample": "Each stall is a separate rental unit, and the rents in the new building were three times the current level.", "readingNote": "level(10)/levels(5) 两态为主——考研阅读「水平/层级」义占绝对主流。", "examEvidence": "总频次 15 次　·　出现 14 篇 / 11 年　·　近10年 7 次　·　首次 2006 / 最近 2023　｜　语料词形：level(10)　levels(5)", "examTips": "at the level of＝在…层面；level off＝趋于平稳；a level playing field＝公平竞争环境。", "forms": ["levels"] },
     { "word": "concern", "pos": "n.", "contextMeaning": "关切；担忧", "englishDefinition": "a feeling of worry, or something that causes worry", "collocation": "The stallholders' first concern　/　raise concerns", "contextualExample": "The stallholders' first concern was not sentiment but arithmetic.", "readingNote": "concerns(5)/concern(4)/concerned(3)/concerning(2) 四态齐——concerning 还可作介词「关于」。", "examEvidence": "总频次 15 次　·　出现 14 篇 / 13 年　·　近10年 6 次　·　首次 2005 / 最近 2025　｜　语料词形：concerns(5)　concern(4)　concerned(3)　concerning(2)　Concern(1)", "examTips": "be concerned about＝担心；as far as … is concerned＝就…而言；concerning＝关于（介词）。", "forms": ["concerns", "concerned", "concerning", "Concern"] },
     { "word": "bill", "pos": "n.", "contextMeaning": "法案；账单", "englishDefinition": "a draft law presented to a legislature; a statement of money owed", "collocation": "The bill passed its first reading　/　pay the bill", "contextualExample": "The bill passed its first reading by a single vote.", "readingNote": "bill(6)/bills(5)/Bill(3)——Bill 大写多为人名；pass a bill / first reading 是立法语境标配。", "examEvidence": "总频次 14 次　·　出现 8 篇 / 7 年　·　近10年 12 次　·　首次 2005 / 最近 2023　｜　语料词形：bill(6)　bills(5)　Bill(3)", "examTips": "pay the bill＝付账；pass/reject a bill＝通过/否决法案；fill the bill＝符合要求。", "forms": ["bills", "Bill"] },
     { "word": "object", "pos": "v.", "contextMeaning": "反对", "englishDefinition": "to say that one disagrees with or disapproves of something", "collocation": "formally objected at a hearing　/　object to sth", "contextualExample": "Several traders formally objected at a public hearing, and their experience of earlier redevelopments made them suspicious of promises about transition support.", "readingNote": "objects(8) 名词复数占多，object(5) 两性兼有，objecting(1) 少见——词性判断只能靠句法。", "examEvidence": "总频次 14 次　·　出现 8 篇 / 6 年　·　近10年 11 次　·　首次 2007 / 最近 2025　｜　语料词形：objects(8)　object(5)　objecting(1)", "examTips": "object to sth＝反对（to 是介词，后接 doing）；object 名词「物体/目标」；objective＝客观的/目标。", "forms": ["objects", "objecting"] },
     { "word": "young", "pos": "adj.", "contextMeaning": "年轻的", "englishDefinition": "having lived or existed for only a short time", "collocation": "a group of young architects　/　younger generation", "contextualExample": "A group of young architects and students became involved; instead of protesting, they produced drawings.", "readingNote": "young(10) 本形为主，younger(3) 比较级、Young(1) 大写为姓氏。", "examEvidence": "总频次 14 次　·　出现 8 篇 / 7 年　·　近10年 10 次　·　首次 2006 / 最近 2024　｜　语料词形：young(10)　younger(3)　Young(1)", "examTips": "the young＝年轻人（集合名词，谓语用复数）；younger generation＝年轻一代；youth＝青年时期/青年。", "forms": ["younger", "Young"] },
     { "word": "course", "pos": "n.", "contextMeaning": "课程；过程", "englishDefinition": "a series of lessons on a subject; the way something develops", "collocation": "agreed to lead a Saturday course　/　in the course of", "contextualExample": "Their surveyor agreed to lead a Saturday course in which residents measured the roof, counted the stalls and mapped how people moved through the aisles.", "readingNote": "course(10) 本形为主，courses(4) 多为「课程」——「过程」义几乎固定出现在 in the course of。", "examEvidence": "总频次 14 次　·　出现 9 篇 / 9 年　·　近10年 9 次　·　首次 2005 / 最近 2023　｜　语料词形：course(10)　courses(4)", "examTips": "in the course of＝在…过程中；of course＝当然；a course in/on sth＝…课程。", "forms": ["courses"] },
     { "word": "demand", "pos": "n.", "contextMeaning": "需求；要求", "englishDefinition": "the desire of consumers to buy goods or services; an urgent request", "collocation": "demand had risen every year　/　supply and demand", "contextualExample": "The report was detailed: demand had risen every year, the structure was sound, and the standards the council applied to new commercial space could be met by repair rather than demolition.", "readingNote": "demand(8)/demands(4)/demanded(1)/demanding(1)——名词「需求」与动词「要求」并存，demanding 还可作形容词「费力的」。", "examEvidence": "总频次 14 次　·　出现 13 篇 / 12 年　·　近10年 9 次　·　首次 2008 / 最近 2025　｜　语料词形：demand(8)　demands(4)　demanded(1)　demanding(1)", "examTips": "supply and demand＝供求；meet demand＝满足需求；demand that…(should) do＝要求…（虚拟语气）。", "forms": ["demands", "demanded", "demanding"] },
-    { "word": "standard", "pos": "n.", "contextMeaning": "标准；规范", "englishDefinition": "a level of quality or a rule used for judging something", "collocation": "the standards the council applied　/　raise standards", "contextualExample": "The report was detailed: demand had risen every year, the structure was sound, and the standards the council applied to new commercial space could be met by repair rather than demolition.", "readingNote": "standards(11) 占绝对多数——真题谈监管与质量几乎都用复数。", "examEvidence": "总频次 14 次　·　出现 9 篇 / 8 年　·　近10年 8 次　·　首次 2009 / 最近 2023　｜　语料词形：standards(11)　Standards(2)　standard(1)", "examTips": "meet/raise standards＝达到/提高标准；living standards＝生活水平；standard of living＝生活水准。", "forms": ["standards", "Standards"] },
-    { "word": "unit", "pos": "n.", "contextMeaning": "单元；单位", "englishDefinition": "a single thing or group regarded as one complete whole", "collocation": "a separate rental unit　/　unit price", "contextualExample": "Each stall is a separate rental unit, and the rents in the new building were three times the current level.", "readingNote": "语料里 unit 仅以 United(14) 出现，属专名（United States 一类），没有「单元」本义的例证——本篇补的是本义用法，判断须靠上下文。", "examEvidence": "总频次 14 次　·　出现 12 篇 / 11 年　·　近10年 8 次　·　首次 2006 / 最近 2024　｜　语料词形：United(14)", "examTips": "unit 本义「单元/单位」（rental unit／unit price／unit of measurement）；真题语料中它以 United 专名为主，勿见词即译「单元」。", "forms": ["United"] },
-    { "word": "impact", "pos": "n.", "contextMeaning": "影响；冲击", "englishDefinition": "a marked effect or influence on something", "collocation": "the impact was measurable　/　have an impact on", "contextualExample": "But the impact was measurable: rents for existing tenants were capped, and the market stayed open through the winter.", "readingNote": "impact(14) 全部本形——真题中名词「影响」压倒性，动词「冲击」少见。", "examEvidence": "总频次 14 次　·　出现 11 篇 / 10 年　·　近10年 7 次　·　首次 2010 / 最近 2025　｜　语料词形：impact(14)", "examTips": "have an impact on＝对…有影响；environmental impact＝环境影响；impact 作动词时意为「冲击、撞击」。", "forms": [] },
+    { "word": "standard", "pos": "n.", "contextMeaning": "标准；规范", "englishDefinition": "a level of quality or a rule used for judging something", "collocation": "the standards the council applied　/　raise standards", "contextualExample": "The report was detailed: demand had risen every year, the structure was sound, and the standards the council applied to new commercial space could be met by repair rather than demolition.", "readingNote": "standards(11) 占绝对多数——考研阅读谈监管与质量几乎都用复数。", "examEvidence": "总频次 14 次　·　出现 9 篇 / 8 年　·　近10年 8 次　·　首次 2009 / 最近 2023　｜　语料词形：standards(11)　Standards(2)　standard(1)", "examTips": "meet/raise standards＝达到/提高标准；living standards＝生活水平；standard of living＝生活水准。", "forms": ["standards", "Standards"] },
+    { "word": "unit", "pos": "n.", "contextMeaning": "单元；单位", "englishDefinition": "a single thing or group regarded as one complete whole", "collocation": "a separate rental unit　/　unit price", "contextualExample": "Each stall is a separate rental unit, and the rents in the new building were three times the current level.", "readingNote": "语料里 unit 仅以 United(14) 出现，属专名（United States 一类），没有「单元」本义的例证——本篇补的是本义用法，判断须靠上下文。", "examEvidence": "总频次 14 次　·　出现 12 篇 / 11 年　·　近10年 8 次　·　首次 2006 / 最近 2024　｜　语料词形：United(14)", "examTips": "unit 本义「单元/单位」（rental unit／unit price／unit of measurement）；考研阅读语料中它以 United 专名为主，勿见词即译「单元」。", "forms": ["United"] },
+    { "word": "impact", "pos": "n.", "contextMeaning": "影响；冲击", "englishDefinition": "a marked effect or influence on something", "collocation": "the impact was measurable　/　have an impact on", "contextualExample": "But the impact was measurable: rents for existing tenants were capped, and the market stayed open through the winter.", "readingNote": "impact(14) 全部本形——考研阅读中名词「影响」压倒性，动词「冲击」少见。", "examEvidence": "总频次 14 次　·　出现 11 篇 / 10 年　·　近10年 7 次　·　首次 2010 / 最近 2025　｜　语料词形：impact(14)", "examTips": "have an impact on＝对…有影响；environmental impact＝环境影响；impact 作动词时意为「冲击、撞击」。", "forms": [] },
     { "word": "reduce", "pos": "v.", "contextMeaning": "降低；减少", "englishDefinition": "to make something smaller in size, amount or price", "collocation": "reduce the sale price　/　reduce costs", "contextualExample": "The developer agreed to reduce the sale price in exchange for permission to build on the adjoining car park.", "readingNote": "reduce(10) 本形为主，reduced(3)/reducing(1)——reduce 及物，必须带宾语。", "examEvidence": "总频次 14 次　·　出现 12 篇 / 10 年　·　近10年 7 次　·　首次 2006 / 最近 2024　｜　语料词形：reduce(10)　reduced(3)　reducing(1)", "examTips": "reduce sth by/to＝减少了/降到；be reduced to＝沦为；reduction＝减少（名词）。", "forms": ["reduced", "reducing"] },
     { "word": "deal", "pos": "n.", "contextMeaning": "交易；协议", "englishDefinition": "an agreement, especially in business or politics", "collocation": "a deal rather than a victory　/　make a deal", "contextualExample": "The council's real challenge was financial, and the compromise that emerged was a deal rather than a victory.", "readingNote": "deal(10) 本形为主，deals(3)/dealing(1)——名词「交易」与短语 deal with 各占其位。", "examEvidence": "总频次 14 次　·　出现 12 篇 / 9 年　·　近10年 6 次　·　首次 2007 / 最近 2025　｜　语料词形：deal(10)　deals(3)　dealing(1)", "examTips": "a good/great deal of＋不可数名词＝大量；deal with＝处理/应对；make a deal＝达成交易。", "forms": ["deals", "dealing"] },
     { "word": "earn", "pos": "v.", "contextMeaning": "挣得；赢得", "englishDefinition": "to receive money in return for work, or to gain something through effort", "collocation": "earned political credit　/　earn a living", "contextualExample": "No one earned much political credit from the arrangement.", "readingNote": "earn(5)/earned(5) 对半，earner(2)/earning(1)/earns(1)——宾语既可是钱，也可是「声誉/信任」。", "examEvidence": "总频次 14 次　·　出现 11 篇 / 9 年　·　近10年 5 次　·　首次 2006 / 最近 2022　｜　语料词形：earn(5)　earned(5)　earner(2)　earning(1)　earns(1)", "examTips": "earn a living＝谋生；earn respect/trust＝赢得尊重/信任；earnings＝收入（复数名词）。", "forms": ["earned", "earner", "earning", "earns"] },
@@ -241,7 +241,7 @@ window.UnitRegistry.register({
       "retryHint": "看所有格 the city's 后面跟的是名词还是动词；再看 trade in + 商品 这个搭配。",
       "analysis": {
         "answer": "A",
-        "answerDetail": "the city's 后接名词中心词，trade in + 商品＝「…方面的买卖」→ 名词「交易/行业」。语料里 trade(10) 本形占绝对多数，真题正是以名词义为主。",
+        "answerDetail": "the city's 后接名词中心词，trade in + 商品＝「…方面的买卖」→ 名词「交易/行业」。语料里 trade(10) 本形占绝对多数，考研阅读正是以名词义为主。",
         "location": "正文第 1 段 第 2 句",
         "navigation": "text",
         "sections": [
@@ -305,13 +305,13 @@ window.UnitRegistry.register({
       "retryHint": "看大小写与修饰语：rental unit 是普通名词短语，United 首字母大写。",
       "analysis": {
         "answer": "B",
-        "answerDetail": "rental unit＝独立出租单元（普通名词，可数、小写）；母表语料中 unit 全部以 United(14) 出现，属专名的一部分，并非「单元」义。同一词元在真题语料中只以专名形态出现，是典型情况。",
+        "answerDetail": "rental unit＝独立出租单元（普通名词，可数、小写）；母表语料中 unit 全部以 United(14) 出现，属专名的一部分，并非「单元」义。同一词元在考研阅读语料中只以专名形态出现，是典型情况。",
         "location": "正文第 3 段 第 2 句",
         "navigation": "text",
         "sections": [
           {
             "title": "为什么要记这个",
-            "content": "A：语料中的 United 不单独表「国家」，是专名组成成分。C/D：本篇 unit 前有 separate rental 修饰，是名词，不是形容词或动词。备考提示：不要把 unit 一律译成「单元」，真题里它更常见于 United 这类专名。"
+            "content": "A：语料中的 United 不单独表「国家」，是专名组成成分。C/D：本篇 unit 前有 separate rental 修饰，是名词，不是形容词或动词。备考提示：不要把 unit 一律译成「单元」，考研阅读里它更常见于 United 这类专名。"
           },
           {
             "title": "实测数据",
@@ -424,13 +424,13 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U06 · customer",
-      "context": "customer 在真题语料里累计 15 次。",
+      "context": "customer 在考研阅读语料里累计 15 次。",
       "prompt": "Our customers walk here 中的 customers 意为「______」。（填两个字）",
       "answer": "顾客",
       "hint": "来买东西的人，不是摊主。",
       "correctFeedback": "✓ 正确",
       "answerLabel": "正确答案：顾客",
-      "resolved": "customers(9) 复数占多、customer(4) 单数其次——真题谈消费者常整体泛指；customer's(1) 所有格仅 1 次。",
+      "resolved": "customers(9) 复数占多、customer(4) 单数其次——考研阅读谈消费者常整体泛指；customer's(1) 所有格仅 1 次。",
       "word": "customer"
     },
     {
@@ -438,7 +438,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U06 · bill",
-      "context": "bill 在真题里出现 14 次，词形 bill(6) / bills(5) / Bill(3)。",
+      "context": "bill 在考研阅读里出现 14 次，词形 bill(6) / bills(5) / Bill(3)。",
       "prompt": "The bill passed its first reading 中的 bill 意为：",
       "options": {
         "A": "账单",
@@ -458,7 +458,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词性辨析",
       "stem": "U06 · object",
-      "context": "object 在真题里出现 14 次，objects(8) 名词复数占多。",
+      "context": "object 在考研阅读里出现 14 次，objects(8) 名词复数占多。",
       "prompt": "Several traders formally objected at a public hearing 中的 objected 属于：",
       "options": {
         "A": "名词「物品」",
@@ -470,7 +470,7 @@ window.UnitRegistry.register({
       "hint": "主语是人、后接 at + 场合——这个 -ed 更像动作而非事物。",
       "correctFeedback": "✓ 正确",
       "answerLabel": "正确答案：C（动词「反对」）",
-      "resolved": "object to/at sth＝反对某事；objective 才是「客观的」。真题里 objects(8) 名词多，动词形少见但常考搭配。",
+      "resolved": "object to/at sth＝反对某事；objective 才是「客观的」。考研阅读里 objects(8) 名词多，动词形少见但常考搭配。",
       "word": "object"
     },
     {
@@ -478,7 +478,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U06 · deal",
-      "context": "deal 在真题语料里累计 14 次。",
+      "context": "deal 在考研阅读语料里累计 14 次。",
       "prompt": "the compromise was a deal rather than a victory 中的 deal 意为「______」。（填两个字）",
       "answer": "交易",
       "hint": "与 victory（胜利）对举——不是输赢，而是双方各让一步的结果。",
@@ -492,7 +492,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U06 · preserve",
-      "context": "preserve 在真题里累计 13 次，词形 preserve(5) / preserving(5) / preserved(3)。",
+      "context": "preserve 在考研阅读里累计 13 次，词形 preserve(5) / preserving(5) / preserved(3)。",
       "prompt": "a modest case of urban preservation 与 The hall was preserved 中的 preserve 意为：",
       "options": {
         "A": "预订",
@@ -504,7 +504,7 @@ window.UnitRegistry.register({
       "hint": "preservation 与 preserve 同源——想想老建筑。",
       "correctFeedback": "✓ 正确",
       "answerLabel": "正确答案：B（保护；保存）",
-      "resolved": "preserve 三义并存：保护（建筑/文化）、保存（食物）、腌制；真题以「保护/保存」为主。preservation 为其名词派生。",
+      "resolved": "preserve 三义并存：保护（建筑/文化）、保存（食物）、腌制；考研阅读以「保护/保存」为主。preservation 为其名词派生。",
       "word": "preserve"
     },
     {
@@ -512,7 +512,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "搭配回忆",
       "stem": "U06 · standard",
-      "context": "standard 在真题里出现 14 次，词形 standards(11) 占绝对多数。",
+      "context": "standard 在考研阅读里出现 14 次，词形 standards(11) 占绝对多数。",
       "prompt": "the standards the council applied to new commercial space 中的 standards 意为：",
       "options": {
         "A": "旗帜",
@@ -524,7 +524,7 @@ window.UnitRegistry.register({
       "hint": "apply a standard to sth＝把某项标准适用于某事。",
       "correctFeedback": "✓ 正确",
       "answerLabel": "正确答案：B（标准；规范）",
-      "resolved": "standards(11) 远多于 standard(1)——真题谈监管/质量几乎都用复数；living standards＝生活水平是高频搭配。",
+      "resolved": "standards(11) 远多于 standard(1)——考研阅读谈监管/质量几乎都用复数；living standards＝生活水平是高频搭配。",
       "word": "standard"
     }
   ],

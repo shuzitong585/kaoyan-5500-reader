@@ -3,14 +3,14 @@
 // 已正式登记：status=official；unit-manifest 补编条目已增补 UB07（validateOfficialUnit 生效）。
 // 词表：UB07_最终词表候选_V1.0.csv 冻结 7 词方案（500 词故事词卡 EP11 实读接触级，定稿顺序 keen→suppress→incline→dread→compassion→sacrifice→mercy）。
 // sequence=24 为运行期显示序号，不代表 U24 词汇归属；UB07 不计入主表 112 Unit / 2799 词位。
-// 来源：全部 7 词为 500 词故事词卡 EP11 实读接触记录，P4 真题未命中，严禁虚标频次。
+// 来源：全部 7 词为 500 词故事词卡 EP11 实读接触记录，P4 考研阅读未命中，严禁虚标频次。
 window.UnitRegistry.register(
 {
   "id": "UB07",
   "status": "official",
   "sequence": 24,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Man Who Didn't Ask",
   "subtitle": "补编小单元 · 原创短篇 UB07",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -33,7 +33,7 @@ window.UnitRegistry.register(
     "title": "材料应用",
     "summary": "4 题 · 用本篇原创材料反推词义",
     "intro": "用本篇材料里的出现证据，<br>反推这个词该怎么用。",
-    "note": "本篇正文为原创示范材料，非真题原文。全部 7 词为 500 词故事词卡 EP11 实读接触记录（1 集级），母库 V1.0 序号已核验，P4 真题未命中，严禁虚标真题频次与篇目。",
+    "note": "本篇正文为原创示范材料，非真题原文。全部 7 词为 500 词故事词卡 EP11 实读接触记录（1 集级），母库 V1.0 序号已核验，P4 考研阅读未命中，严禁虚标词频与篇目。",
     "verifiedAt": "2026-10-29",
     "reviewStatus": "draft_pending_human_review"
   },
@@ -88,7 +88,7 @@ window.UnitRegistry.register(
       "readingNote": "p1 一现：由 rival 之口点破总监的过度在意——keen 在此不是褒义的「敏锐」，而是带刺的「上心」，为全篇「吃醋」母题定调。",
       "examTips": "keen on + 名词/动名词（keen on swimming）；keen to do（keen to start）。语体比 eager 更快节奏、更口语；写作中 keen interest（浓厚兴趣）高频。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 2696（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 2696（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "suppress",
@@ -103,7 +103,7 @@ window.UnitRegistry.register(
       "readingNote": "p2 一现：全篇最轻松的一拍——最矜持的总监被抓包，她忍不住笑；suppress 的「压不住」恰好写出在意藏不住。",
       "examTips": "suppress a smile / a yawn（忍住笑/哈欠）高频；suppress emotion（抑制情绪）、suppress information（封锁消息）。注意与 press（U18）分义：press 压的动作，suppress 压制的意图。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 4829（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 4829（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "incline",
@@ -118,7 +118,7 @@ window.UnitRegistry.register(
       "readingNote": "p2 一现：亲密关系里的「方向」动词——他没有后退（retreat），反而倾身（incline）；距离感由这个动词单向推进。",
       "examTips": "阅读常见 be inclined to＝倾向于（I'm inclined to agree）；科技文里 incline 可作名词＝斜坡。与 decline（U09）形近：一个朝向、一个离去。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 2489（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 2489（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "dread",
@@ -133,7 +133,7 @@ window.UnitRegistry.register(
       "readingNote": "p3 一现：negative-space 写法——真正的动词事件是「本能没有来」；dread 定义了她的旧世界，为 p4 的 compassion 让出位置。",
       "examTips": "dread doing（I dread asking）比 fear 更强调「提前预演坏结果」；名词 in dread of（怀着对…的恐惧）。注意 dreadful 为形容词「糟糕的、可怕的」，但它在母库 V1.0 中并非收录词条（非母库词条，仅关联信息），见卡即认、不收词形。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 1506（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 1506（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "compassion",
@@ -148,7 +148,7 @@ window.UnitRegistry.register(
       "readingNote": "p4 一现：全篇转折点——强势（p1 的护、p2 的倾身）在此收束为体谅；「绕开每一处旧伤」是 compassion 的具体动作化。",
       "examTips": "show compassion for sb（对某人表示同情）；compassion fatigue（同情疲劳，阅读话题词）。与 passion（U80）辨析高频：一个是自己的火，一个是别人的痛。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 940（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 940（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "sacrifice",
@@ -163,7 +163,7 @@ window.UnitRegistry.register(
       "readingNote": "p4 一现：与 p5 的「不求宽恕」呼应——他放弃的不是利益，是「知道真相」这个答案本身；door left open 是 sacrifice 的意象化。",
       "examTips": "sacrifice A for B（sacrifice comfort for success）；可数/不可数均可（a small sacrifice / the sacrifice of time）。与 give up 辨析：sacrifice 更庄重、强调「有价值之物」。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 4232（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 4232（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "mercy",
@@ -178,7 +178,7 @@ window.UnitRegistry.register(
       "readingNote": "p5 一现：终章的反高潮——他放弃的不是清白，而是被宽恕的机会；mercy 的缺席恰恰是他给出的最重的东西。",
       "examTips": "at the mercy of the weather / of the market（任由天气/市场摆布）阅读高频；have mercy on sb。merciful / merciless 在母库 V1.0 中并非收录词条（非母库词条，仅关联信息），见卡即认、不收词形。",
       "forms": [],
-      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 3030（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡 EP11 实读接触记录　·　定位 EP11（词卡词性/核心义/语境已实读）　·　母库序号 3030（5500 词母库 V1.0，序号已核验）　｜　1500 释义待核实；P4 考研阅读未命中，严禁虚标频次"
     }
   ],
   "questions": [

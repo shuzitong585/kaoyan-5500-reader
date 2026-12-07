@@ -1,4 +1,4 @@
-// U28 · 5500 词｜原创示范单元（M-A-28：正文为原创撰写，非真题原文，不与任何真题篇目对应）
+// U28 · 5500 词｜原创示范单元（M-A-28：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
 // 由阶段 2 内容资产转换（U28_内容数据_V1.0.json）；字段骨架沿用 u17.js–u26.js（22 顶层键）。
 // 阶段 3 补齐件（待人工终审）：段落对照译文 / 学习目标 / 搭配片段 / 阅读题重试引导。
 // 扩展义为空字符串表示「本层无内容」，渲染层不输出占位文字。
@@ -8,7 +8,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 28,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Seven Bells",
   "subtitle": "高频实词 · 原创示范单元 U28",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -89,7 +89,7 @@ window.UnitRegistry.register({
       "collocation": "fail for lack of customers",
       "contextualExample": "The Harbour Table did not fail for lack of customers; it failed every winter, on schedule, when the harbour emptied.",
       "readingNote": "lack（缺乏，中性）vs shortage（短缺，数量）vs absence（缺席）",
-      "examTips": "for lack of = 因缺乏；真题高频否定归因结构",
+      "examTips": "for lack of = 因缺乏；考研阅读高频否定归因结构",
       "forms": [],
       "examEvidence": "总频次 5 次　·　出现 5 篇 / 5 年　·　近10年 3 次　·　首次 2007 / 最近 2022　｜　语料词形：lack(3)；lacked(2)　｜　编入优先级 P1"
     },
@@ -173,7 +173,7 @@ window.UnitRegistry.register({
       "collocation": "From the owner's perspective",
       "contextualExample": "From the owner's perspective the numbers looked thin; from the fishermen's perspective a warm table by the stove was worth crossing a cold quay for.",
       "readingNote": "from the perspective of = 从……视角",
-      "examTips": "真题爱考双视角对照；同义 viewpoint / angle",
+      "examTips": "考研阅读爱考双视角对照；同义 viewpoint / angle",
       "forms": [],
       "examEvidence": "总频次 5 次　·　出现 5 篇 / 5 年　·　近10年 3 次　·　首次 2007 / 最近 2023　｜　语料词形：perspective(2)；perspectives(2)；Perspective(1)　｜　编入优先级 P1"
     },
@@ -229,7 +229,7 @@ window.UnitRegistry.register({
       "collocation": "would prove the point",
       "contextualExample": "The first winter month would prove the point better than any spreadsheet.",
       "readingNote": "prove + adj.（系动词用法）：prove popular/effective",
-      "examTips": "prove 作系动词「事实证明」是真题常考义",
+      "examTips": "prove 作系动词「事实证明」是考研阅读常考义",
       "forms": [],
       "examEvidence": "总频次 5 次　·　出现 5 篇 / 5 年　·　近10年 3 次　·　首次 2008 / 最近 2022　｜　语料词形：prove(4)；proved(1)　｜　编入优先级 P1"
     },
@@ -357,7 +357,7 @@ window.UnitRegistry.register({
       "collocation": "held a financial stake in summer",
       "contextualExample": "Elias still held a financial stake in summer, but by February he admitted the winter evenings had earned their place.",
       "readingNote": "hold a stake in = 持有……股份；at stake = 处于险境",
-      "examTips": "stake 三义：股份/赌注/桩；at stake 是真题最爱",
+      "examTips": "stake 三义：股份/赌注/桩；at stake 是考研阅读最爱",
       "forms": [],
       "examEvidence": "总频次 5 次　·　出现 5 篇 / 4 年　·　近10年 3 次　·　首次 2010 / 最近 2024　｜　语料词形：stake(3)；staked(1)；stakes(1)　｜　编入优先级 P1"
     },

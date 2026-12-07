@@ -1,12 +1,12 @@
-// U07 · 5500 词｜原创示范单元（M-A-05：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由 V1.2 母表直出（5500_D档真题层全量名单_V0.1.csv Unit=7 行；提取件 _check\U07_25词语料统计提取.csv）。
+// U07 · 5500 词｜原创示范单元（M-A-05：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由 V1.2 母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=7 行；提取件 _check\U07_25词语料统计提取.csv）。
 // 正文定稿：_draft\U07_body_V1.0.md。字段骨架沿用已验收的 u06.js（23 顶层键）。
 window.UnitRegistry.register({
   "id": "U07",
   "status": "official",
   "sequence": 7,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Clinic on Fenwick Street",
   "subtitle": "高频实词 · 原创示范单元 U07",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -69,25 +69,25 @@ window.UnitRegistry.register({
   "vocabulary": [
     { "word": "cause", "pos": "n./v.", "contextMeaning": "原因；导致", "englishDefinition": "the reason something happens, or to make something happen", "collocation": "no cause at all to stay away　/　cause no one to marvel", "contextualExample": "…because the founders wanted cost to be no cause at all to stay away.", "readingNote": "cause(6) 本形为主、causes(3)/caused(2)/causing(2) 三态齐——名词「原因」与使役动词「导致」并存，靠句法位置判断。", "examEvidence": "总频次 13 次　·　出现 10 篇 / 9 年　·　近10年 9 次　·　首次 2008 / 最近 2025　｜　语料词形：cause(6)　causes(3)　caused(2)　causing(2)", "examTips": "cause sth＝导致；the cause of＝…的原因；cause 与 reason 的区别：cause 直接引发结果，reason 是解释性理由。", "forms": ["causes", "caused", "causing"] },
     { "word": "cent", "pos": "n.", "contextMeaning": "美分；分", "englishDefinition": "a coin worth one hundredth of a dollar, or one percent (per cent)", "collocation": "five cents per visit　/　per cent", "contextualExample": "…it charges five cents per visit — a price fixed in 1996…", "readingNote": "语料词形里 Center(5)/center(2)/center's(1) 实为另一词（中心）的混入统计，真正「美分」义以 cent(5) 为主——引用数据时须如实说明。", "examEvidence": "总频次 13 次　·　出现 10 篇 / 8 年　·　近10年 9 次　·　首次 2005 / 最近 2025　｜　语料词形：cent(5)　Center(5)　center(2)　center's(1)", "examTips": "per cent＝百分比（英式）；percent（美式）；not one cent＝一分钱也不。cent 是 money 词族基础词。", "forms": ["Center", "center", "center's"] },
-    { "word": "effect", "pos": "n.", "contextMeaning": "效果；影响", "englishDefinition": "a change produced by an action or cause", "collocation": "two studies measured its effects　/　have an effect on", "contextualExample": "That began to change when two studies measured its effects.", "readingNote": "effect(10) 本形占绝对多数、effects(2) 复数其次——名词「效果/影响」是真题绝对主力。", "examEvidence": "总频次 13 次　·　出现 8 篇 / 7 年　·　近10年 9 次　·　首次 2007 / 最近 2023　｜　语料词形：effect(10)　effects(2)　effected(1)", "examTips": "have an effect on＝对…有影响；in effect＝实际上；take effect＝生效；effect（名词）与 affect（动词）拼写陷阱。", "forms": ["effects", "effected"] },
+    { "word": "effect", "pos": "n.", "contextMeaning": "效果；影响", "englishDefinition": "a change produced by an action or cause", "collocation": "two studies measured its effects　/　have an effect on", "contextualExample": "That began to change when two studies measured its effects.", "readingNote": "effect(10) 本形占绝对多数、effects(2) 复数其次——名词「效果/影响」是考研阅读绝对主力。", "examEvidence": "总频次 13 次　·　出现 8 篇 / 7 年　·　近10年 9 次　·　首次 2007 / 最近 2023　｜　语料词形：effect(10)　effects(2)　effected(1)", "examTips": "have an effect on＝对…有影响；in effect＝实际上；take effect＝生效；effect（名词）与 affect（动词）拼写陷阱。", "forms": ["effects", "effected"] },
     { "word": "interest", "pos": "n.", "contextMeaning": "兴趣；关注；利益", "englishDefinition": "the feeling of wanting to know about something, or an advantage", "collocation": "Interest in the clinic's work　/　be in the interest of", "contextualExample": "Interest in the clinic's work among city officials was polite but thin: everyone praised it, and no one funded it.", "readingNote": "interest(8)/interests(5) 两态接近对半——单数多指「兴趣/关注」，复数 interests 多指「利益」。", "examEvidence": "总频次 13 次　·　出现 12 篇 / 9 年　·　近10年 9 次　·　首次 2007 / 最近 2024　｜　语料词形：interest(8)　interests(5)", "examTips": "interest in sth＝对…的关注；in the interests of＝为了…的利益；vested interest＝既得利益；interest rate＝利率。", "forms": ["interests"] },
-    { "word": "rely", "pos": "v.", "contextMeaning": "依赖；依靠", "englishDefinition": "to need or trust someone or something for support or help", "collocation": "The people who rely on the clinic　/　rely on sb to do", "contextualExample": "The people who rely on the clinic are precisely those the city's health system tends to forget.", "readingNote": "rely(7) 本形为主、relies(4)、relied(1)/Relying(1) 少——rely on 的主动现在时是真题主力用法。", "examEvidence": "总频次 13 次　·　出现 10 篇 / 8 年　·　近10年 9 次　·　首次 2009 / 最近 2025　｜　语料词形：rely(7)　relies(4)　relied(1)　Relying(1)", "examTips": "rely on sb/sth＝依靠；reliance＝依赖（名词）；reliable/reliability＝可靠的/可靠性；勿与 lie/lay 混淆。", "forms": ["relies", "relied", "Relying"] },
+    { "word": "rely", "pos": "v.", "contextMeaning": "依赖；依靠", "englishDefinition": "to need or trust someone or something for support or help", "collocation": "The people who rely on the clinic　/　rely on sb to do", "contextualExample": "The people who rely on the clinic are precisely those the city's health system tends to forget.", "readingNote": "rely(7) 本形为主、relies(4)、relied(1)/Relying(1) 少——rely on 的主动现在时是考研阅读主力用法。", "examEvidence": "总频次 13 次　·　出现 10 篇 / 8 年　·　近10年 9 次　·　首次 2009 / 最近 2025　｜　语料词形：rely(7)　relies(4)　relied(1)　Relying(1)", "examTips": "rely on sb/sth＝依靠；reliance＝依赖（名词）；reliable/reliability＝可靠的/可靠性；勿与 lie/lay 混淆。", "forms": ["relies", "relied", "Relying"] },
     { "word": "sometimes", "pos": "adv.", "contextMeaning": "有时", "englishDefinition": "on some occasions but not always", "collocation": "Sometimes a patient walks forty minutes", "contextualExample": "Sometimes a patient walks forty minutes because the bus fare is, in their arithmetic, a medical expense.", "readingNote": "sometimes(11)/Sometimes(2)——句首大写占 2 次，位置决定逗号与语调。", "examEvidence": "总频次 13 次　·　出现 12 篇 / 9 年　·　近10年 9 次　·　首次 2012 / 最近 2024　｜　语料词形：sometimes(11)　Sometimes(2)", "examTips": "sometimes 频度副词，位于实义动词前、be 动词后；some time（一段时间）/sometime（某个时候）/sometimes（有时）三分。", "forms": ["Sometimes"] },
     { "word": "global", "pos": "adj.", "contextMeaning": "全球的；总体的", "englishDefinition": "relating to the whole world, or considering all of something", "collocation": "The global pattern matched the local one", "contextualExample": "The global pattern matched the local one.", "readingNote": "global(12) 本形压倒性、Global(1) 大写仅 1 次——形容词用法单一稳定。", "examEvidence": "总频次 13 次　·　出现 10 篇 / 9 年　·　近10年 8 次　·　首次 2005 / 最近 2025　｜　语料词形：global(12)　Global(1)", "examTips": "global warming/economy＝全球变暖/经济；globally＝全球地；global 还可指「总体的」（global pattern 与 local 对照）。", "forms": ["Global", "globally"] },
-    { "word": "health", "pos": "n.", "contextMeaning": "健康；医疗", "englishDefinition": "the condition of the body and the state of being well", "collocation": "the strongest health gains　/　health care", "contextualExample": "…clinics like Fenwick's produced the strongest health gains precisely where income was lowest.", "readingNote": "health(10)/Health(3)——不可数名词，真题以 health care / health system 复合词高频。", "examEvidence": "总频次 13 次　·　出现 10 篇 / 6 年　·　近10年 8 次　·　首次 2008 / 最近 2018　｜　语料词形：health(10)　Health(3)", "examTips": "health care＝医疗保健；public health＝公共卫生；healthy 是形容词「健康的」（-y 结尾）；in good/poor health＝健康状况好/差。", "forms": ["Health", "healthy", "healthcare"] },
+    { "word": "health", "pos": "n.", "contextMeaning": "健康；医疗", "englishDefinition": "the condition of the body and the state of being well", "collocation": "the strongest health gains　/　health care", "contextualExample": "…clinics like Fenwick's produced the strongest health gains precisely where income was lowest.", "readingNote": "health(10)/Health(3)——不可数名词，考研阅读以 health care / health system 复合词高频。", "examEvidence": "总频次 13 次　·　出现 10 篇 / 6 年　·　近10年 8 次　·　首次 2008 / 最近 2018　｜　语料词形：health(10)　Health(3)", "examTips": "health care＝医疗保健；public health＝公共卫生；healthy 是形容词「健康的」（-y 结尾）；in good/poor health＝健康状况好/差。", "forms": ["Health", "healthy", "healthcare"] },
     { "word": "personal", "pos": "adj.", "contextMeaning": "个人的；切身的", "englishDefinition": "belonging to or concerning a particular person", "collocation": "the least personal stake in the argument", "contextualExample": "Sometimes the people who defend such places have the least personal stake in the argument…", "readingNote": "personal(12) 本形压倒性、Personal(1) 仅 1 次——形容词用法稳定。", "examEvidence": "总频次 13 次　·　出现 9 篇 / 8 年　·　近10年 8 次　·　首次 2005 / 最近 2024　｜　语料词形：personal(12)　Personal(1)", "examTips": "personal stake/interest＝切身利益；personal data/information＝个人信息；personally＝就个人而言；personnel 是「人员」，拼写区分。", "forms": ["Personal", "personally"] },
     { "word": "continue", "pos": "v.", "contextMeaning": "继续", "englishDefinition": "to keep doing something without stopping", "collocation": "continue its work with less public money　/　continue to do", "contextualExample": "Supporters argued that private management would raise quality and continue its work with less public money.", "readingNote": "continue(6)/continues(3)/continued(2)/continuing(2) 四态均匀——to do 与 doing 两种接续都常见。", "examEvidence": "总频次 13 次　·　出现 12 篇 / 9 年　·　近10年 7 次　·　首次 2005 / 最近 2022　｜　语料词形：continue(6)　continues(3)　continued(2)　continuing(2)", "examTips": "continue to do/doing＝继续做；to be continued＝未完待续；continuity＝连续性（名词）。", "forms": ["continues", "continued", "continuing"] },
-    { "word": "especially", "pos": "adv.", "contextMeaning": "尤其；特别", "englishDefinition": "more than usual, or used to single out one case above others", "collocation": "Especially in poor districts", "contextualExample": "Especially in poor districts, health care survives less on grand strategies than on this kind of stubborn, unglamorous interest.", "readingNote": "especially(13) 全部本形——句首限定范围（Especially in…）是真题常见开头。", "examEvidence": "总频次 13 次　·　出现 11 篇 / 10 年　·　近10年 7 次　·　首次 2005 / 最近 2022　｜　语料词形：especially(13)", "examTips": "especially＝尤其（举例性质）；specially＝专门地；specially for sb＝专门为某人。", "forms": [] },
+    { "word": "especially", "pos": "adv.", "contextMeaning": "尤其；特别", "englishDefinition": "more than usual, or used to single out one case above others", "collocation": "Especially in poor districts", "contextualExample": "Especially in poor districts, health care survives less on grand strategies than on this kind of stubborn, unglamorous interest.", "readingNote": "especially(13) 全部本形——句首限定范围（Especially in…）是考研阅读常见开头。", "examEvidence": "总频次 13 次　·　出现 11 篇 / 10 年　·　近10年 7 次　·　首次 2005 / 最近 2022　｜　语料词形：especially(13)", "examTips": "especially＝尤其（举例性质）；specially＝专门地；specially for sb＝专门为某人。", "forms": [] },
     { "word": "income", "pos": "n.", "contextMeaning": "收入", "englishDefinition": "money received, especially on a regular basis, for work or through investments", "collocation": "their average income sits far below the median　/　income was lowest", "contextualExample": "…their average income sits far below the district median, and some have no formal income at all.", "readingNote": "income(12) 本形压倒性、incomes(1) 复数仅 1 次——不可数倾向明显。", "examEvidence": "总频次 13 次　·　出现 8 篇 / 8 年　·　近10年 7 次　·　首次 2007 / 最近 2024　｜　语料词形：income(12)　incomes(1)", "examTips": "income gap/inequality＝收入差距/不平等；low-income families＝低收入家庭；annual income＝年收入。", "forms": ["incomes"] },
     { "word": "open", "pos": "adj./v.", "contextMeaning": "开放的；营业；打开", "englishDefinition": "not closed or shut; to make something not closed", "collocation": "The clinic stayed open　/　stay open", "contextualExample": "The clinic stayed open, and the council moved slowly toward a quieter solution…", "readingNote": "open(7)/opens(3)/opened(2)/Open(1) 四态齐——形容词表语（stay open）与动词「打开」并存。", "examEvidence": "总频次 13 次　·　出现 12 篇 / 8 年　·　近10年 6 次　·　首次 2005 / 最近 2023　｜　语料词形：open(7)　opens(3)　opened(2)　Open(1)", "examTips": "stay/remain open＝保持开放；be open to sth＝对…开放/乐意接受；in the open air＝在户外。", "forms": ["opens", "opened", "Open", "opening"] },
     { "word": "poor", "pos": "adj.", "contextMeaning": "贫困的；糟糕的", "englishDefinition": "having little money, or of low quality or standard", "collocation": "every closure in a poor district　/　a poor way to save money", "contextualExample": "…every closure in a poor district produced a measurable rise in emergency-room costs…", "readingNote": "poor(11) 本形为主、poorest(2) 最高级——「贫困的」与「糟糕的」两义并存，靠搭配区分。", "examEvidence": "总频次 13 次　·　出现 8 篇 / 7 年　·　近10年 6 次　·　首次 2006 / 最近 2022　｜　语料词形：poor(11)　poorest(2)", "examTips": "the poor＝穷人（集合名词）；poor health/performance＝健康差/表现差；poverty＝贫困（名词）。", "forms": ["poorest", "poorer", "poverty"] },
     { "word": "form", "pos": "n./v.", "contextMeaning": "形式；形态；形成", "englishDefinition": "the shape or type of something, or to begin to exist or make something exist", "collocation": "in an unlikely form　/　in the form of", "contextualExample": "The dispute reached the state's supreme court in an unlikely form: three patients… applied for an injunction…", "readingNote": "form(8) 本形为主、forms(3)/formed(2)——名词「形式」与动词「形成」并存；formal（正式的）为其派生。", "examEvidence": "总频次 13 次　·　出现 12 篇 / 11 年　·　近10年 5 次　·　首次 2005 / 最近 2025　｜　语料词形：form(8)　forms(3)　formed(2)", "examTips": "in the form of＝以…的形式；take the form of＝采取…形式；form an alliance/opinion＝结盟/形成观点。", "forms": ["forms", "formed", "Formal"] },
     { "word": "loss", "pos": "n.", "contextMeaning": "损失；丧失", "englishDefinition": "the fact or process of losing something or someone", "collocation": "a real loss of earnings　/　job losses", "contextualExample": "…produced a measurable rise in emergency-room costs and a real loss of earnings for families who could no longer reach a doctor.", "readingNote": "loss(7)/losses(6) 接近对半——「损失」可数（job losses）与不可数（loss of earnings）两用。", "examEvidence": "总频次 13 次　·　出现 8 篇 / 7 年　·　近10年 5 次　·　首次 2005 / 最近 2025　｜　语料词形：loss(7)　losses(6)", "examTips": "at a loss＝不知所措/亏本（熟词僻义）；loss and gain＝得失；lose（动词）–lost–lost，loss 是其名词。", "forms": ["losses"] },
-    { "word": "base", "pos": "v./n.", "contextMeaning": "基于；基础", "englishDefinition": "to use something as the foundation for something else, or the lowest part or support", "collocation": "was based on a model　/　based on evidence", "contextualExample": "Critics noted that the proposal was based on a model that counted the land's market value…", "readingNote": "语料里 based(11) 占绝对多数、base(1) 本形极少——be based on（基于）是真题绝对主力用法。", "examEvidence": "总频次 12 次　·　出现 9 篇 / 8 年　·　近10年 10 次　·　首次 2005 / 最近 2025　｜　语料词形：based(11)　base(1)", "examTips": "be based on/upon＝基于；base sth on sth＝把…建立在…上；database＝数据库；base 作名词还有「基地/碱」义。", "forms": ["based", "bases", "basing"] },
-    { "word": "design", "pos": "n./v.", "contextMeaning": "设计；方案", "englishDefinition": "a plan or drawing produced to show the look of something, or to plan", "collocation": "the design had been drawn up　/　design a system", "contextualExample": "…showed that the design had been drawn up with one eye on the sale of the clinic's land…", "readingNote": "designed(8) 多于 design(4)——真题里过去分词/被动语态（was designed to）比名词更常见。", "examEvidence": "总频次 12 次　·　出现 11 篇 / 7 年　·　近10年 10 次　·　首次 2008 / 最近 2022　｜　语料词形：designed(8)　design(4)", "examTips": "be designed to do＝被设计用来（高频）；by design＝有意地（反义 by accident）；designer＝设计者。", "forms": ["designed", "designs", "designing"] },
+    { "word": "base", "pos": "v./n.", "contextMeaning": "基于；基础", "englishDefinition": "to use something as the foundation for something else, or the lowest part or support", "collocation": "was based on a model　/　based on evidence", "contextualExample": "Critics noted that the proposal was based on a model that counted the land's market value…", "readingNote": "语料里 based(11) 占绝对多数、base(1) 本形极少——be based on（基于）是考研阅读绝对主力用法。", "examEvidence": "总频次 12 次　·　出现 9 篇 / 8 年　·　近10年 10 次　·　首次 2005 / 最近 2025　｜　语料词形：based(11)　base(1)", "examTips": "be based on/upon＝基于；base sth on sth＝把…建立在…上；database＝数据库；base 作名词还有「基地/碱」义。", "forms": ["based", "bases", "basing"] },
+    { "word": "design", "pos": "n./v.", "contextMeaning": "设计；方案", "englishDefinition": "a plan or drawing produced to show the look of something, or to plan", "collocation": "the design had been drawn up　/　design a system", "contextualExample": "…showed that the design had been drawn up with one eye on the sale of the clinic's land…", "readingNote": "designed(8) 多于 design(4)——考研阅读里过去分词/被动语态（was designed to）比名词更常见。", "examEvidence": "总频次 12 次　·　出现 11 篇 / 7 年　·　近10年 10 次　·　首次 2008 / 最近 2022　｜　语料词形：designed(8)　design(4)", "examTips": "be designed to do＝被设计用来（高频）；by design＝有意地（反义 by accident）；designer＝设计者。", "forms": ["designed", "designs", "designing"] },
     { "word": "quality", "pos": "n.", "contextMeaning": "质量；品质", "englishDefinition": "the standard of something when compared to other things like it", "collocation": "would raise quality　/　quality of service", "contextualExample": "Supporters argued that private management would raise quality and continue its work with less public money.", "readingNote": "quality(11) 本形压倒性、qualities(1) 仅 1 次——「质量」义不可数倾向明显。", "examEvidence": "总频次 12 次　·　出现 11 篇 / 9 年　·　近10年 8 次　·　首次 2009 / 最近 2024　｜　语料词形：quality(11)　qualities(1)", "examTips": "quality of life＝生活质量；high-quality＝高质量的；quality 作可数名词指「品质/特性」时用复数 qualities。", "forms": ["qualities", "Quality"] },
     { "word": "rise", "pos": "n./v.", "contextMeaning": "上升；增长", "englishDefinition": "an increase in amount or level, or to move upward", "collocation": "a measurable rise in emergency-room costs　/　rise in sth", "contextualExample": "…every closure in a poor district produced a measurable rise in emergency-room costs…", "readingNote": "rise(7)/rises(3)/rising(2) 三态齐——不及物动词（无被动）与名词「上升」并存；arise/raise 是易混词。", "examEvidence": "总频次 12 次　·　出现 8 篇 / 7 年　·　近10年 8 次　·　首次 2005 / 最近 2025　｜　语料词形：rise(7)　rises(3)　rising(2)", "examTips": "a rise in sth＝…的上升；rise–rose–risen 不规则变化；give rise to＝引起、导致（高频）；raise 是及物（raise prices）。", "forms": ["rises", "rising", "Rising"] },
-    { "word": "sit", "pos": "v.", "contextMeaning": "坐落；处于", "englishDefinition": "to be located or positioned somewhere", "collocation": "sits between a shuttered cinema and a pawnshop　/　income sits far below", "contextualExample": "The clinic on Fenwick Street sits between a shuttered cinema and a pawnshop…", "readingNote": "语料词形 sites(7) 实为名词 site（地点）的复数——母表按词元归并统计，真正动词「坐落」的 sit(4) 反而是少数；引用时须如实区分。", "examEvidence": "总频次 12 次　·　出现 9 篇 / 8 年　·　近10年 8 次　·　首次 2011 / 最近 2025　｜　语料词形：sites(7)　sit(4)　sitting(1)", "examTips": "sit 除「坐」外常考引申「坐落/搁置」（sit on a committee＝任职；sit idle＝闲置）；site（地点/场所）是同源名词，真题高频。", "forms": ["sites", "site", "sits", "sitting", "sat"] },
+    { "word": "sit", "pos": "v.", "contextMeaning": "坐落；处于", "englishDefinition": "to be located or positioned somewhere", "collocation": "sits between a shuttered cinema and a pawnshop　/　income sits far below", "contextualExample": "The clinic on Fenwick Street sits between a shuttered cinema and a pawnshop…", "readingNote": "语料词形 sites(7) 实为名词 site（地点）的复数——母表按词元归并统计，真正动词「坐落」的 sit(4) 反而是少数；引用时须如实区分。", "examEvidence": "总频次 12 次　·　出现 9 篇 / 8 年　·　近10年 8 次　·　首次 2011 / 最近 2025　｜　语料词形：sites(7)　sit(4)　sitting(1)", "examTips": "sit 除「坐」外常考引申「坐落/搁置」（sit on a committee＝任职；sit idle＝闲置）；site（地点/场所）是同源名词，考研阅读高频。", "forms": ["sites", "site", "sits", "sitting", "sat"] },
     { "word": "apply", "pos": "v.", "contextMeaning": "适用；申请；运用", "englishDefinition": "to use or bring something into operation, or to make a formal request", "collocation": "must apply its own standards of evidence　/　applied for an injunction", "contextualExample": "…it accepted that a public body must apply its own standards of evidence before disposing of public property.", "readingNote": "applied(4)/applies(3)/apply(3)/applying(2) 四态均匀——「申请」（apply for）与「适用」（apply sth to）两义并重。母表标注该词已收录于 500 词表。", "examEvidence": "总频次 12 次　·　出现 10 篇 / 7 年　·　近10年 7 次　·　首次 2010 / 最近 2022　｜　语料词形：applied(4)　applies(3)　apply(3)　applying(2)", "examTips": "apply for＝申请；apply to＝适用于；apply A to B＝把 A 用于 B；application＝申请/应用。", "forms": ["applied", "applies", "applying"] },
     { "word": "figure", "pos": "n./v.", "contextMeaning": "数字；人物；估算", "englishDefinition": "a number, a person of importance, or to calculate or think", "collocation": "put a figure on the alternative　/　The figure that decided the case", "contextualExample": "The second put a figure on the alternative: every closure in a poor district produced a measurable rise…", "readingNote": "figures(8) 复数占多、figure(3)/Figuring(1)——名词「数字」为主；figure out＝想明白是高频短语动词。", "examEvidence": "总频次 12 次　·　出现 11 篇 / 11 年　·　近10年 7 次　·　首次 2005 / 最近 2024　｜　语料词形：figures(8)　figure(3)　Figuring(1)", "examTips": "put a figure on sth＝给…一个具体数字；a key figure＝关键人物；figure out＝弄清楚；figuratively＝比喻地。", "forms": ["figures", "figured", "Figuring", "figuring"] },
     { "word": "supreme", "pos": "adj.", "contextMeaning": "最高的（多用于专名）", "englishDefinition": "highest in rank or authority", "collocation": "the state's supreme court　/　Supreme Court", "contextualExample": "The dispute reached the state's supreme court in an unlikely form…", "readingNote": "语料中 supreme 仅以 Supreme(12) 出现，全部是 Supreme Court 一类专名的组成部分——没有单独作普通形容词的例证，判断须靠上下文与制度常识。", "examEvidence": "总频次 12 次　·　出现 9 篇 / 9 年　·　近10年 7 次　·　首次 2010 / 最近 2024　｜　语料词形：Supreme(12)", "examTips": "Supreme Court＝最高法院（美式常大写）；supreme 亦可作普通形容词「极度的」（supreme importance）；supremacy＝霸权/至上。", "forms": ["Supreme", "supremacy"] },
@@ -241,7 +241,7 @@ window.UnitRegistry.register({
       "retryHint": "p1 的 cause 在 be 动词后面作表语；p6 的 cause 后面跟了宾语＋不定式。",
       "analysis": {
         "answer": "C",
-        "answerDetail": "p1 no cause at all to stay away 中 cause 受 no 限定、作表语，是名词「原因」；p6 will cause no one to marvel 中 cause 后接宾语＋不定式补语，是使役动词「使…发生」。同一词在名词/动词两个高频位上切换，正是真题考查方式。",
+        "answerDetail": "p1 no cause at all to stay away 中 cause 受 no 限定、作表语，是名词「原因」；p6 will cause no one to marvel 中 cause 后接宾语＋不定式补语，是使役动词「使…发生」。同一词在名词/动词两个高频位上切换，正是考研阅读考查方式。",
         "location": "正文第 1 段 末句 / 第 6 段 倒数第二句",
         "navigation": "text",
         "sections": [
@@ -424,13 +424,13 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U07 · effect",
-      "context": "effect 在真题语料里累计 13 次。",
+      "context": "effect 在考研阅读语料里累计 13 次。",
       "prompt": "two studies measured its effects 中的 effects 意为「______」。（填两个字）",
       "answer": "效果",
       "hint": "研究测量的是什么——不是「财产」，是产生的变化。",
       "correctFeedback": "✓ 正确",
       "answerLabel": "正确答案：效果",
-      "resolved": "effect(10) 本形占绝对多数、effects(2) 复数、effected(1) 极少——名词「效果/影响」是真题主力；effect on sth 高频。",
+      "resolved": "effect(10) 本形占绝对多数、effects(2) 复数、effected(1) 极少——名词「效果/影响」是考研阅读主力；effect on sth 高频。",
       "word": "effect"
     },
     {
@@ -438,7 +438,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U07 · interest",
-      "context": "interest 在真题里出现 12 篇，累计 13 次。",
+      "context": "interest 在考研阅读里出现 12 篇，累计 13 次。",
       "prompt": "Interest in the clinic's work among city officials was polite but thin 中的 interest 意为：",
       "options": {
         "A": "利息",
@@ -458,7 +458,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词性辨析",
       "stem": "U07 · form",
-      "context": "form 在真题里出现 12 篇，form(8) 本形为主。",
+      "context": "form 在考研阅读里出现 12 篇，form(8) 本形为主。",
       "prompt": "The dispute reached the court in an unlikely form 中的 form 属于：",
       "options": {
         "A": "动词「形成」",
@@ -478,7 +478,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U07 · loss",
-      "context": "loss 在真题语料里累计 13 次。",
+      "context": "loss 在考研阅读语料里累计 13 次。",
       "prompt": "a real loss of earnings for families 中的 loss 意为「______」。（填两个字）",
       "answer": "损失",
       "hint": "earnings（收入）前面丢掉了什么。",
@@ -492,7 +492,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U07 · apply",
-      "context": "apply 在真题里累计 12 次，词形 applied(4) / applies(3) / apply(3) / applying(2)。",
+      "context": "apply 在考研阅读里累计 12 次，词形 applied(4) / applies(3) / apply(3) / applying(2)。",
       "prompt": "a public body must apply its own standards of evidence 中的 apply 意为：",
       "options": {
         "A": "申请",
@@ -504,7 +504,7 @@ window.UnitRegistry.register({
       "hint": "apply sth 的宾语是 standards（标准）——标准是拿来「适用」的。",
       "correctFeedback": "✓ 正确",
       "answerLabel": "正确答案：C（适用；运用）",
-      "resolved": "apply 三义并存：申请（apply for）、适用/运用（apply sth to sth）、涂抹；真题「适用」义常用于规则/标准语境。母表标注该词已收录于 500 词表。",
+      "resolved": "apply 三义并存：申请（apply for）、适用/运用（apply sth to sth）、涂抹；考研阅读「适用」义常用于规则/标准语境。母表标注该词已收录于 500 词表。",
       "word": "apply"
     },
     {
@@ -512,7 +512,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "搭配回忆",
       "stem": "U07 · rely",
-      "context": "rely 在真题里出现 10 篇，累计 13 次。",
+      "context": "rely 在考研阅读里出现 10 篇，累计 13 次。",
       "prompt": "The people who rely on the clinic 中的 rely on 意为：",
       "options": {
         "A": "依赖；依靠",

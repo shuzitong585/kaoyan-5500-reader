@@ -3,14 +3,14 @@
 // 已正式登记：status=official；unit-manifest 补编条目已增补 UB04（validateOfficialUnit 生效）。
 // 词表：UB04_最终词表候选_V1.0.csv 冻结 7 词配对方案（500 词故事词卡 S1 接触级，定稿顺序 reserve→gaze）。
 // sequence=21 为运行期显示序号，不代表 U21 词汇归属；UB04 不计入主表 112 Unit / 2799 词位。
-// 来源：全部 7 词为 500 词故事词卡接触记录，P4 真题未命中，严禁虚标频次。
+// 来源：全部 7 词为 500 词故事词卡接触记录，P4 考研阅读未命中，严禁虚标频次。
 window.UnitRegistry.register(
 {
   "id": "UB04",
   "status": "official",
   "sequence": 21,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Jar Behind the Flour",
   "subtitle": "补编小单元 · 原创短篇 UB04",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -33,7 +33,7 @@ window.UnitRegistry.register(
     "title": "材料应用",
     "summary": "4 题 · 用本篇原创材料反推词义",
     "intro": "用本篇材料里的出现证据，<br>反推这个词该怎么用。",
-    "note": "本篇正文为原创示范材料，非真题原文。全部 7 词为 500 词故事词卡 S1 接触记录（ep01–ep22 词卡实读），母库 V1 已核验，P4 真题未命中，严禁虚标真题频次与篇目。",
+    "note": "本篇正文为原创示范材料，非真题原文。全部 7 词为 500 词故事词卡 S1 接触记录（ep01–ep22 词卡实读），母库 V1 已核验，P4 考研阅读未命中，严禁虚标词频与篇目。",
     "verifiedAt": "2026-10-29",
     "reviewStatus": "draft_pending_human_review"
   },
@@ -90,7 +90,7 @@ window.UnitRegistry.register(
       "forms": [
         "reserved"
       ],
-      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP02（词卡词性/核心义/语境已实读）　·　母库序号 4107（5,520 母库，V1 已核验）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP02（词卡词性/核心义/语境已实读）　·　母库序号 4107（5,520 母库，V1 已核验）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "reservation",
@@ -107,7 +107,7 @@ window.UnitRegistry.register(
       "forms": [
         "reservations"
       ],
-      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 4106（5,520 母库，V1 已核验）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP09（词卡词性/核心义/语境已实读）　·　母库序号 4106（5,520 母库，V1 已核验）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "erroneous",
@@ -124,7 +124,7 @@ window.UnitRegistry.register(
       "forms": [
         "erroneously"
       ],
-      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP01（词卡词性/核心义/语境已实读）　·　母库序号 1705（5,520 母库，V1 已核验）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP01（词卡词性/核心义/语境已实读）　·　母库序号 1705（5,520 母库，V1 已核验）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "segment",
@@ -141,7 +141,7 @@ window.UnitRegistry.register(
       "forms": [
         "segments"
       ],
-      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP17（词卡词性/核心义/语境已实读）　·　母库序号 4329（5,520 母库，V1 已核验）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP17（词卡词性/核心义/语境已实读）　·　母库序号 4329（5,520 母库，V1 已核验）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "hazard",
@@ -159,7 +159,7 @@ window.UnitRegistry.register(
         "hazards",
         "hazardous"
       ],
-      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP12（词卡词性/核心义/语境已实读）　·　母库序号 2279（5,520 母库，V1 已核验）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP12（词卡词性/核心义/语境已实读）　·　母库序号 2279（5,520 母库，V1 已核验）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "recipe",
@@ -176,7 +176,7 @@ window.UnitRegistry.register(
       "forms": [
         "recipes"
       ],
-      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 3984（5,520 母库，V1 已核验）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 3984（5,520 母库，V1 已核验）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "gaze",
@@ -193,7 +193,7 @@ window.UnitRegistry.register(
       "forms": [
         "gazed"
       ],
-      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 2106（5,520 母库，V1 已核验）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 词故事词卡（S1 接触记录，ep01–ep22 实读）　·　定位 EP10（词卡词性/核心义/语境已实读）　·　母库序号 2106（5,520 母库，V1 已核验）　｜　P4 考研阅读未命中，严禁虚标频次"
     }
   ],
   "questions": [

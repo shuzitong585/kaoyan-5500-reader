@@ -1,13 +1,13 @@
-// U04 · 5500 词｜原创示范单元（M-A-02：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由 V1.2 母表直出（5500_D档真题层全量名单_V0.1.csv Unit=4 行）；教学字段与正文均为原创撰写。
+// U04 · 5500 词｜原创示范单元（M-A-02：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由 V1.2 母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=4 行）；教学字段与正文均为原创撰写。
 // 正文定稿：_draft\U04_body_V1.0.md（V0.3 审阅通过后应用 D-3 rumour→rumor / D-4 去 has always carried a public value→carried public value）。
-// 正文不取自任何真题篇目：与归档 144 个语料 txt 的 5/6/8-gram 交集均为 0（见 _check\U04_25词覆盖报告.md）。
+// 正文不取自任何考研阅读篇目：与归档 144 个语料 txt 的 5/6/8-gram 交集均为 0（见 _check\U04_25词覆盖报告.md）。
 window.UnitRegistry.register({
   "id": "U04",
   "status": "official",
   "sequence": 4,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "When the Last Paper Closes",
   "subtitle": "高频实词 · 原创示范单元 U04",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -75,9 +75,9 @@ window.UnitRegistry.register({
       "englishDefinition": "the burden of urgent demand or difficult circumstances",
       "collocation": "under financial pressure　/　under pressure to do sth",
       "contextualExample": "titles under financial pressure lose advertising revenue fastest",
-      "readingNote": "12 篇 / 20 次，pressure(19) 几乎全部是名词本形——真题里它基本只作名词。",
+      "readingNote": "12 篇 / 20 次，pressure(19) 几乎全部是名词本形——考研阅读里它基本只作名词。",
       "examEvidence": "总频次 20 次　·　出现 12 篇 / 10 年　·　近10年 7 次　·　首次 2008 / 最近 2023　｜　语料词形：pressure(19)　pressures(1)",
-      "examTips": "under pressure to do sth = 迫于压力做某事；动词义（施压）真题罕见。",
+      "examTips": "under pressure to do sth = 迫于压力做某事；动词义（施压）考研阅读罕见。",
       "forms": ["pressures"]
     },
     {
@@ -99,9 +99,9 @@ window.UnitRegistry.register({
       "englishDefinition": "a newspaper or magazine, especially a serious one",
       "collocation": "a community's only journal　/　an academic journal",
       "contextualExample": "A local paper, often a community's only journal, is a record of ordinary life",
-      "readingNote": "34 次里 journals(18) 复数居多——真题语境多为学术期刊；本篇取 newspaper 的同义替换义。",
+      "readingNote": "34 次里 journals(18) 复数居多——仿真语境多为学术期刊；本篇取 newspaper 的同义替换义。",
       "examEvidence": "总频次 34 次　·　出现 6 篇 / 6 年　·　近10年 17 次　·　首次 2008 / 最近 2024　｜　语料词形：journals(18)　journal(12)　Journal(3)　journal's(1)",
-      "examTips": "journal 在真题里＝期刊/报刊（不是日记 diary）；journalist＝记者，journalism＝新闻业。",
+      "examTips": "journal 在考研阅读里＝期刊/报刊（不是日记 diary）；journalist＝记者，journalism＝新闻业。",
       "forms": ["journals"]
     },
     {
@@ -123,7 +123,7 @@ window.UnitRegistry.register({
       "englishDefinition": "a group of one or more parents and their children",
       "collocation": "family-owned　/　a family of four",
       "contextualExample": "the family celebrating a centenary",
-      "readingNote": "families(14) 与 family(12) 平分——真题既写具体家庭也写家庭这一总体。",
+      "readingNote": "families(14) 与 family(12) 平分——考研阅读既写具体家庭也写家庭这一总体。",
       "examEvidence": "总频次 27 次　·　出现 10 篇 / 8 年　·　近10年 3 次　·　首次 2006 / 最近 2024　｜　语料词形：families(14)　family(12)　family's(1)",
       "examTips": "family 指成员整体时谓语可复数；family-owned＝家族所有的（复合形容词）。",
       "forms": ["families"]
@@ -147,9 +147,9 @@ window.UnitRegistry.register({
       "englishDefinition": "a person who creates art as a profession or hobby",
       "collocation": "the artist opening a studio　/　local artists",
       "contextualExample": "the artist opening a studio, the family celebrating a centenary",
-      "readingNote": "artists(16) 复数为主——真题常泛指艺术从业者群体。",
+      "readingNote": "artists(16) 复数为主——考研阅读常泛指艺术从业者群体。",
       "examEvidence": "总频次 23 次　·　出现 4 篇 / 3 年　·　近10年 20 次　·　首次 2006 / 最近 2024　｜　语料词形：artists(16)　artist(3)　Artists(3)　artist's(1)",
-      "examTips": "artist 与 art / artistic 同族；真题多出现在艺术资助、文化政策话题里。",
+      "examTips": "artist 与 art / artistic 同族；考研阅读多出现在艺术资助、文化政策话题里。",
       "forms": ["artists", "Artists"]
     },
     {
@@ -183,7 +183,7 @@ window.UnitRegistry.register({
       "englishDefinition": "the level, extent or amount of something",
       "collocation": "a degree of shared memory　/　to some degree",
       "contextualExample": "a degree of shared memory disappears with it",
-      "readingNote": "degree(18) 为主——真题里「程度」义与「学位」义并存，须靠搭配判断。",
+      "readingNote": "degree(18) 为主——考研阅读里「程度」义与「学位」义并存，须靠搭配判断。",
       "examEvidence": "总频次 20 次　·　出现 7 篇 / 7 年　·　近10年 14 次　·　首次 2008 / 最近 2022　｜　语料词形：degree(18)　degrees(2)",
       "examTips": "a degree of + 抽象名词＝一定程度的；by degrees＝逐渐地。本篇不是「学位」义。",
       "forms": ["degrees"]
@@ -207,7 +207,7 @@ window.UnitRegistry.register({
       "englishDefinition": "a group of people officially appointed to perform a task",
       "collocation": "a federal commission　/　set up a commission",
       "contextualExample": "A federal commission studying the decline has proposed several remedies",
-      "readingNote": "Commission(7) 大写居多——真题里多指官方专门委员会；派生词 commissioner(2) 也出现过。",
+      "readingNote": "Commission(7) 大写居多——考研阅读里多指官方专门委员会；派生词 commissioner(2) 也出现过。",
       "examEvidence": "总频次 19 次　·　出现 11 篇 / 11 年　·　近10年 12 次　·　首次 2007 / 最近 2025　｜　语料词形：Commission(7)　commission(3)　commission's(3)　commissioner(2)　commissions(2)　commissioned(1)　Commissioner(1)",
       "examTips": "commission＝授权成立的委员会：appoint / establish a commission。动词义（委托）在商务语境。",
       "forms": ["commissioner", "commissions", "commissioned", "Commissioner"]
@@ -219,7 +219,7 @@ window.UnitRegistry.register({
       "englishDefinition": "an advantage or profit gained from something",
       "collocation": "The benefit at stake　/　benefit from sth",
       "contextualExample": "The benefit at stake is civic rather than commercial.",
-      "readingNote": "benefit(9) / benefits(9) 对半；benefited(1) 动词形仅 1 次——真题以名词为主。",
+      "readingNote": "benefit(9) / benefits(9) 对半；benefited(1) 动词形仅 1 次——考研阅读以名词为主。",
       "examEvidence": "总频次 19 次　·　出现 13 篇 / 10 年　·　近10年 11 次　·　首次 2012 / 最近 2025　｜　语料词形：benefit(9)　benefits(9)　benefited(1)",
       "examTips": "benefit from＝从…获益；at stake＝利害攸关（本篇搭配）。",
       "forms": ["benefits", "benefited"]
@@ -243,7 +243,7 @@ window.UnitRegistry.register({
       "englishDefinition": "a matter or situation regarded as unwelcome and needing to be dealt with",
       "collocation": "The scale of the problem　/　a solution to the problem",
       "contextualExample": "The scale of the problem is substantial.",
-      "readingNote": "18 篇 / 19 次——真题最高频的「问题」表达，problems(7) 复数常见。",
+      "readingNote": "18 篇 / 19 次——考研阅读最高频的「问题」表达，problems(7) 复数常见。",
       "examEvidence": "总频次 19 次　·　出现 18 篇 / 14 年　·　近10年 11 次　·　首次 2005 / 最近 2025　｜　语料词形：problem(12)　problems(7)",
       "examTips": "the scale / extent of the problem＝问题的规模/程度；solution 后接介词 to。",
       "forms": ["problems"]
@@ -255,7 +255,7 @@ window.UnitRegistry.register({
       "englishDefinition": "a single human being, as distinct from a group or society",
       "collocation": "an individual can no longer tell　/　individual rights",
       "contextualExample": "an individual can no longer tell verified fact from rumor repeated with confidence",
-      "readingNote": "individual(14) / individuals(4)——真题里名词「个人」与形容词「个别的」两用。",
+      "readingNote": "individual(14) / individuals(4)——考研阅读里名词「个人」与形容词「个别的」两用。",
       "examEvidence": "总频次 19 次　·　出现 15 篇 / 12 年　·　近10年 10 次　·　首次 2006 / 最近 2023　｜　语料词形：individual(14)　individuals(4)　individual's(1)",
       "examTips": "名词义（个人）常与 the state / society 对举；形容词义如 individual rights＝个人权利。",
       "forms": ["individuals"]
@@ -281,7 +281,7 @@ window.UnitRegistry.register({
       "contextualExample": "the retired teacher publishing her first book",
       "readingNote": "books(9) / book(8) 对半；booking(1) 是「预订」义的孤例。",
       "examEvidence": "总频次 19 次　·　出现 10 篇 / 7 年　·　近10年 9 次　·　首次 2005 / 最近 2024　｜　语料词形：books(9)　book(8)　booking(1)　Books(1)",
-      "examTips": "book 本篇取「书」义；动词义（预订）真题也出现过，需分开记。",
+      "examTips": "book 本篇取「书」义；动词义（预订）考研阅读也出现过，需分开记。",
       "forms": ["books", "booking", "Books"]
     },
     {
@@ -303,7 +303,7 @@ window.UnitRegistry.register({
       "englishDefinition": "a personal opinion or attitude about something",
       "collocation": "hold a view of　/　in one's view",
       "contextualExample": "People still hold a view of public affairs, but it forms without evidence",
-      "readingNote": "view(10) / views(5) / viewed(4)——名词观点义与动词观看义都在真题出现。",
+      "readingNote": "view(10) / views(5) / viewed(4)——名词观点义与动词观看义都在考研阅读出现。",
       "examEvidence": "总频次 19 次　·　出现 14 篇 / 12 年　·　近10年 8 次　·　首次 2005 / 最近 2024　｜　语料词形：view(10)　views(5)　viewed(4)",
       "examTips": "hold / take the view that…＝持…观点；in view of＝鉴于。",
       "forms": ["views", "viewed"]
@@ -315,7 +315,7 @@ window.UnitRegistry.register({
       "englishDefinition": "a situation involving exposure to possible harm or loss",
       "collocation": "carries a risk of its own　/　at risk",
       "contextualExample": "state money carries a risk of its own: an outlet dependent on official funding may hesitate to investigate the department that pays it",
-      "readingNote": "risk(17) 压倒性——真题基本只用名词本形。",
+      "readingNote": "risk(17) 压倒性——考研阅读基本只用名词本形。",
       "examEvidence": "总频次 19 次　·　出现 13 篇 / 11 年　·　近10年 7 次　·　首次 2005 / 最近 2024　｜　语料词形：risk(17)　risks(2)",
       "examTips": "carry / pose a risk of＝带来…风险；at the risk of doing＝冒着…的风险。",
       "forms": ["risks"]
@@ -327,7 +327,7 @@ window.UnitRegistry.register({
       "englishDefinition": "just behaviour or the administration of the law",
       "collocation": "the court delivering justice　/　social justice",
       "contextualExample": "the court delivering justice in a case the whole town has followed",
-      "readingNote": "Justice(9) / justices(7) 大写居多——真题里 Justice(s) 常指美国最高法院大法官。",
+      "readingNote": "Justice(9) / justices(7) 大写居多——考研阅读里 Justice(s) 常指美国最高法院大法官。",
       "examEvidence": "总频次 19 次　·　出现 8 篇 / 7 年　·　近10年 6 次　·　首次 2010 / 最近 2024　｜　语料词形：Justice(9)　justices(7)　Justices(2)　justice(1)",
       "examTips": "大写 Justice(s)＝（最高法院）大法官；deliver justice＝主持审判/伸张正义。本篇取司法义。",
       "forms": ["justices", "Justices"]
@@ -523,7 +523,7 @@ window.UnitRegistry.register({
         "sections": [
           {
             "title": "为什么要记这个",
-            "content": "名词 claim 是真题高频考点：它常被反驳——refute / dismiss / challenge the claim。本篇 p3 就是完整示范：先摆出论断（Some argue…），下一句直接否定（The claim does not survive close inspection）。"
+            "content": "名词 claim 是考研阅读高频考点：它常被反驳——refute / dismiss / challenge the claim。本篇 p3 就是完整示范：先摆出论断（Some argue…），下一句直接否定（The claim does not survive close inspection）。"
           },
           {
             "title": "实测数据",
@@ -587,7 +587,7 @@ window.UnitRegistry.register({
         "sections": [
           {
             "title": "怎么判断",
-            "content": "degree 是真题里「一词两义」的代表：a degree of + 抽象名词＝程度；a degree in / a law degree＝学位。判断靠搭配，不靠词形——语料里 degree(18) 两种义都有可能出现。"
+            "content": "degree 是考研阅读里「一词两义」的代表：a degree of + 抽象名词＝程度；a degree in / a law degree＝学位。判断靠搭配，不靠词形——语料里 degree(18) 两种义都有可能出现。"
           },
           {
             "title": "实测数据",
@@ -613,13 +613,13 @@ window.UnitRegistry.register({
       "retryHint": "the school board 是可以「竞选」的机构——想想什么才能被 run for。",
       "analysis": {
         "answer": "B",
-        "answerDetail": "the school board＝（美国地方管理公立学校的）教育委员会。board 的「委员会/董事会」义是真题主流：boards(15) 复数过半；board of directors＝董事会，across the board＝全部、整体。",
+        "answerDetail": "the school board＝（美国地方管理公立学校的）教育委员会。board 的「委员会/董事会」义是考研阅读主流：boards(15) 复数过半；board of directors＝董事会，across the board＝全部、整体。",
         "location": "正文第 1 段 第 3 句",
         "navigation": "text",
         "sections": [
           {
             "title": "怎么判断",
-            "content": "board 的常见义排序：委员会/董事会（真题主流）＞ 木板 ＞ 伙食。判断靠搭配：school board / board of directors / board members 都是机构义；run for the school board＝竞选教育委员会席位。"
+            "content": "board 的常见义排序：委员会/董事会（考研阅读主流）＞ 木板 ＞ 伙食。判断靠搭配：school board / board of directors / board members 都是机构义；run for the school board＝竞选教育委员会席位。"
           },
           {
             "title": "实测数据",
@@ -700,13 +700,13 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U04 · pressure",
-      "context": "pressure 覆盖 12 篇真题，累计 20 次。",
+      "context": "pressure 覆盖 12 篇仿真短文，累计 20 次。",
       "prompt": "under financial pressure 中的 pressure 表示「______」。（填两个字）",
       "answer": "压力",
       "hint": "名词，指外部施加的紧迫力量。",
       "correctFeedback": "✓ 正确",
       "answerLabel": "正确答案：压力",
-      "resolved": "pressure 在真题 20 次里 19 次是名词本形；under pressure to do sth（迫于压力做某事）是最高频搭配。",
+      "resolved": "pressure 在词频 20 次里 19 次是名词本形；under pressure to do sth（迫于压力做某事）是最高频搭配。",
       "word": "pressure"
     },
     {
@@ -714,13 +714,13 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "僻义回忆",
       "stem": "U04 · journal",
-      "context": "journal 在真题语料里累计 34 次。",
+      "context": "journal 在考研阅读语料里累计 34 次。",
       "prompt": "a community's only journal 中的 journal 意为「______」。（填两个字）",
       "answer": "报刊",
       "hint": "在这里它不是「日记」，而是 newspaper 的正式替换词。",
       "correctFeedback": "✓ 正确",
       "answerLabel": "正确答案：报刊",
-      "resolved": "journal 在真题语料里 journals(18) 多指学术期刊；本篇取「报刊」义。同族：journalist＝记者，journalism＝新闻业。",
+      "resolved": "journal 在考研阅读语料里 journals(18) 多指学术期刊；本篇取「报刊」义。同族：journalist＝记者，journalism＝新闻业。",
       "word": "journal"
     },
     {
@@ -728,7 +728,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U04 · degree",
-      "context": "degree 在真题里出现 20 次，「程度」与「学位」两义并存。",
+      "context": "degree 在考研阅读里出现 20 次，「程度」与「学位」两义并存。",
       "prompt": "a degree of shared memory 中的 degree 意为：",
       "options": {
         "A": "学位",
@@ -748,7 +748,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "搭配回忆",
       "stem": "U04 · tax",
-      "context": "tax 集中出现在近年真题，累计 39 次（全部在近 10 年）。",
+      "context": "tax 集中出现在近年考研阅读，累计 39 次（全部在近 10 年）。",
       "prompt": "tax credit 的意思是：",
       "options": {
         "A": "税收抵免：可从应纳税额中直接扣除的部分",
@@ -768,13 +768,13 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U04 · board",
-      "context": "board 在真题里累计 30 次。",
+      "context": "board 在考研阅读里累计 30 次。",
       "prompt": "the school board 中的 board 意为「______」。（填两个字）",
       "answer": "委员会",
       "hint": "不是木板；美国地方管理学校的机构。",
       "correctFeedback": "✓ 正确",
       "answerLabel": "正确答案：委员会",
-      "resolved": "board 在真题里常作「委员会/董事会」：board of directors＝董事会，across the board＝全部、整体。",
+      "resolved": "board 在考研阅读里常作「委员会/董事会」：board of directors＝董事会，across the board＝全部、整体。",
       "word": "board"
     },
     {
@@ -782,8 +782,8 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U04 · justice",
-      "context": "justice 在真题里累计 19 次，且大写形式居多。",
-      "prompt": "真题里大写的 Justice 常指：",
+      "context": "justice 在考研阅读里累计 19 次，且大写形式居多。",
+      "prompt": "考研阅读里大写的 Justice 常指：",
       "options": {
         "A": "正义",
         "B": "司法部",
@@ -794,7 +794,7 @@ window.UnitRegistry.register({
       "hint": "大写 Justice(s) 出现在美国政治与司法语境里。",
       "correctFeedback": "✓ 正确",
       "answerLabel": "正确答案：C（最高法院大法官）",
-      "resolved": "真题语料里 Justice(9)/justices(7) 多指美国最高法院大法官；本篇 the court delivering justice 取「司法/伸张正义」义。",
+      "resolved": "考研阅读语料里 Justice(9)/justices(7) 多指美国最高法院大法官；本篇 the court delivering justice 取「司法/伸张正义」义。",
       "word": "justice"
     }
   ],

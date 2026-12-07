@@ -1,4 +1,4 @@
-// U22 · 5500 词｜原创示范单元（M-A-22：正文为原创撰写，非真题原文，不与任何真题篇目对应）
+// U22 · 5500 词｜原创示范单元（M-A-22：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
 // 由阶段 2 内容资产转换（U22_内容数据_V1.0.json）；字段骨架沿用 u17.js / u18.js / u19.js / u20.js / u21.js（22 顶层键）。
 // 阶段 3 补齐件（待人工终审）：段落对照译文 / 学习目标 / 搭配片段 / 阅读题重试引导。
 // 扩展义为空字符串表示「本层无内容」，渲染层不输出占位文字。
@@ -8,7 +8,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 22,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Grass Runway",
   "subtitle": "高频实词 · 原创示范单元 U22",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -205,7 +205,7 @@ window.UnitRegistry.register({
       "collocation": "a patient on the far island",
       "contextualExample": "What, she asked, would happen to a patient on the far island after June?",
       "readingNote": "名词「病人」：a patient on the far island；同段末尾 be patient 是形容词「耐心」——两层意思同段并置。",
-      "examTips": "语料中 patient 全为名词「病人」；「耐心的」义（be patient with）语料未命中，真题不考则不列；patiently 是副词",
+      "examTips": "语料中 patient 全为名词「病人」；「耐心的」义（be patient with）语料未命中，考研阅读不考则不列；patiently 是副词",
       "forms": [],
       "examEvidence": "总频次 6 次　·　出现 2 篇 / 2 年　·　近10年 5 次　·　首次 2005 / 最近 2018　｜　语料词形：patients(5)；patient(1)　｜　编入优先级 P0"
     },

@@ -3,14 +3,14 @@
 // 已正式登记：status=official；unit-manifest 补编条目已增补 UB03（validateOfficialUnit 生效）。
 // 词表：UB03_最终词表候选_V1.0.csv 冻结 7 词（500 A1 已锁词，定稿顺序 therapy→repay）。
 // sequence=20 为运行期显示序号，不代表 U20 词汇归属；UB03 不计入主表 112 Unit / 2799 词位。
-// 来源：全部 7 词为 500 A1 已锁词（外部证据源），P4 真题未命中，严禁虚标频次。
+// 来源：全部 7 词为 500 A1 已锁词（外部证据源），P4 考研阅读未命中，严禁虚标频次。
 window.UnitRegistry.register(
 {
   "id": "UB03",
   "status": "official",
   "sequence": 20,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "Hours Instead of Money",
   "subtitle": "补编小单元 · 原创短篇 UB03",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -33,7 +33,7 @@ window.UnitRegistry.register(
     "title": "材料应用",
     "summary": "4 题 · 用本篇原创材料反推词义",
     "intro": "用本篇材料里的出现证据，<br>反推这个词该怎么用。",
-    "note": "本篇正文为原创示范材料，非真题原文。全部 7 词为 500 A1 已锁词（外部证据源），P4 真题未命中，严禁虚标真题频次与篇目。",
+    "note": "本篇正文为原创示范材料，非真题原文。全部 7 词为 500 A1 已锁词（外部证据源），P4 考研阅读未命中，严禁虚标词频与篇目。",
     "verifiedAt": "2026-10-28",
     "reviewStatus": "draft_pending_human_review"
   },
@@ -88,7 +88,7 @@ window.UnitRegistry.register(
       "readingNote": "p1 只出现一次，作定语修饰 clinic，取「理疗」这一具体义项；全篇不含「舒缓活动」的引申用法。",
       "examTips": "physical therapy＝理疗；治疗师是 therapist 不是 therapistant；与 the rapist 只是拼写巧合，语义无关；therapy 不可数。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP12 已锁词　·　母库序号 4971（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP12 已锁词　·　母库序号 4971（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "crush",
@@ -105,7 +105,7 @@ window.UnitRegistry.register(
       "forms": [
         "crushed"
       ],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP11 已锁词　·　母库序号 1171（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP11 已锁词　·　母库序号 1171（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "destination",
@@ -120,7 +120,7 @@ window.UnitRegistry.register(
       "readingNote": "p4 只出现一次，指「出门前想好的去处」，与「没打算去哪儿就到了诊所」形成对照。全篇不含 destiny（命运）义。",
       "examTips": "destination 是具体地点，destiny 是抽象命运，别互写；形容词 final / popular 常修饰它；到达目的地用 reach one's destination，不说 arrive destination。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP09 已锁词　·　母库序号 1333（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP09 已锁词　·　母库序号 1333（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "divorce",
@@ -135,7 +135,7 @@ window.UnitRegistry.register(
       "readingNote": "p1 作名词（after her divorce），p1 末句复现一次。动词「与某人离婚」是 divorce sb（及物，不加 with）。",
       "examTips": "「和某人离婚」直接说 divorce sb，不说 divorce with sb；名词短语 file for divorce＝起诉离婚；引申义 be divorced from 表「与…脱节」。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP01 已锁词　·　母库序号 1461（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP01 已锁词　·　母库序号 1461（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "jealous",
@@ -150,7 +150,7 @@ window.UnitRegistry.register(
       "readingNote": "p4 只出现一次，作表语，用于玛伦对姐姐的直白判断；本篇不展开「守护」义。",
       "examTips": "jealous 接 of（be jealous of sb），不接 about；与 zealous（热心的）只是形近；名词 jealousy 不可数；envious 语气更轻，jealous 更常带敌意。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP11 已锁词　·　母库序号 2662（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP11 已锁词　·　母库序号 2662（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "patience",
@@ -165,7 +165,7 @@ window.UnitRegistry.register(
       "readingNote": "p1 出现两次（工作先要耐心 / 离婚留下的耐心），p5 末句第三次复现，是全篇的题眼。词族分工：本卡只收名词「耐心」，不收 patient。",
       "examTips": "patience 不可数，无复数实用义；「对某人有耐心」用 patience with sb；lose patience＝失去耐心；patient 是它的形容词与「病人」名词，属另一个词，不混写。",
       "forms": [],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP22 已锁词　·　母库序号 3504（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP22 已锁词　·　母库序号 3504（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     },
     {
       "word": "repay",
@@ -182,7 +182,7 @@ window.UnitRegistry.register(
       "forms": [
         "repaid"
       ],
-      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP09 已锁词　·　母库序号 4075（5,520 母库）　｜　P4 真题未命中，严禁虚标频次"
+      "examEvidence": "来源：500 A1 已锁词（外部证据源）　·　focus-words-data.js EP09 已锁词　·　母库序号 4075（5,520 母库）　｜　P4 考研阅读未命中，严禁虚标频次"
     }
   ],
   "questions": [

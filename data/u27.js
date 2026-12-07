@@ -1,4 +1,4 @@
-// U27 · 5500 词｜原创示范单元（M-A-27：正文为原创撰写，非真题原文，不与任何真题篇目对应）
+// U27 · 5500 词｜原创示范单元（M-A-27：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
 // 由阶段 2 内容资产转换（U27_内容数据_V1.0.json）；字段骨架沿用 u17.js–u26.js（22 顶层键）。
 // 阶段 3 补齐件（待人工终审）：段落对照译文 / 学习目标 / 搭配片段 / 阅读题重试引导。
 // 扩展义为空字符串表示「本层无内容」，渲染层不输出占位文字。
@@ -8,7 +8,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 27,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Iron Gate Fund",
   "subtitle": "高频实词 · 原创示范单元 U27",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -37,7 +37,7 @@ window.UnitRegistry.register({
   },
   "goals": [
     "能辨析 25 个 D 档高频实词在「公共工程/机构运营」语境中的核心义与引申义",
-    "掌握 push through / fall short / impose on / not...but... 等高频结构在真题中的功能",
+    "掌握 push through / fall short / impose on / not...but... 等高频结构在考研阅读中的功能",
     "能用「报价—缺陷」「辩论—动机」两条情节线复述全文并完成开放作答"
   ],
   "paragraphs": [
@@ -103,7 +103,7 @@ window.UnitRegistry.register({
       "collocation": "heritage institute's small archive",
       "contextualExample": "Ines Farrow, keeper of the heritage institute's small archive, read the notice three times and pinned it above her desk.",
       "readingNote": "名词「机构」与动词「设立」两义都要记；institution 是它的近亲",
-      "examTips": "institution（机构/制度）更常考；institute 作动词见于真题",
+      "examTips": "institution（机构/制度）更常考；institute 作动词见于考研阅读",
       "forms": [],
       "examEvidence": "总频次 5 次　·　出现 5 篇 / 5 年　·　近10年 4 次　·　首次 2012 / 最近 2022　｜　语料词形：Institute(3)；institute(1)；instituted(1)　｜　编入优先级 P1"
     },
@@ -131,7 +131,7 @@ window.UnitRegistry.register({
       "collocation": "push the whole restoration",
       "contextualExample": "The council wanted to push the whole restoration through a single season, before the next winter storms arrived.",
       "readingNote": "push sth through = 强行通过；push for = 极力争取",
-      "examTips": "真题爱考 push through / push ahead with 的短语义",
+      "examTips": "考研阅读爱考 push through / push ahead with 的短语义",
       "forms": [],
       "examEvidence": "总频次 5 次　·　出现 5 篇 / 5 年　·　近10年 4 次　·　首次 2009 / 最近 2024　｜　语料词形：pushed(2)；pushing(2)；pushes(1)　｜　编入优先级 P1"
     },
@@ -273,7 +273,7 @@ window.UnitRegistry.register({
       "collocation": "Anyway, she wrote to the council",
       "contextualExample": "Anyway, she wrote to the council that week, the archive would stay open every Saturday, whatever the roof decided.",
       "readingNote": "anyway = despite that；口语转场词",
-      "examTips": "anyway / anyhow 同义；真题中表让步转折",
+      "examTips": "anyway / anyhow 同义；考研阅读中表让步转折",
       "forms": [],
       "examEvidence": "总频次 5 次　·　出现 4 篇 / 4 年　·　近10年 3 次　·　首次 2006 / 最近 2023　｜　语料词形：anyway(4)；Anyway(1)　｜　编入优先级 P1"
     },
@@ -345,7 +345,7 @@ window.UnitRegistry.register({
       "collocation": "the desire to be seen",
       "contextualExample": "What carried the vote, Ines thought, was not love of history but the desire to be seen saving something.",
       "readingNote": "desire to do；a strong desire for",
-      "examTips": "desire 比 want正式；真题常考 desire for recognition",
+      "examTips": "desire 比 want正式；考研阅读常考 desire for recognition",
       "forms": [],
       "examEvidence": "总频次 5 次　·　出现 4 篇 / 4 年　·　近10年 3 次　·　首次 2005 / 最近 2022　｜　语料词形：desire(3)；desired(1)；desires(1)　｜　编入优先级 P1"
     },

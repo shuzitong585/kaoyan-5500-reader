@@ -1,12 +1,12 @@
-// U10 · 5500 词｜原创示范单元（M-A-08：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由母表直出（5500_D档真题层全量名单_V0.1.csv Unit=10 行；提取件 _check\U10_25词语料统计提取.csv）。
+// U10 · 5500 词｜原创示范单元（M-A-08：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=10 行；提取件 _check\U10_25词语料统计提取.csv）。
 // 正文定稿：_draft\U10_body_V1.0.md。字段骨架沿用已验收的 u09.js（22 顶层键）。
 window.UnitRegistry.register({
   "id": "U10",
   "status": "official",
   "sequence": 10,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "Five Nights in the Grain Store",
   "subtitle": "高频实词 · 原创示范单元 U10",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -548,7 +548,7 @@ window.UnitRegistry.register({
       "retryHint": "数一数母表里 worker 的单数出现了几次，再看 workers 是不是它的规则复数。",
       "analysis": {
         "answer": "A",
-        "answerDetail": "workers 是 worker 的规则复数（+s），两者是同一词元的屈折关系；但母表 19 次全部为复数，单数计数为 0。这说明该词条实际覆盖的是「复数形式的使用」，不能据此推断单数 worker 在真题中的句法表现（如 a worker who…）。与 e1 的 propose 属同一类口径问题：屈折立目 ≠ 全形态覆盖。",
+        "answerDetail": "workers 是 worker 的规则复数（+s），两者是同一词元的屈折关系；但母表 19 次全部为复数，单数计数为 0。这说明该词条实际覆盖的是「复数形式的使用」，不能据此推断单数 worker 在考研阅读中的句法表现（如 a worker who…）。与 e1 的 propose 属同一类口径问题：屈折立目 ≠ 全形态覆盖。",
         "location": "正文第 3 段 第 2 句",
         "navigation": "text",
         "sections": [
@@ -699,7 +699,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U10 · propose",
-      "context": "propose 在真题语料里累计 8 次，但全部是 proposed / proposes / proposing，没有原形记录。",
+      "context": "propose 在考研阅读语料里累计 8 次，但全部是 proposed / proposes / proposing，没有原形记录。",
       "prompt": "She proposed that the old store become a theatre 中的 proposed 意为「______」。（填两个字）",
       "answer": "提议",
       "hint": "她在议会会议上把这件事提出来，请大家考虑——这个动作叫什么？",
@@ -713,7 +713,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U10 · sale",
-      "context": "sale 在真题语料里累计 17 次，其中 sales 占 16 次。",
+      "context": "sale 在考研阅读语料里累计 17 次，其中 sales 占 16 次。",
       "prompt": "Ticket sales for the five-night run eventually reached eleven thousand dollars 中的 sales 意为：",
       "options": {
         "A": "销售人员",
@@ -733,7 +733,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U10 · fashion",
-      "context": "fashion 在真题语料里累计 19 次，最常见的是「方式」义而非「时尚」。",
+      "context": "fashion 在考研阅读语料里累计 19 次，最常见的是「方式」义而非「时尚」。",
       "prompt": "The cast was assembled in a fashion that surprised no one 中的 fashion 意为「______」。（填两个字）",
       "answer": "方式",
       "hint": "in a … fashion 相当于 in a … way——这里说的不是穿衣打扮。",
@@ -747,7 +747,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U10 · peer",
-      "context": "peer 在真题语料里累计 16 次，其中 peer(12) 是名词用法。",
+      "context": "peer 在考研阅读语料里累计 16 次，其中 peer(12) 是名词用法。",
       "prompt": "the youngest actors had begun to take their cues from their peers 中的 peers 意为：",
       "options": {
         "A": "长辈",
@@ -767,7 +767,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U10 · despite",
-      "context": "despite 在真题语料里累计 8 次，全部是介词用法。",
+      "context": "despite 在考研阅读语料里累计 8 次，全部是介词用法。",
       "prompt": "Despite the cold, she brought a scale drawing 中的 Despite 意为「______」。（填两个字）",
       "answer": "尽管",
       "hint": "天很冷，她还是带了图纸来——这个介词表示什么关系？",
@@ -781,7 +781,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "搭配辨析",
       "stem": "U10 · review",
-      "context": "review 在真题语料里累计 17 次，另有派生词 reviewer(1)。",
+      "context": "review 在考研阅读语料里累计 17 次，另有派生词 reviewer(1)。",
       "prompt": "The paper's review, which appeared two days before opening, was cautious but kind 中的 review 意为：",
       "options": {
         "A": "评论文章",

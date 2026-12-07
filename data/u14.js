@@ -1,5 +1,5 @@
-// U14 · 5500 词｜原创示范单元（M-A-12：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由母表直出（5500_D档真题层全量名单_V0.1.csv Unit=14 行；提取件 _check\U14_25词语料统计提取.csv）。
+// U14 · 5500 词｜原创示范单元（M-A-12：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=14 行；提取件 _check\U14_25词语料统计提取.csv）。
 // 正文定稿：_draft\U14_body_V1.0.md。字段骨架沿用已验收的 u13.js（22 顶层键）。
 // 本单元母表「官方词形」与「规范词形」25/25 严格相等，manifest 零修正。
 window.UnitRegistry.register({
@@ -7,7 +7,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 14,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Register in the Foyer",
   "subtitle": "高频实词 · 原创示范单元 U14",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -618,7 +618,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=14 第 13 行：总频次 9；出现篇数 6；出现年份数 5；近10年频次 5；首次年份 2007；最近年份 2024；真题实际词形 transformed(3)、transforming(3)、transform(2)、transforms(1)；机器候选等级 A；500复现 否；锚点 2008-T2；锚点覆盖本 Unit 词数 7。"
+            "content": "母表 Unit=14 第 13 行：总频次 9；出现篇数 6；出现年份数 5；近10年频次 5；首次年份 2007；最近年份 2024；考研阅读实际词形 transformed(3)、transforming(3)、transform(2)、transforms(1)；机器候选等级 A；500复现 否；锚点 2008-T2；锚点覆盖本 Unit 词数 7。"
           }
         ]
       }
@@ -650,7 +650,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=14 第 15 行：总频次 9；出现篇数 9；出现年份数 7；近10年频次 4；首次年份 2005；最近年份 2024；真题实际词形 consequences(9)；机器候选等级列写作「已在500」；500复现 是；锚点 2008-T2；覆盖 7。"
+            "content": "母表 Unit=14 第 15 行：总频次 9；出现篇数 9；出现年份数 7；近10年频次 4；首次年份 2005；最近年份 2024；考研阅读实际词形 consequences(9)；机器候选等级列写作「已在500」；500复现 是；锚点 2008-T2；覆盖 7。"
           }
         ]
       }
@@ -682,7 +682,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=14 第 12 行：总频次 9；出现篇数 4；出现年份数 4；近10年频次 5；首次年份 2006；最近年份 2023；真题实际词形 hotel(6)、hotels(3)；机器候选等级 B；500复现 否；锚点 2008-T2；覆盖 7。"
+            "content": "母表 Unit=14 第 12 行：总频次 9；出现篇数 4；出现年份数 4；近10年频次 5；首次年份 2006；最近年份 2023；考研阅读实际词形 hotel(6)、hotels(3)；机器候选等级 B；500复现 否；锚点 2008-T2；覆盖 7。"
           }
         ]
       }
@@ -695,8 +695,8 @@ window.UnitRegistry.register({
       "prompt": "本单元四个词在母表语料中各自累计 10 次、9 次、9 次、9 次（依次为 available、affect、consequence、ability），词形含 available(10)、affect(5)、consequences(9)、ability(8)；四词的「500复现」列均标记为「是」（已在500），「机器候选等级」列同格写作「已在500」。关于这一标记，下列判断正确的是：",
       "options": {
         "A": "四词应立刻从 U14 词表中删除，避免与 500 词库重复",
-        "B": "标记为「已在500」说明这四词的真题频次统计无效",
-        "C": "该标记反映的是跨产品词表归属，与本单元的真题频次统计是两件事，须待人工裁定，本轮不改词表",
+        "B": "标记为「已在500」说明这四词的词频统计无效",
+        "C": "该标记反映的是跨产品词表归属，与本单元的词频统计是两件事，须待人工裁定，本轮不改词表",
         "D": "应在两个词库中合并计算频次，取较高值作为该词频次"
       },
       "correctAnswer": "C",
@@ -791,7 +791,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U14 · subject",
-      "context": "subject 在真题语料里累计 9 次，词形为 subject(5) / subjects(4)，名词、形容词短语与动词三种用法同形。",
+      "context": "subject 在考研阅读语料里累计 9 次，词形为 subject(5) / subjects(4)，名词、形容词短语与动词三种用法同形。",
       "prompt": "In April a letter arrived that changed the subject 中的 subject 意为「______」。（填两个字）",
       "answer": "话题",
       "hint": "信来了，把正在谈的那件事换掉了——换掉的是什么？",
@@ -805,7 +805,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U14 · current",
-      "context": "current 在真题语料里累计 9 次，全部为本形，形容词「当前的」与名词「水流 / 电流」同形。",
+      "context": "current 在考研阅读语料里累计 9 次，全部为本形，形容词「当前的」与名词「水流 / 电流」同形。",
       "prompt": "The current owner, Eileen Prosser, inherited it from an aunt in 2009 中的 current 意为：",
       "options": {
         "A": "水流；水流方向",
@@ -825,7 +825,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U14 · responsibility",
-      "context": "responsibility 在真题语料里累计 9 次，全部为本形，无复数；近 10 年占 8 次。",
+      "context": "responsibility 在考研阅读语料里累计 9 次，全部为本形，无复数；近 10 年占 8 次。",
       "prompt": "She had a responsibility, she knew, to the forty-one volumes in the foyer 中的 responsibility 意为「______」。（填两个字）",
       "answer": "责任",
       "hint": "她对那四十一册簿子负有的，是哪种东西？",
@@ -839,7 +839,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U14 · sense",
-      "context": "sense 在真题语料里累计 9 次，其中 sensing(1) 为动词 -ing 形式，其余不区分「感觉 / 意义 / 理智」。",
+      "context": "sense 在考研阅读语料里累计 9 次，其中 sensing(1) 为动词 -ing 形式，其余不区分「感觉 / 意义 / 理智」。",
       "prompt": "What she felt, more precisely, was a sense that the decision had already been made somewhere else 中的 sense 意为：",
       "options": {
         "A": "感官；感觉器官",
@@ -859,7 +859,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U14 · further",
-      "context": "further 在真题语料里累计 9 次，其中 Further(1) 首字母大写，属专名 / 版式边界。",
+      "context": "further 在考研阅读语料里累计 9 次，其中 Further(1) 首字母大写，属专名 / 版式边界。",
       "prompt": "who came back in June with a further question 中的 further 意为「______」。（填三个字）",
       "answer": "进一步的",
       "hint": "他六月回来时，带的是「又一个」问题——further 在这里修饰什么性质？",
@@ -873,7 +873,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U14 · regulation",
-      "context": "regulation 在真题语料里累计 9 次，regulations(5) 指具体规章，regulation(4) 多为不可数的「监管」。",
+      "context": "regulation 在考研阅读语料里累计 9 次，regulations(5) 指具体规章，regulation(4) 多为不可数的「监管」。",
       "prompt": "a coastal regulation passed in 2019 that limited new building 中的 regulation 意为：",
       "options": {
         "A": "调整；校准",

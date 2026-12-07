@@ -1,5 +1,5 @@
-// U15 · 5500 词｜原创示范单元（M-A-13：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由母表直出（5500_D档真题层全量名单_V0.1.csv Unit=15 行；提取件 _check\U15_25词语料统计提取.csv）。
+// U15 · 5500 词｜原创示范单元（M-A-13：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=15 行；提取件 _check\U15_25词语料统计提取.csv）。
 // 正文定稿：_draft\U15_body_V1.0.md。字段骨架沿用已验收的 u14.js（22 顶层键）。
 // 本单元母表「官方词形」与「规范词形」25/25 严格相等，manifest 零修正。
 window.UnitRegistry.register({
@@ -7,7 +7,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 15,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Cooling Curve",
   "subtitle": "高频实词 · 原创示范单元 U15",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -608,7 +608,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=15 第 23 行：总频次 7；出现篇数 3；出现年份数 3；近10年频次 7；首次年份 2023；最近年份 2025；真题实际词形 pupils(7)；机器候选等级 B；500复现 否；锚点 2019-T4；锚点覆盖 6；出现篇目 2023-T1、2024-T2、2025-T1。"
+            "content": "母表 Unit=15 第 23 行：总频次 7；出现篇数 3；出现年份数 3；近10年频次 7；首次年份 2023；最近年份 2025；考研阅读实际词形 pupils(7)；机器候选等级 B；500复现 否；锚点 2019-T4；锚点覆盖 6；出现篇目 2023-T1、2024-T2、2025-T1。"
           }
         ]
       }
@@ -640,7 +640,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=15 第 21 行：总频次 8；出现篇数 8；出现年份数 7；近10年频次 1；首次年份 2006；最近年份 2019；真题实际词形 outside(8)；机器候选等级 A；500复现 否；锚点 2019-T4；锚点覆盖 6；出现篇目 2006-T2、2009-T1、2009-T2、2011-T2、2012-T1、2014-T4、2015-T3、2019-T4。"
+            "content": "母表 Unit=15 第 21 行：总频次 8；出现篇数 8；出现年份数 7；近10年频次 1；首次年份 2006；最近年份 2019；考研阅读实际词形 outside(8)；机器候选等级 A；500复现 否；锚点 2019-T4；锚点覆盖 6；出现篇目 2006-T2、2009-T1、2009-T2、2011-T2、2012-T1、2014-T4、2015-T3、2019-T4。"
           }
         ]
       }
@@ -672,7 +672,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=15 第 25 行：总频次 7；出现篇数 4；出现年份数 4；近10年频次 6；首次年份 2015；最近年份 2020；真题实际词形 charging(3)、charge(2)、charged(1)、charges(1)；机器候选等级 B；500复现 否；锚点 2019-T4；锚点覆盖 6；出现篇目 2015-T4、2016-T4、2019-T4、2020-T2。"
+            "content": "母表 Unit=15 第 25 行：总频次 7；出现篇数 4；出现年份数 4；近10年频次 6；首次年份 2015；最近年份 2020；考研阅读实际词形 charging(3)、charge(2)、charged(1)、charges(1)；机器候选等级 B；500复现 否；锚点 2019-T4；锚点覆盖 6；出现篇目 2015-T4、2016-T4、2019-T4、2020-T2。"
           }
         ]
       }
@@ -691,7 +691,7 @@ window.UnitRegistry.register({
       },
       "correctAnswer": "C",
       "locationText": "a means of checking that Nell had built in without being asked",
-      "retryHint": "先分清「这个词归哪个词库」和「这个词在真题里出现几次」是不是同一件事。",
+      "retryHint": "先分清「这个词归哪个词库」和「这个词在考研阅读里出现几次」是不是同一件事。",
       "analysis": {
         "answer": "C",
         "answerDetail": "母表原值：complex 8 次 / 7 篇 / 7 年 / 近 10 年 5 次；means 8 次 / 8 篇 / 7 年 / 近 10 年 2 次；mean 8 次 / 8 篇 / 7 年 / 近 10 年 4 次。complex 与 means 的「500复现」为「是」，等级格被「已在500」占位——占的是等级列，表达的是词表归属判断，不是证据强度。mean 与 means 在 manifest 中是两条独立记录，语义也不同（平均值 / 意味着 vs 手段），语料分别计数。故 C 正确。A 越权裁词；B 把归属当成统计失效；D 虚构合并规则，且合并会破坏 manifest 的全局唯一词校验（同一词元不得在两处重复立目）。归属与是否合并均属待人工裁定事项，本轮不改词表。",
@@ -781,7 +781,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U15 · across",
-      "context": "across 在真题语料里累计 8 次，词形为 across(6) / Across(2)，首字母大写 2 次，母表无法判定是句首还是专名。",
+      "context": "across 在考研阅读语料里累计 8 次，词形为 across(6) / Across(2)，首字母大写 2 次，母表无法判定是句首还是专名。",
       "prompt": "pupils from across the county arrive 中的 across 意为「______」。（填两个字，表示「遍及」）",
       "answer": "遍及",
       "hint": "后面接的是 the county（全县），不是某一条线——它说的是范围还是方向？",
@@ -795,7 +795,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U15 · title",
-      "context": "title 在真题语料里累计 8 次，词形为 titles(5) / title(2) / title's(1)，复数为主，另有所有格形式。",
+      "context": "title 在考研阅读语料里累计 8 次，词形为 titles(5) / title(2) / title's(1)，复数为主，另有所有格形式。",
       "prompt": "The title on the door still reads DEPOT No. 4 中的 title 意为：",
       "options": {
         "A": "头衔；职位",
@@ -815,7 +815,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U15 · per",
-      "context": "per 在真题语料里累计 8 次，8 次全为本形，无屈折变化，是典型的零形态功能词。",
+      "context": "per 在考研阅读语料里累计 8 次，8 次全为本形，无屈折变化，是典型的零形态功能词。",
       "prompt": "We had three trials per jar 中的 per 意为：",
       "options": {
         "A": "每；每一",
@@ -835,7 +835,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U15 · pupil",
-      "context": "pupil 在真题语料里累计 7 次，词形全为 pupils(7)，单数为 0 次，只出现在 2023–2025 的 3 篇里。",
+      "context": "pupil 在考研阅读语料里累计 7 次，词形全为 pupils(7)，单数为 0 次，只出现在 2023–2025 的 3 篇里。",
       "prompt": "a pupil named Nell Farrant arrived with three glass jars 中的 pupil 意为「______」。（填两个字）",
       "answer": "学生",
       "hint": "她十四岁，带着罐子和展板来参加科学展——在这个场合她是哪种身份？",
@@ -849,7 +849,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "结构辨析",
       "stem": "U15 · either",
-      "context": "either 在真题语料里累计 8 次，词形为 either(7) / Either(1)，8 篇 / 8 年但近十年仅 3 次。",
+      "context": "either 在考研阅读语料里累计 8 次，词形为 either(7) / Either(1)，8 篇 / 8 年但近十年仅 3 次。",
       "prompt": "Either the thermometer was faulty or something in the hall was warming one side of the table 中 either ... or ... 表达的是：",
       "options": {
         "A": "两者都不",
@@ -869,7 +869,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U15 · charge",
-      "context": "charge 在真题语料里累计 7 次，词形为 charging(3) / charge(2) / charged(1) / charges(1)，名动同形。",
+      "context": "charge 在考研阅读语料里累计 7 次，词形为 charging(3) / charge(2) / charged(1) / charges(1)，名动同形。",
       "prompt": "it is a fair charge for the four pounds she spent 中的 charge 意为「______」。（填两个字）",
       "answer": "费用",
       "hint": "后面跟着 for the four pounds——她花的那四英镑对应的是哪种东西？",

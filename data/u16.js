@@ -1,5 +1,5 @@
-// U16 · 5500 词｜原创示范单元（M-A-14：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由母表直出（5500_D档真题层全量名单_V0.1.csv Unit=16 行；提取件 _check\U16_25词语料统计提取.csv）。
+// U16 · 5500 词｜原创示范单元（M-A-14：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=16 行；提取件 _check\U16_25词语料统计提取.csv）。
 // 正文定稿：_draft\U16_body_V1.0.md。字段骨架沿用已验收的 u15.js（22 顶层键）。
 // 本单元母表「官方词形」与「规范词形」25/25 严格相等，manifest 零修正。
 window.UnitRegistry.register({
@@ -7,7 +7,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 16,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Piano in the Canteen",
   "subtitle": "高频实词 · 原创示范单元 U16",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -589,7 +589,7 @@ window.UnitRegistry.register({
       "options": {
         "A": "15 次说明该词在 2005–2025 全周期内分布广泛，属稳定高频词",
         "B": "等级 C 说明这 15 次不应计入该词的总频次",
-        "C": "15 次全部来自同一篇，篇内密度 15 次 / 篇，不能据此推断该词在真题中普遍高频",
+        "C": "15 次全部来自同一篇，篇内密度 15 次 / 篇，不能据此推断该词在考研阅读中普遍高频",
         "D": "近 10 年 15 次且首次年份是 2024，说明该词自 2024 年才开始进入英语"
       },
       "correctAnswer": "C",
@@ -607,7 +607,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=16 第 17 行：总频次 15；出现篇数 1；出现年份数 1；近10年频次 15；首次年份 2024；最近年份 2024；真题实际词形 nails(11)；nail(3)；Nails(1)；机器候选等级 C；500复现 否；锚点 2014-T4；锚点覆盖 6；出现篇目 2024-T1。"
+            "content": "母表 Unit=16 第 17 行：总频次 15；出现篇数 1；出现年份数 1；近10年频次 15；首次年份 2024；最近年份 2024；考研阅读实际词形 nails(11)；nail(3)；Nails(1)；机器候选等级 C；500复现 否；锚点 2014-T4；锚点覆盖 6；出现篇目 2024-T1。"
           }
         ]
       }
@@ -639,7 +639,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=16 第 15 行：总频次 18；出现篇数 4；出现年份数 3；近10年频次 1；首次年份 2012；最近年份 2022；真题实际词形 discovery(16)；discoveries(2)；机器候选等级 B；500复现 否；锚点 2014-T4；锚点覆盖 6；出现篇目 2012-T2、2012-T3、2014-T3、2022-T3。"
+            "content": "母表 Unit=16 第 15 行：总频次 18；出现篇数 4；出现年份数 3；近10年频次 1；首次年份 2012；最近年份 2022；考研阅读实际词形 discovery(16)；discoveries(2)；机器候选等级 B；500复现 否；锚点 2014-T4；锚点覆盖 6；出现篇目 2012-T2、2012-T3、2014-T3、2022-T3。"
           }
         ]
       }
@@ -671,7 +671,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "母表 Unit=16 第 22 行：总频次 12；出现篇数 7；出现年份数 7；近10年频次 3；首次年份 2009；最近年份 2025；真题实际词形 humanity(4)；humanity's(4)；humanities(3)；Humanities(1)；机器候选等级 A；500复现 否；锚点 2014-T4；锚点覆盖 6；出现篇目 2009-T3、2013-T3、2014-T4、2015-T4、2017-T2、2019-T3、2025-T2。"
+            "content": "母表 Unit=16 第 22 行：总频次 12；出现篇数 7；出现年份数 7；近10年频次 3；首次年份 2009；最近年份 2025；考研阅读实际词形 humanity(4)；humanity's(4)；humanities(3)；Humanities(1)；机器候选等级 A；500复现 否；锚点 2014-T4；锚点覆盖 6；出现篇目 2009-T3、2013-T3、2014-T4、2015-T4、2017-T2、2019-T3、2025-T2。"
           }
         ]
       }
@@ -683,7 +683,7 @@ window.UnitRegistry.register({
       "paragraphId": "p4",
       "prompt": "corporate 在母表语料中累计 7 次、stress 累计 12 次，两词的「机器候选等级」格都写着「已在500」而不写 A/B/C；同单元的 respond 累计 7 次（responded(3) / respond(2) / responding(2)）与 response 累计 12 次（response(10) / responses(2)）则各自独立立条。关于这些统计，下列判断正确的是：",
       "options": {
-        "A": "「已在500」说明 corporate 与 stress 的真题证据强度高于等级 A",
+        "A": "「已在500」说明 corporate 与 stress 的词频证据强度高于等级 A",
         "B": "「已在500」占的是等级列、表达的是跨词库归属判断，属待人工裁定，本轮不改词表；respond 与 response 分立，不得合并计数",
         "C": "corporate 与 stress 都标了「已在500」，应合并为一条记录以便统一管理",
         "D": "respond 与 response 词形相近，可以互相充当对方的屈折形式，合并后频次为 19"
@@ -780,7 +780,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U16 · travel",
-      "context": "travel 在真题语料里累计 7 次，词形为 travel(5) / traveling(1) / travelling(1)，美式单写与英式双写两种拼写并存。",
+      "context": "travel 在考研阅读语料里累计 7 次，词形为 travel(5) / traveling(1) / travelling(1)，美式单写与英式双写两种拼写并存。",
       "prompt": "I travel to factories like this one 中的 travel 意为「______」。（填两个字，表示「去、前往」）",
       "answer": "前往",
       "hint": "后面接 to factories，主语是人——这里说的是「观光旅行」，还是「到某地去」？",
@@ -794,7 +794,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U16 · employer",
-      "context": "employer 在真题语料里累计 7 次，词形为 employers(3) / employer(2) / Employers(2)，复数略多，另有首字母大写 2 次。",
+      "context": "employer 在考研阅读语料里累计 7 次，词形为 employers(3) / employer(2) / Employers(2)，复数略多，另有首字母大写 2 次。",
       "prompt": "made the firm the largest employer in the district 中的 employer 意为：",
       "options": {
         "A": "雇员；职工",
@@ -814,7 +814,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U16 · perform",
-      "context": "perform 在真题语料里累计 7 次，词形为 performed(2) / performing(2) / perform(1) / performer(1) / performs(1)，五种词形齐全。",
+      "context": "perform 在考研阅读语料里累计 7 次，词形为 performed(2) / performing(2) / perform(1) / performer(1) / performs(1)，五种词形齐全。",
       "prompt": "the choir was going to perform at the end of the final shift 中的 perform 意为：",
       "options": {
         "A": "执行（任务）；履行（职责）",
@@ -834,7 +834,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U16 · privacy",
-      "context": "privacy 在真题语料里累计 7 次，词形为 privacy(6) / Privacy(1)，只在 4 篇 / 4 年出现，篇内密度约 1.75 次 / 篇。",
+      "context": "privacy 在考研阅读语料里累计 7 次，词形为 privacy(6) / Privacy(1)，只在 4 篇 / 4 年出现，篇内密度约 1.75 次 / 篇。",
       "prompt": "privacy was the one condition nobody in the room argued about 中的 privacy 意为「______」。（填两个字）",
       "answer": "隐私",
       "hint": "两位女工请编辑不要登她们的名字——她们要保住的是什么？与「公开」相对。",
@@ -848,7 +848,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U16 · humanity",
-      "context": "humanity 在真题语料里累计 12 次，词形为 humanity(4) / humanity's(4) / humanities(3) / Humanities(1)，其中 humanities 指「人文学科」。",
+      "context": "humanity 在考研阅读语料里累计 12 次，词形为 humanity(4) / humanity's(4) / humanities(3) / Humanities(1)，其中 humanities 指「人文学科」。",
       "prompt": "a kind of humanity that institutions do not usually keep 中的 humanity 意为：",
       "options": {
         "A": "人类（总称）；人口总数",
@@ -868,7 +868,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U16 · stress",
-      "context": "stress 在真题语料里累计 12 次，词形为 stress(10) / stresses(2)，只出现在 4 篇 / 4 年，母表「等级」格写的是「已在500」。",
+      "context": "stress 在考研阅读语料里累计 12 次，词形为 stress(10) / stresses(2)，只出现在 4 篇 / 4 年，母表「等级」格写的是「已在500」。",
       "prompt": "the frame had been under stress for sixty years 中的 stress 意为「______」。（填两个字，指结构受力）",
       "answer": "应力",
       "hint": "主语是 the frame（琴架），不是人——这是心理压力，还是结构承受的力？",

@@ -1,12 +1,12 @@
-// U09 · 5500 词｜原创示范单元（M-A-07：正文为原创撰写，非真题原文，不与任何真题篇目对应）
-// 证据字段（词频/词形统计）由母表直出（5500_D档真题层全量名单_V0.1.csv Unit=9 行；提取件 _check\U09_25词语料统计提取.csv）。
+// U09 · 5500 词｜原创示范单元（M-A-07：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
+// 证据字段（词频/词形统计）由母表直出（5500_D档考研阅读层全量名单_V0.1.csv Unit=9 行；提取件 _check\U09_25词语料统计提取.csv）。
 // 正文定稿：_draft\U09_body_V1.0.md。字段骨架沿用已验收的 u08.js（22 顶层键）。
 window.UnitRegistry.register({
   "id": "U09",
   "status": "official",
   "sequence": 9,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Year the Ferry Stopped",
   "subtitle": "高频实词 · 原创示范单元 U09",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -347,7 +347,7 @@ window.UnitRegistry.register({
           },
           {
             "title": "实测数据",
-            "content": "name：总频次 10 · 8 篇 / 8 年 · 近 10 年 5 · 首现 2008 · 最近 2024；词形：name(6) named(3) names(1)——named(3) 全部是动词形态，说明「名叫」这一用法在真题中有稳定出现。"
+            "content": "name：总频次 10 · 8 篇 / 8 年 · 近 10 年 5 · 首现 2008 · 最近 2024；词形：name(6) named(3) names(1)——named(3) 全部是动词形态，说明「名叫」这一用法在考研阅读中有稳定出现。"
           }
         ]
       }
@@ -424,7 +424,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U09 · vote",
-      "context": "vote 在真题语料里累计 10 次（vote 3 / voted 3 / votes 2 / voting 2）。",
+      "context": "vote 在考研阅读语料里累计 10 次（vote 3 / voted 3 / votes 2 / voting 2）。",
       "prompt": "The town, in the end, simply voted to help itself 中的 voted 意为「______」。（填两个字）",
       "answer": "投票",
       "hint": "股东在会议上用票做了决定——这个动作叫什么？",
@@ -438,7 +438,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U09 · decline",
-      "context": "decline 在真题里出现 8 篇，累计 10 次。",
+      "context": "decline 在考研阅读里出现 8 篇，累计 10 次。",
       "prompt": "the local economy had declined by a third 中的 declined 意为：",
       "options": {
         "A": "上升",
@@ -458,7 +458,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "搭配回忆",
       "stem": "U09 · ensure",
-      "context": "ensure 在真题语料里累计 9 次。",
+      "context": "ensure 在考研阅读语料里累计 9 次。",
       "prompt": "a clerk was hired to ensure that every dollar could be traced 中的 ensure 意为「______」。（填两个字）",
       "answer": "确保",
       "hint": "雇一名文员，是为了让每一笔钱都能查到去向——这是「保证」还是「怀疑」？",
@@ -472,7 +472,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "词义辨析",
       "stem": "U09 · approach",
-      "context": "approach 在真题里出现 9 篇，累计 9 次。",
+      "context": "approach 在考研阅读里出现 9 篇，累计 9 次。",
       "prompt": "His approach was to treat the ferry as infrastructure the town could own 中的 approach 意为：",
       "options": {
         "A": "接近",
@@ -492,7 +492,7 @@ window.UnitRegistry.register({
       "type": "input",
       "typeLabel": "词义回忆",
       "stem": "U09 · define",
-      "context": "define 在真题语料里累计 9 次。",
+      "context": "define 在考研阅读语料里累计 9 次。",
       "prompt": "An engineer had to define precisely what restored meant 中的 define 意为「______」。（填两个字）",
       "answer": "定义",
       "hint": "工程师必须先弄清 restored 到底指什么——这个动作叫什么？",
@@ -506,7 +506,7 @@ window.UnitRegistry.register({
       "type": "choice",
       "typeLabel": "搭配辨析",
       "stem": "U09 · care",
-      "context": "care 在真题里出现 8 篇，累计 9 次。",
+      "context": "care 在考研阅读里出现 8 篇，累计 9 次。",
       "prompt": "Marguerite Osei takes care with the word success 中的 takes care with 意为：",
       "options": {
         "A": "照顾某人",

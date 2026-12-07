@@ -1,4 +1,4 @@
-// U24 · 5500 词｜原创示范单元（M-A-24：正文为原创撰写，非真题原文，不与任何真题篇目对应）
+// U24 · 5500 词｜原创示范单元（M-A-24：正文为原创撰写，非真题原文，不与任何考研阅读篇目对应）
 // 由阶段 2 内容资产转换（U24_内容数据_V1.0.json）；字段骨架沿用 u17.js–u23.js（22 顶层键）。
 // 阶段 3 补齐件（待人工终审）：段落对照译文 / 学习目标 / 搭配片段 / 阅读题重试引导。
 // 扩展义为空字符串表示「本层无内容」，渲染层不输出占位文字。
@@ -8,7 +8,7 @@ window.UnitRegistry.register({
   "status": "official",
   "sequence": 24,
   "totalUnits": 112,
-  "series": "考研英语5500词｜真题语境记单词",
+  "series": "考研核心2900词｜仿真语境记单词",
   "title": "The Assay Office",
   "subtitle": "高频实词 · 原创示范单元 U24",
   "stage": "原创示范｜阅读证据（M-A）",
@@ -205,7 +205,7 @@ window.UnitRegistry.register({
       "collocation": "unless the year's numbers held",
       "contextualExample": "From Christmas, unless the year's numbers held — the pouring rates and the pass rate of the assaying together — the Assay Office would be closed and its work moved to London, where new furnaces ran day and night.",
       "readingNote": "「除非」：unless the year's numbers held 是插入的条件从句，两个破折号间是数字的两种；held 用一般过去表虚拟条件。",
-      "examTips": "unless＝if…not；unless 从句用一般时表将来；语料 2010-T4 两处均为「除非……否则难」句式，是本篇条款句的真题原型",
+      "examTips": "unless＝if…not；unless 从句用一般时表将来；语料 2010-T4 两处均为「除非……否则难」句式，是本篇条款句的考研阅读原型",
       "forms": [],
       "examEvidence": "总频次 6 次　·　出现 5 篇 / 4 年　·　近10年 3 次　·　首次 2005 / 最近 2020　｜　语料词形：unless(5)；Unless(1)　｜　编入优先级 P0"
     },
